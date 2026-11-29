@@ -1,60 +1,6 @@
 [
   {
     "category": "federal",
-    "headline": "The Guardian reports Democrats plan to investigate incomes of Trump allies",
-    "text": "The Guardian reports that Democratic lawmakers plan to investigate the financial disclosures of wealthy individuals linked to former President Donald Trump.\n\nPotential targets include Elon Musk and Chao.",
-    "message": "<b>The Guardian reports Democrats plan to investigate incomes of Trump allies</b>\n\nThe Guardian reports that Democratic lawmakers plan to investigate the financial disclosures of wealthy individuals linked to former President Donald Trump.\n\nPotential targets include Elon Musk and Chao.\n\n<a href=\"https://www.vedomosti.ru/politics/news/2026/11/28/1416266-demokrati-proveryat\">Источник: Ведомости</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "4a6b7213b25703b0e8b9c862999549fb88a5c546bdaba2daaed2f7467300d126"
-    ],
-    "sources": [
-      {
-        "id": "4a6b7213b25703b0e8b9c862999549fb88a5c546bdaba2daaed2f7467300d126",
-        "source": "Ведомости",
-        "title": "The Guardian: демократы проверят доходы миллиардеров из окружения Трампа",
-        "summary": "Под пристальным вниманием могут оказаться Илон Маск и Чанпэн Чжао",
-        "link": "https://www.vedomosti.ru/politics/news/2026/11/28/1416266-demokrati-proveryat",
-        "age": 503
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "Democratic lawmakers plan to investigate incomes of Trump allies",
-        "fragments": [
-          {
-            "source": "Ведомости",
-            "text": "The Guardian: демократы проверят доходы миллиардеров из окружения Трампа Под пристальным вниманием могут оказаться Илон Маск и Чанпэн Чжао Демократы после прихода к власти могут запустить расследования против миллиардеров, которые являются союзниками действующего президента США Дональда Трампа. Об этом пишет The Guardian. Представители Демократической партии, по данным издания, готовят расследования против бизнесменов, связанных с движением MAGA, из высокотехнологичной и криптовалютной отраслей.",
-            "id": 1
-          }
-        ]
-      },
-      {
-        "claim": "Potential targets include Elon Musk and Chao",
-        "fragments": [
-          {
-            "source": "Ведомости",
-            "text": "The Guardian: демократы проверят доходы миллиардеров из окружения Трампа Под пристальным вниманием могут оказаться Илон Маск и Чанпэн Чжао Демократы после прихода к власти могут запустить расследования против миллиардеров, которые являются союзниками действующего президента США Дональда Трампа. Об этом пишет The Guardian. Представители Демократической партии, по данным издания, готовят расследования против бизнесменов, связанных с движением MAGA, из высокотехнологичной и криптовалютной отраслей.",
-            "id": 1
-          },
-          {
-            "source": "Ведомости",
-            "text": "Под внимание попадают: недавно оказавшийся в центре скандала основатель Nvidia Дженсен Хуанг, гендиректор SpaceX Илон Маск, основатель Binance Чанпэн Чжао.",
-            "id": 2
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1795885508.336378,
-    "queued_at": "2026-11-28T20:23:31.336380+03:00",
-    "date": "queue"
-  },
-  {
-    "category": "federal",
     "headline": "Лавров и министр иностранных дел Катара обсудили ситуацию на Ближнем Востоке",
     "text": "Глава МИД России Сергей Лавров и премьер‑министр и глава МИД Катара Мухаммед бен Абдель Рахман Аль‑Тани провели телефонный разговор. В ходе беседы они обсудили развитие двустороннего сотрудничества и вопросы, связанные с Ближним Востоком, включая текущую ситуацию в регионе и перспективы дальнейшего взаимодействия. Аль‑Тани подчеркнул поддержку дипломатических усилий по обеспечению свободы судоходства и достижению мира в регионе. Информация предоставлена агентством Interfax.",
     "message": "<b>Лавров и министр иностранных дел Катара обсудили ситуацию на Ближнем Востоке</b>\n\nГлава МИД России Сергей Лавров и премьер‑министр и глава МИД Катара Мухаммед бен Абдель Рахман Аль‑Тани провели телефонный разговор. В ходе беседы они обсудили развитие двустороннего сотрудничества и вопросы, связанные с Ближним Востоком, включая текущую ситуацию в регионе и перспективы дальнейшего взаимодействия. Аль‑Тани подчеркнул поддержку дипломатических усилий по обеспечению свободы судоходства и достижению мира в регионе. Информация предоставлена агентством Interfax.\n\n<a href=\"https://www.interfax.ru/russia/1132043\">Источник: Интерфакс</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",

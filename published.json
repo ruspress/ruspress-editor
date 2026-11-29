@@ -1114,5 +1114,20 @@
     "fingerprint": "22096e39055cfac4512f9521c63e91b6ac366080c8cee89b6f760415eff5dc81",
     "message_id": 362,
     "published_at": "2026-11-29T19:27:37.971684+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:13",
+    "category": "soloviev",
+    "headline": "Пожар и дым на заводе Chevron в Лос-Анджелесе после землетрясения",
+    "source_ids": [
+      "5eed063f161e6800357e8656418175dbcd43de3ab2c19a4c84b6990c1bb98410"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394646",
+    "photo_kind": "video",
+    "created_at": "2026-11-29T20:20:27.011045+03:00",
+    "fingerprint": "fd43f4841c4bca192bca2c888ac5e3d80fcd31874928931d00fca533753e4dca"
   }
 ]
