@@ -1097,5 +1097,20 @@
     "fingerprint": "cc6e988c880837994e04e4bac723cddd00195a10771cee9e274ded1a6f10c8a9",
     "message_id": 361,
     "published_at": "2026-11-29T18:38:25.399093+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:12",
+    "category": "federal",
+    "headline": "В провинции Кунар (Афганистан) взрыв у школы унес жизни минимум 10 человек",
+    "source_ids": [
+      "690e9e8e68a57e896120bd6f3f5e3ffd81682b5163ec4720f07011a83a73de7e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-29T19:27:35.014454+03:00",
+    "fingerprint": "22096e39055cfac4512f9521c63e91b6ac366080c8cee89b6f760415eff5dc81"
   }
 ]
