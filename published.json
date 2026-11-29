@@ -1029,5 +1029,20 @@
     "fingerprint": "b6a3c343c50f5bc421cd32f5d84e1bd8aebf76d2a7ca77995d3787e56af40b5c",
     "message_id": 357,
     "published_at": "2026-11-29T14:50:39.422227+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:8",
+    "category": "federal",
+    "headline": "Хуснуллин: приняты проектные решения по восстановлению Крымского моста",
+    "source_ids": [
+      "1d5ce40e18091714c16a5b8ac71dd674f7cdb43b4c7027f1fc04d66f0b9d7298"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-29T15:50:52.275849+03:00",
+    "fingerprint": "f15325b48a392013dd9e60c985396105bad093d3fd5b1a7d5f36d116eb8cdaa7"
   }
 ]
