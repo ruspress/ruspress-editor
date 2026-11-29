@@ -1063,5 +1063,20 @@
     "fingerprint": "fce5c27ce3ca366c322ae599f62c0cb3a0902e51f5439fe99d8053675556175e",
     "message_id": 359,
     "published_at": "2026-11-29T16:58:34.061173+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:10",
+    "category": "soloviev",
+    "headline": "Украина использовала израильскую спутниковую связь HiSKY в атаках на Крымский мост, сообщает СОЛОВЬЁВ LIVE",
+    "source_ids": [
+      "b67d30040287b5a83228349dbd0896bbe88a6839db868298b34e8116e47e1773"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394632",
+    "photo_kind": "photo",
+    "created_at": "2026-11-29T17:49:05.427980+03:00",
+    "fingerprint": "97e4ebd72dad74d9d4ec26ba5e0462aa465b34feaa29528b40c95219e8eb2c81"
   }
 ]
