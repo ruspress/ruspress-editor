@@ -1148,5 +1148,20 @@
     "fingerprint": "621780c2eaba4ba75cc67ff5057091a9b6a1ecb4784e590d7c78a42c54c14a5e",
     "message_id": 364,
     "published_at": "2026-11-29T21:12:51.620525+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:15",
+    "category": "regional",
+    "headline": "В Тульской области уничтожены четыре беспилотника",
+    "source_ids": [
+      "f9b4085bdb995aa073008bb1673d19dd3ae693cc0c8ea0172908ec9c878af514"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-29T22:13:41.747063+03:00",
+    "fingerprint": "e3aac367cdab3547ad39367e3f820f707fc3b22be121156fe35dba4ccb982e73"
   }
 ]
