@@ -902,11 +902,13 @@
     "source_ids": [
       "eeeadfd6e696a0415feb2efcb202f0d8e47f8941e0c5f8ea9fa5169b6d0313b7"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-11-29T08:00:52.265338+03:00",
-    "fingerprint": "43cccb5ff6b3598a30d797834cd39844cefeecc2f3b155d125b7c24c5bc942a0"
+    "fingerprint": "43cccb5ff6b3598a30d797834cd39844cefeecc2f3b155d125b7c24c5bc942a0",
+    "message_id": 350,
+    "published_at": "2026-11-29T08:00:54.215778+03:00"
   }
 ]
