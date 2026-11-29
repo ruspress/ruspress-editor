@@ -1046,5 +1046,20 @@
     "fingerprint": "f15325b48a392013dd9e60c985396105bad093d3fd5b1a7d5f36d116eb8cdaa7",
     "message_id": 358,
     "published_at": "2026-11-29T15:50:55.042822+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:9",
+    "category": "soloviev",
+    "headline": "Депутат Госдумы Людмила Болилая призвала к достойной оплате труда медицинских наставников",
+    "source_ids": [
+      "1501378a2aa8d007dfd476c1b8f6d7eeb4713ffd6505a9d31e13344cc616b6cf"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394630",
+    "photo_kind": "photo",
+    "created_at": "2026-11-29T16:58:31.924540+03:00",
+    "fingerprint": "fce5c27ce3ca366c322ae599f62c0cb3a0902e51f5439fe99d8053675556175e"
   }
 ]
