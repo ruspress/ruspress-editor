@@ -978,5 +978,20 @@
     "fingerprint": "17fc829715a5b49267fc0b3072e2104e1a79dd2fbddb16c5ddf9e5bbfbd93c39",
     "message_id": 354,
     "published_at": "2026-11-29T12:09:57.201213+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:5",
+    "category": "soloviev",
+    "headline": "Алиса Вайдель оценила предстоящий российско‑германо‑американский бизнес‑форум",
+    "source_ids": [
+      "5112fd86a5124a66a2fa4c1e7128d51de969a2dbb6a2c05377189881824c5a25"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394612",
+    "photo_kind": "photo",
+    "created_at": "2026-11-29T13:01:59.451712+03:00",
+    "fingerprint": "05658b1991f2f42314a763e208e4ec73b2a45e6dd8230c0203ce561589db3b7c"
   }
 ]
