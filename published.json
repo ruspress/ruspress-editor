@@ -910,5 +910,20 @@
     "fingerprint": "43cccb5ff6b3598a30d797834cd39844cefeecc2f3b155d125b7c24c5bc942a0",
     "message_id": 350,
     "published_at": "2026-11-29T08:00:54.215778+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:1",
+    "category": "soloviev",
+    "headline": "В аэропорту Кёльн/Бонн приостановили полёты из‑за обнаружения беспилотника",
+    "source_ids": [
+      "4c8db898a2dcce2763b2339bdcd1e482c23dce7fa3256af5b1e3ce0d1e31e6e4"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394601",
+    "photo_kind": "photo",
+    "created_at": "2026-11-29T08:52:08.484761+03:00",
+    "fingerprint": "641ba53bc19f6050955ae65232bc392dd4641e85e3fb07fcb4f5486af862a34c"
   }
 ]
