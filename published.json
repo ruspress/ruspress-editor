@@ -893,5 +893,20 @@
     "fingerprint": "16d09e027b77deea09feb999e0dd87bc9955a6a77478cb74d07312a594e777a3",
     "message_id": 349,
     "published_at": "2026-11-28T22:12:00.973784+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:0",
+    "category": "federal",
+    "headline": "Судан и Китай обсудили восстановление энергообъектов и рост добычи нефти",
+    "source_ids": [
+      "eeeadfd6e696a0415feb2efcb202f0d8e47f8941e0c5f8ea9fa5169b6d0313b7"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-29T08:00:52.265338+03:00",
+    "fingerprint": "43cccb5ff6b3598a30d797834cd39844cefeecc2f3b155d125b7c24c5bc942a0"
   }
 ]
