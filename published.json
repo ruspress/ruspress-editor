@@ -995,5 +995,20 @@
     "fingerprint": "05658b1991f2f42314a763e208e4ec73b2a45e6dd8230c0203ce561589db3b7c",
     "message_id": 355,
     "published_at": "2026-11-29T13:02:01.729684+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:6",
+    "category": "regional",
+    "headline": "В Москве до 2 декабря ожидаются морозы до –9 °C и снег",
+    "source_ids": [
+      "07e40fd91a887babc1299a5fac748984ce0878403f7f172e82626fe0594a2235"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-29T14:00:06.160592+03:00",
+    "fingerprint": "f707ea16cf15ed295a5c31c1ddc52bd938e51be35071755b91dfe0201feaa307"
   }
 ]
