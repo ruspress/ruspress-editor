@@ -1080,5 +1080,20 @@
     "fingerprint": "97e4ebd72dad74d9d4ec26ba5e0462aa465b34feaa29528b40c95219e8eb2c81",
     "message_id": 360,
     "published_at": "2026-11-29T17:49:09.493198+03:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "2026-11-29:queue:11",
+    "category": "regional",
+    "headline": "На трассе М‑5 в Челябинской области сняли ограничения для грузовых и пассажирских автомобилей",
+    "source_ids": [
+      "4ce1f33b542686d248a2fd58caed6417a876898f9cd8f0265701f8ab5c959066"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-29T18:38:23.472700+03:00",
+    "fingerprint": "cc6e988c880837994e04e4bac723cddd00195a10771cee9e274ded1a6f10c8a9"
   }
 ]
