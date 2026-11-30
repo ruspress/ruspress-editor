@@ -1267,5 +1267,20 @@
     "fingerprint": "e622e0c3fb3f1e0477111532d479b80fb33007f6b79411ca473ca7d0d474a9ef",
     "message_id": 371,
     "published_at": "2026-11-30T14:55:09.333333+03:00"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "2026-11-30:queue:6",
+    "category": "own",
+    "headline": "Артур Шлыков прокомментировал обнародование архива USAID",
+    "source_ids": [
+      "3a013849775c78736a13b06f858439d1a752a3529f368745db1cae14f88b66b7"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-11-30T16:02:25.955077+03:00",
+    "fingerprint": "25057d6c397c66189a3f288e64a929a1f38f230839a11e304725dc2569fc310e"
   }
 ]
