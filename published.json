@@ -1182,5 +1182,20 @@
     "fingerprint": "144617828e65377a64967f7a56f4e0eb6822718637a6717d61a3f07594868149",
     "message_id": 366,
     "published_at": "2026-11-30T08:11:22.935128+03:00"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "2026-11-30:queue:1",
+    "category": "regional",
+    "headline": "За ночь над Орловской областью сбито 15 беспилотников, пострадавших нет",
+    "source_ids": [
+      "4d77b96c141c670b63dbf4a14f731f30f43d667171f1c1dd687cdfc4491d5521"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-30T09:06:24.212934+03:00",
+    "fingerprint": "7e8fa0e6ef1d9ce8c91c894620732e303535fde63085d56c8a3fcb5bf7eb1ed5"
   }
 ]
