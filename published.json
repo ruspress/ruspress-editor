@@ -1284,5 +1284,20 @@
     "fingerprint": "25057d6c397c66189a3f288e64a929a1f38f230839a11e304725dc2569fc310e",
     "message_id": 372,
     "published_at": "2026-11-30T16:02:27.805105+03:00"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "2026-11-30:queue:7",
+    "category": "federal",
+    "headline": "Иранские военные сообщили о подрыве двух танкеров в Ормузском проливе",
+    "source_ids": [
+      "41fbafd4d696761e4320d85eb897a0fe0fb1c796ca2b016fd6c4808718006f17"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-30T17:36:18.358287+03:00",
+    "fingerprint": "a8dbcf793e207507a4c453a26229808911c33e88fd8c73420bdf6c488836463c"
   }
 ]
