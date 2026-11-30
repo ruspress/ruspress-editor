@@ -1318,5 +1318,20 @@
     "fingerprint": "13cae7349fb536de2da786171570444193dc19020466136f86fbf8e0fd5b4bd2",
     "message_id": 374,
     "published_at": "2026-11-30T18:45:19.941096+03:00"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "2026-11-30:queue:9",
+    "category": "own",
+    "headline": "В Автозаводском районе Тольятти готовится открытие новой точки сети DO.BRO КОФЕ",
+    "source_ids": [
+      "b43c2062fa04d105cf94efd7e9c06e4abb633e57509f9465108d6493f5ee4bc5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-11-30T19:56:44.895924+03:00",
+    "fingerprint": "b01973aaa1eec7435a1f9d472e5dc5a93d1f145dee8fa328bbc16dae9bc33b16"
   }
 ]
