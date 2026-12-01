@@ -1403,5 +1403,20 @@
     "fingerprint": "d24d12a1d14cf2b7e6dc25713e28a42ef07d9abc55a858ae9df0a128198d2683",
     "message_id": 379,
     "published_at": "2026-12-01T10:09:00.830259+03:00"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "2026-12-01:queue:2",
+    "category": "soloviev",
+    "headline": "«Инфраструктура — не рынок, а среда жизни»: Бабаков о суверенных финансах",
+    "source_ids": [
+      "7b4c94b4919889f543079709fa39fb0bcdba51ede03241c9aa694c08603de9ce"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394805",
+    "photo_kind": "video",
+    "created_at": "2026-12-01T12:55:26.345407+03:00",
+    "fingerprint": "30af95cf11f7c6348e365877547c510f5380d69a92e91c9ed5f99f8e07d2c6ca"
   }
 ]
