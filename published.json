@@ -1454,5 +1454,20 @@
     "fingerprint": "87fef1cbaf26f43e37628b328fa0b72a57e8802667076f389dece1e7aa8f3fad",
     "message_id": 382,
     "published_at": "2026-12-01T17:18:59.215294+03:00"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "2026-12-01:queue:5",
+    "category": "soloviev",
+    "headline": "Опрос: 50 % украинцев ставят мир выше победы любой ценой",
+    "source_ids": [
+      "196ab57fd71b14f18b46e7502ced0d5d56eea74ecca1d1e393ae602b295cfd23"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394837",
+    "photo_kind": "photo",
+    "created_at": "2026-12-01T19:27:54.470004+03:00",
+    "fingerprint": "d016145c3bfd4874553da0ed8d5c5d2dc98f678dfd8931e3e4816e1415b69aef"
   }
 ]
