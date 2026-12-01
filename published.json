@@ -1386,5 +1386,20 @@
     "fingerprint": "e83ae4a831df78169caf1eb5d116937b5fc1394420c97afff9ada3c8040794de",
     "message_id": 378,
     "published_at": "2026-12-01T09:08:08.868748+03:00"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "2026-12-01:queue:1",
+    "category": "own",
+    "headline": "Баста стал «Артистом года» в рейтинге VK Музыка за 2026 г.",
+    "source_ids": [
+      "98371b3b5c50d08cc1fed947c395ce9b791ccd41d9a4164db3abf3715f973a30"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-01T10:08:58.564942+03:00",
+    "fingerprint": "d24d12a1d14cf2b7e6dc25713e28a42ef07d9abc55a858ae9df0a128198d2683"
   }
 ]
