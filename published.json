@@ -1437,5 +1437,20 @@
     "fingerprint": "45dee64b1489f526a33758b9ef5d5fd7801914036ee310a6149e5f64aa7f8264",
     "message_id": 381,
     "published_at": "2026-12-01T15:02:42.531826+03:00"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "2026-12-01:queue:4",
+    "category": "regional",
+    "headline": "В Татарстане с 1 января 2027 года введут налог на непроданные квартиры",
+    "source_ids": [
+      "f9610c76fe294dfae8975e60c704b2cab5ce829365dc14d5611dcc5aa7edd989"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-01T17:18:56.970359+03:00",
+    "fingerprint": "87fef1cbaf26f43e37628b328fa0b72a57e8802667076f389dece1e7aa8f3fad"
   }
 ]
