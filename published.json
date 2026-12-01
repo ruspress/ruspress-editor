@@ -1471,5 +1471,20 @@
     "fingerprint": "d016145c3bfd4874553da0ed8d5c5d2dc98f678dfd8931e3e4816e1415b69aef",
     "message_id": 383,
     "published_at": "2026-12-01T19:27:56.814011+03:00"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "2026-12-01:queue:6",
+    "category": "own",
+    "headline": "Кибербезопасность по подписке: варианты защиты без собственного ИБ‑отдела",
+    "source_ids": [
+      "cbbca7a0db6e6030bafb2b5ce6c5db568c25f27ae04f65b20b6b2526a6d290fb"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-01T21:26:59.986003+03:00",
+    "fingerprint": "35e90e2c64a97977da2b3c652e988fa7b81a7bde1363b5efba7f2107c7e16ba7"
   }
 ]
