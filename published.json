@@ -1522,5 +1522,20 @@
     "fingerprint": "8f4bf1a6c3a9258de3d7e4aef66b16002888a8fef281bcb08163e783fd6997b3",
     "message_id": 386,
     "published_at": "2026-12-02T10:07:49.759174+03:00"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "2026-12-02:queue:2",
+    "category": "soloviev",
+    "headline": "221 год со дня Аустерлицкого сражения: исторический обзор",
+    "source_ids": [
+      "cadfef4ee58ebdad28bd10574717bd29fc2aee096f69bf15a62a108992d571db"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394948",
+    "photo_kind": "photo",
+    "created_at": "2026-12-02T12:44:28.883598+03:00",
+    "fingerprint": "951a272504acbc81abecc738e1a46ebb5856c6c2d72279205c85493753503536"
   }
 ]
