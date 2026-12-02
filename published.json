@@ -1488,5 +1488,20 @@
     "fingerprint": "35e90e2c64a97977da2b3c652e988fa7b81a7bde1363b5efba7f2107c7e16ba7",
     "message_id": 384,
     "published_at": "2026-12-01T21:27:02.691015+03:00"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "2026-12-02:queue:0",
+    "category": "federal",
+    "headline": "Мишустин назначил Андрея Потемкина главой Росавиации",
+    "source_ids": [
+      "2996967d3fa59c7cd0966ea4aa710bc1f923d2bb7266ec420b01d08ba76c0f51"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-02T09:00:25.290931+03:00",
+    "fingerprint": "edaba747e7b61c011601e9c1e512a7723cf28fc3107977df38f5cb37b82bf948"
   }
 ]
