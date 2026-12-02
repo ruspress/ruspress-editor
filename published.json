@@ -1531,11 +1531,13 @@
     "source_ids": [
       "cadfef4ee58ebdad28bd10574717bd29fc2aee096f69bf15a62a108992d571db"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
-    "photo_source": "https://t.me/SolovievLive/394948",
-    "photo_kind": "photo",
+    "photo_source": null,
+    "photo_kind": null,
     "created_at": "2026-12-02T12:44:28.883598+03:00",
-    "fingerprint": "951a272504acbc81abecc738e1a46ebb5856c6c2d72279205c85493753503536"
+    "fingerprint": "951a272504acbc81abecc738e1a46ebb5856c6c2d72279205c85493753503536",
+    "message_id": 387,
+    "published_at": "2026-12-02T12:44:30.763546+03:00"
   }
 ]
