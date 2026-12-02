@@ -1505,5 +1505,20 @@
     "fingerprint": "edaba747e7b61c011601e9c1e512a7723cf28fc3107977df38f5cb37b82bf948",
     "message_id": 385,
     "published_at": "2026-12-02T09:00:27.425837+03:00"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "2026-12-02:queue:1",
+    "category": "soloviev",
+    "headline": "Кирилл Дмитриев сравнил дефицит бюджета России с западными странами",
+    "source_ids": [
+      "c19e3397ba86924aa12a8a4ff5831776e9239650ab21c883ce0af4fb2c61468f"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394925",
+    "photo_kind": "video",
+    "created_at": "2026-12-02T10:07:47.736712+03:00",
+    "fingerprint": "8f4bf1a6c3a9258de3d7e4aef66b16002888a8fef281bcb08163e783fd6997b3"
   }
 ]
