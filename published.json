@@ -1556,5 +1556,20 @@
     "fingerprint": "aebf8052fd49b076a8b4b76ed74074c31cf952ebdce5726c4f6067d7d72996e3",
     "message_id": 388,
     "published_at": "2026-12-02T14:58:23.930155+03:00"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "2026-12-02:queue:4",
+    "category": "soloviev",
+    "headline": "Эммануэль Макрон прокомментировал влияние иностранных политиков на выборы",
+    "source_ids": [
+      "fb17af10f08af3979d9f947738a0cf7e0685c2a13a61c5d3a8b9c18bd5a2fcaf"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/394982",
+    "photo_kind": "video",
+    "created_at": "2026-12-02T17:06:08.180912+03:00",
+    "fingerprint": "f3c9184917142a7716821a6a05f2b5aa1bc6c2fbe2c762ca09d6ba0c1fe3e37f"
   }
 ]
