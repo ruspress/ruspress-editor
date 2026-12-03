@@ -1658,5 +1658,20 @@
     "fingerprint": "c1bfbc077be97bf70af0c135ebd1fbc5c7decc93230de7ecd1b7a81db90e0fff",
     "message_id": 394,
     "published_at": "2026-12-03T13:10:51.989951+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "2026-12-03:queue:3",
+    "category": "federal",
+    "headline": "Министр энергетики РФ Сергей Цивилев подтвердил устойчивую работу энергосистемы",
+    "source_ids": [
+      "8484ef899af84a9b4a221f6bacd3b3adf2cbd31f680707f95714be0f523c6697"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-03T15:32:59.146779+03:00",
+    "fingerprint": "7a621f1aa00c54d0cad86aab9f83519748c785359e3130baced69ac9bb49c6de"
   }
 ]
