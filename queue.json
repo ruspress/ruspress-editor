@@ -253,52 +253,6 @@
     "date": "queue"
   },
   {
-    "category": "soloviev",
-    "headline": "Дания прекращает упрощённую защиту для жителей некоторых регионов Украины",
-    "text": "Denmark has announced that the simplified protection regime for Ukrainian residents will no longer apply to those whose last permanent residence was in one of 14 regions considered less affected by the war.\n\nThe list includes Cherkasy, Chernihiv, Ivano‑Frankivsk, Khmelnytskyi, and Kirovohrad.\n\nThe restriction also covers internally displaced persons whose last address was in these regions.\n\nAccording to an official statement from Danish authorities, published by Solovyov LIVE.",
-    "message": "<b>Дания прекращает упрощённую защиту для жителей некоторых регионов Украины</b>\n\nDenmark has announced that the simplified protection regime for Ukrainian residents will no longer apply to those whose last permanent residence was in one of 14 regions considered less affected by the war.\n\nThe list includes Cherkasy, Chernihiv, Ivano‑Frankivsk, Khmelnytskyi, and Kirovohrad.\n\nThe restriction also covers internally displaced persons whose last address was in these regions.\n\nAccording to an official statement from Danish authorities, published by Solovyov LIVE.\n\n<a href=\"https://t.me/SolovievLive/395099\">Источник: СОЛОВЬЁВ LIVE</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "b168892a3baabe1191240b3a699a54ecd00cade2d3ab8f4403239647859319ca"
-    ],
-    "sources": [
-      {
-        "id": "b168892a3baabe1191240b3a699a54ecd00cade2d3ab8f4403239647859319ca",
-        "source": "СОЛОВЬЁВ LIVE",
-        "title": "Дания прекращает предоставлять упрощённую защиту жителям ряда регионов Украины — правительство страны",
-        "summary": "Дания прекращает предоставлять упрощённую защиту жителям ряда регионов Украины — правительство страны\n\n«Лица из Украины, последнее место постоянного проживания которых находилось в одном из 14 регионов, признанных менее затронутыми войной, больше не могут получить разрешение на проживание по специальному закону», — говорится в официальном сообщении датских властей.\n\nОграничения распространяются также на внутренне перемещённых лиц, последним местом постоянного проживания которых была одна из этих областей. В список вошли Черкасская, Черновицкая, Ивано-Франковская, Хмельницкая, Кировоградская, К",
-        "link": "https://t.me/SolovievLive/395099",
-        "age": 1233,
-        "media_kind": "photo",
-        "timestamp": 1796211473.0
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "Denmark stops simplified protection for residents of 14 Ukrainian regions",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Дания прекращает предоставлять упрощённую защиту жителям ряда регионов Украины — правительство страны «Лица из Украины, последнее место постоянного проживания которых находилось в одном из 14 регионов, признанных менее затронутыми войной, больше не могут получить разрешение на проживание по специальному закону», — говорится в официальном сообщении датских властей.",
-            "id": 1
-          },
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Ограничения распространяются также на внутренне перемещённых лиц, последним местом постоянного проживания которых была одна из этих областей. В список вошли Черкасская, Черновицкая, Ивано-Франковская, Хмельницкая, Кировоградская, К",
-            "id": 2
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1796210917.373731,
-    "queued_at": "2026-12-02T14:59:10.373738+03:00",
-    "date": "queue"
-  },
-  {
     "category": "regional",
     "headline": "В России более 11 млн человек живут с ограничениями по здоровью, сообщает вице‑премьер Голикова",
     "text": "Вице‑премьер Татьяна Голикова в интервью «Коммерсанту» отметила, что число россиян с ограничениями по здоровью превышает 11 млн человек, из которых 57 % старше 60 лет. По её словам, для этой группы разрабатываются отдельные меры поддержки.",
