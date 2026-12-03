@@ -1641,5 +1641,20 @@
     "fingerprint": "d314ebf34589daca1edd044a168cf12c9e92cf31a638f4370064a44a30508752",
     "message_id": 393,
     "published_at": "2026-12-03T10:20:32.295527+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "2026-12-03:queue:2",
+    "category": "soloviev",
+    "headline": "Дания прекращает упрощённую защиту для жителей некоторых регионов Украины",
+    "source_ids": [
+      "b168892a3baabe1191240b3a699a54ecd00cade2d3ab8f4403239647859319ca"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395099",
+    "photo_kind": "photo",
+    "created_at": "2026-12-03T13:10:49.269548+03:00",
+    "fingerprint": "c1bfbc077be97bf70af0c135ebd1fbc5c7decc93230de7ecd1b7a81db90e0fff"
   }
 ]
