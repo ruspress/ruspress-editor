@@ -1718,11 +1718,13 @@
     "source_ids": [
       "2816a90672eef7dcbd664e9360f86d1e57631390106b84d760fa79bbfff35892"
     ],
-    "status": "pending",
+    "status": "delivery_unknown",
     "has_photo": false,
     "photo_source": "https://t.me/SolovievLive/395159",
     "photo_kind": "video",
     "created_at": "2026-12-03T22:14:20.389303+03:00",
-    "fingerprint": "54994a7fdffc353cf5528adedbfb5188a5ff320f52f8fa9ac5a13237e978a720"
+    "fingerprint": "54994a7fdffc353cf5528adedbfb5188a5ff320f52f8fa9ac5a13237e978a720",
+    "recovery_note": "Interrupted sending; verify in Telegram. No automatic resend.",
+    "recovered_at": "2026-12-03T22:14:23.273168+03:00"
   }
 ]
