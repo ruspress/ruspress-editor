@@ -1709,5 +1709,20 @@
     "fingerprint": "4b6ea7094ff107239a7c0912e038f7861c1f55deb9f98ef2632721894469838c",
     "message_id": 397,
     "published_at": "2026-12-03T20:13:59.146574+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "2026-12-03:queue:6",
+    "category": "soloviev",
+    "headline": "Политолог Юрий Светов о технологиях СССР и деятельности USAID",
+    "source_ids": [
+      "2816a90672eef7dcbd664e9360f86d1e57631390106b84d760fa79bbfff35892"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395159",
+    "photo_kind": "video",
+    "created_at": "2026-12-03T22:14:20.389303+03:00",
+    "fingerprint": "54994a7fdffc353cf5528adedbfb5188a5ff320f52f8fa9ac5a13237e978a720"
   }
 ]
