@@ -1624,5 +1624,20 @@
     "fingerprint": "00440b2624803b791b2329f804c08c96d864bbbcfcfd0bce572ab9a3d3bad266",
     "message_id": 392,
     "published_at": "2026-12-03T09:12:09.017900+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "2026-12-03:queue:1",
+    "category": "regional",
+    "headline": "Прокуратура Ростовской области требует 13 млн рублей с бывшего главы Пролетарского района",
+    "source_ids": [
+      "e70ac1dc80bfd435f5bb386233aa5b291ce2cea7180601836da69ed89e3dc202"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-03T10:20:30.075250+03:00",
+    "fingerprint": "d314ebf34589daca1edd044a168cf12c9e92cf31a638f4370064a44a30508752"
   }
 ]
