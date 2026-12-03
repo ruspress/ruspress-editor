@@ -1675,5 +1675,20 @@
     "fingerprint": "7a621f1aa00c54d0cad86aab9f83519748c785359e3130baced69ac9bb49c6de",
     "message_id": 395,
     "published_at": "2026-12-03T15:33:01.498072+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "2026-12-03:queue:4",
+    "category": "soloviev",
+    "headline": "Соловьёв: монолог о пузыре ИИ, НАТО и доверии Западу",
+    "source_ids": [
+      "b6b9b4357919654d9dd3e60c793b7f30d2d73e0ed304884358e824d79f1c1a22"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395135",
+    "photo_kind": "photo",
+    "created_at": "2026-12-03T18:05:45.496951+03:00",
+    "fingerprint": "af25722bebc9794050bdfb2f872c161e3e3f94a0d7e65c1fa7d110c55bfa539a"
   }
 ]
