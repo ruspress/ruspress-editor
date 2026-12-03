@@ -1607,5 +1607,20 @@
     "fingerprint": "483594c5fdadaa85b4a5ba200c3099ce57392238e0c479fd9154ad34481c8f5a",
     "message_id": 391,
     "published_at": "2026-12-02T21:36:55.517500+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "2026-12-03:queue:0",
+    "category": "federal",
+    "headline": "Великобритания включила ИКС Холдинг в санкционный список",
+    "source_ids": [
+      "c5515cdac4cdc6c7dbfbc047fb849019783cbc316597c55dc1acc33f2da84e01"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-03T09:12:06.157876+03:00",
+    "fingerprint": "00440b2624803b791b2329f804c08c96d864bbbcfcfd0bce572ab9a3d3bad266"
   }
 ]
