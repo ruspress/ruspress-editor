@@ -1828,5 +1828,20 @@
     "fingerprint": "31c1821539cf68dfb27bc16136bb52f7dbac32d06f5e91fd56ad65985cbfff11",
     "message_id": 403,
     "published_at": "2026-12-04T13:53:38.599463+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:6",
+    "category": "regional",
+    "headline": "Трафик в торговых центрах России в «чёрную пятницу» снизился на 2,2 %",
+    "source_ids": [
+      "5101af511ee4fd00f41e0952fea82ca22ce14d7e847e37f1a947921410270ea1"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-04T14:56:43.865316+03:00",
+    "fingerprint": "71a74b48bfc90d3626affbb70a20d19fddf7d179977b18447930d31c3a1adf0c"
   }
 ]
