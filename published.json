@@ -1871,11 +1871,13 @@
     "source_ids": [
       "cb3c685b9365625dfca47cd989023daf82b562d3b94c720a6aa019bfdf53cfca"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-04T17:34:34.861182+03:00",
-    "fingerprint": "99d09e54fb932e3f22380b9ef6566fbf4b6b9fa777ca2a2ecea9cf0faa0c8897"
+    "fingerprint": "99d09e54fb932e3f22380b9ef6566fbf4b6b9fa777ca2a2ecea9cf0faa0c8897",
+    "message_id": 406,
+    "published_at": "2026-12-04T17:34:37.128263+03:00"
   }
 ]
