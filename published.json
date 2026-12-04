@@ -1879,5 +1879,20 @@
     "fingerprint": "99d09e54fb932e3f22380b9ef6566fbf4b6b9fa777ca2a2ecea9cf0faa0c8897",
     "message_id": 406,
     "published_at": "2026-12-04T17:34:37.128263+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:9",
+    "category": "federal",
+    "headline": "Россия изучает поставки нефтегазового оборудования в Сенегал",
+    "source_ids": [
+      "ecaabccaf13f5ae85fab425154f936cb4421a61fd286d3492c5c968adc720380"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-12-04T18:43:40.165854+03:00",
+    "fingerprint": "43cd14ac69b1a178b9b9d51ee2425d46312d0d3dabb6e82669f50b0f7b14671f"
   }
 ]
