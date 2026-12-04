@@ -1947,5 +1947,20 @@
     "fingerprint": "9b923423236a41fd494ce9b7ee73f19daf54e3887a27851f34044c1c6b6a5982",
     "message_id": 410,
     "published_at": "2026-12-04T21:43:30.760397+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:13",
+    "category": "federal",
+    "headline": "МВД РФ назвал аргументы Лондона и Парижа по стенограмме Макрона‑Бернема необоснованными",
+    "source_ids": [
+      "0fd37641d2a026ee63d4bdd406f0a591cee9ac606fc5030fe316bcdf3fa54075"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-04T22:53:14.597773+03:00",
+    "fingerprint": "2f7a6b70a9744bc0ece24e492ee4cbfb3df0c8b9019afdc8fe477391d4ac2c83"
   }
 ]
