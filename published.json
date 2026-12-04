@@ -1913,5 +1913,20 @@
     "fingerprint": "6ba30d19efbfefcd8ddb8ae6de5cd8d6355ad24cb4eed8244ad45056b2ef6acb",
     "message_id": 408,
     "published_at": "2026-12-04T19:42:04.631000+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:11",
+    "category": "soloviev",
+    "headline": "Германия передаст Украине дополнительные ракеты IRIS‑T SLM",
+    "source_ids": [
+      "ed91169b460b179e98a6ece378b389b5d893f9fe169aa97680662b8c50448bbe"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395287",
+    "photo_kind": "photo",
+    "created_at": "2026-12-04T20:43:16.609720+03:00",
+    "fingerprint": "a2a22e6fdd9297eeb8ec376b563b861e8784b3f0b3af048baabcc8c2e356972b"
   }
 ]
