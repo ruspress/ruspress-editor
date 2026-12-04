@@ -1845,5 +1845,20 @@
     "fingerprint": "71a74b48bfc90d3626affbb70a20d19fddf7d179977b18447930d31c3a1adf0c",
     "message_id": 404,
     "published_at": "2026-12-04T14:56:47.342837+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:7",
+    "category": "regional",
+    "headline": "Новак и губернатор Калининградской области обсудили топливообеспечение региона",
+    "source_ids": [
+      "3e8a670c5fe973dde19adc5dd3f6f3abc2ab85759743561ddd2005272886ab90"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-04T16:13:05.689871+03:00",
+    "fingerprint": "0e807babbb0c25932cfed4369f7e87ea11686e7c24dd458a86d36ce6876c2b86"
   }
 ]
