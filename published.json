@@ -1905,11 +1905,13 @@
     "source_ids": [
       "78f6d77577ce948f6cab5a6b97a49d822d2335a4ecb54e73a7e7304bf5c39737"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-04T19:42:02.439217+03:00",
-    "fingerprint": "6ba30d19efbfefcd8ddb8ae6de5cd8d6355ad24cb4eed8244ad45056b2ef6acb"
+    "fingerprint": "6ba30d19efbfefcd8ddb8ae6de5cd8d6355ad24cb4eed8244ad45056b2ef6acb",
+    "message_id": 408,
+    "published_at": "2026-12-04T19:42:04.631000+03:00"
   }
 ]
