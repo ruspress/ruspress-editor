@@ -1726,5 +1726,20 @@
     "fingerprint": "54994a7fdffc353cf5528adedbfb5188a5ff320f52f8fa9ac5a13237e978a720",
     "recovery_note": "Interrupted sending; verify in Telegram. No automatic resend.",
     "recovered_at": "2026-12-03T22:14:23.273168+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:0",
+    "category": "federal",
+    "headline": "Илон Маск назвал устаревшие криптографические протоколы небезопасными",
+    "source_ids": [
+      "f3c5cd5217f143e3368e910f70feaf8cbf063b34537b589b1d7dd5b640f21b84"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-04T08:05:26.930718+03:00",
+    "fingerprint": "d6040f225b1c20d73e7a04c9dc393434315bcef2db424041828653c8cff1411f"
   }
 ]
