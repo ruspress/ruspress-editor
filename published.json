@@ -1811,5 +1811,20 @@
     "fingerprint": "5b8ae0f443aaf1e40cbfa4501cd28d10f6e08bdaec828cd276699be2ff390da5",
     "message_id": 402,
     "published_at": "2026-12-04T12:51:34.218553+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:5",
+    "category": "own",
+    "headline": "Театр песни «ЯР» и «Бурановские бабушки» выступят с совместным концертом 1 декабря 2026 г.",
+    "source_ids": [
+      "401001c1f747f1038f225cd20e3ffe1815480d39ef9787ecc4a6d48c396cfac7"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-04T13:53:36.237202+03:00",
+    "fingerprint": "31c1821539cf68dfb27bc16136bb52f7dbac32d06f5e91fd56ad65985cbfff11"
   }
 ]
