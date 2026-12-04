@@ -1777,5 +1777,20 @@
     "fingerprint": "da149f64a92f0fec431186840c0627e378ceca5918abd87c24668a5323528894",
     "message_id": 400,
     "published_at": "2026-12-04T10:06:11.006441+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "2026-12-04:queue:3",
+    "category": "federal",
+    "headline": "В медицинских и социальных учреждениях России вводят масочный режим из‑за роста гриппа",
+    "source_ids": [
+      "7c7618470286d63c01f486fff540e50c14618d6e12d25e3851c38c7c2711578e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-04T11:39:39.102752+03:00",
+    "fingerprint": "5c63538ffdc45fae00e8f163e88948bf0d869a52a76e7d36bb2a1678b464ab05"
   }
 ]
