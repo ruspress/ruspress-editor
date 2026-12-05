@@ -2083,5 +2083,20 @@
     "fingerprint": "216bd98a23a82a2ff9821a1fdf482e8db4468ee60566253ad4a3c096e0089d10",
     "message_id": 418,
     "published_at": "2026-12-05T15:24:16.361789+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:7",
+    "category": "federal",
+    "headline": "Трамп назвал выборы в Бразилии нечестными, но выразил симпатию к Луле",
+    "source_ids": [
+      "55c56167971cc550ddf0c4c60db4cad9b3dab67d8d19a6d3e568eb93969bf183"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-05T16:40:26.141358+03:00",
+    "fingerprint": "d5e59899e2314ad5a545be76548f5751a20d321e36c9c1f6eac3e489d081d67d"
   }
 ]
