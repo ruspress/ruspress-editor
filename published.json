@@ -2049,5 +2049,20 @@
     "fingerprint": "78db24712b99ee3a1a669bebfa7738a1b580cc410881e9267dec33d520aa5fed",
     "message_id": 416,
     "published_at": "2026-12-05T13:26:53.444638+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:5",
+    "category": "own",
+    "headline": "Школьники знакомятся с инженерным делом на заводе «Подольсккабель»",
+    "source_ids": [
+      "cd50ec20ceba2f4efce17ba1d16a21275e88ba1858248aec60584224f14710ba"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-05T14:25:38.559541+03:00",
+    "fingerprint": "14335dd00e4a727b9f4d8783099ac7fd2e5a31d49f86f7309dfce019e8627746"
   }
 ]
