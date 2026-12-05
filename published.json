@@ -2007,11 +2007,13 @@
     "source_ids": [
       "7e4d73c848793c278b1fb83e8d8ac31f25a7d7aea4482f5cfdf1fe5be868356e"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-05T11:19:45.231491+03:00",
-    "fingerprint": "442cd6eec5bf1e97a78b59b177c12782948211e1eb8319b4d336a5c9bd71cdce"
+    "fingerprint": "442cd6eec5bf1e97a78b59b177c12782948211e1eb8319b4d336a5c9bd71cdce",
+    "message_id": 414,
+    "published_at": "2026-12-05T11:19:47.084196+03:00"
   }
 ]
