@@ -2032,5 +2032,20 @@
     "fingerprint": "7066a90a5dcacc382658d10a6ff411419f1e7452d01115b9e3ce3b2a28822e35",
     "message_id": 415,
     "published_at": "2026-12-05T12:24:38.505066+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:4",
+    "category": "federal",
+    "headline": "Во Франции планируют назначить временного поверенного по делам России",
+    "source_ids": [
+      "f70abeb1efb26cd5f5cf32a13970e233ad7b7595b45845408c09425a033cbbed"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-05T13:26:50.899862+03:00",
+    "fingerprint": "78db24712b99ee3a1a669bebfa7738a1b580cc410881e9267dec33d520aa5fed"
   }
 ]
