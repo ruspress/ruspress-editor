@@ -2185,5 +2185,20 @@
     "fingerprint": "2cde76ca7fc9b9c5aac5cf6aca9a4ea22c557333cfaec0f22c6f1660ac65845d",
     "message_id": 424,
     "published_at": "2026-12-05T21:13:52.075025+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:13",
+    "category": "federal",
+    "headline": "Warren Buffett buried in Omaha in private ceremony",
+    "source_ids": [
+      "e08f1545dcc1808b5040ff1e59ddd45ac084181d108f76406643a2299d235d1c"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-12-05T22:14:50.250970+03:00",
+    "fingerprint": "7bf9459f83d3a5e1342525bdced987e78ccbdd4ff5fe816afa09b0554904cf5f"
   }
 ]
