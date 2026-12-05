@@ -1981,5 +1981,20 @@
     "fingerprint": "ed80a9af8109b7c422a15535bb697e5b06f7e7511cc7bd628f688b608c4a0918",
     "message_id": 412,
     "published_at": "2026-12-05T08:55:31.772788+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:1",
+    "category": "own",
+    "headline": "Лазерные технологии внедряются в малый и средний бизнес России",
+    "source_ids": [
+      "8645314e1fa3e353c9ff16d8698390f3214728694a357cd060244556e3f7347f"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-05T09:59:12.806199+03:00",
+    "fingerprint": "a3c553807ef9184067e97f43603ecba1142c50a09d3cf6462a96a20a555188e9"
   }
 ]
