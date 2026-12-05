@@ -2126,11 +2126,13 @@
     "source_ids": [
       "837dd8a5d99693035f2ecd0ab6d11db37cc33bdd1e9b591ba16dc7d2951c3870"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
     "photo_source": null,
     "photo_kind": null,
     "created_at": "2026-12-05T18:17:02.003252+03:00",
-    "fingerprint": "a7f2d7cf3c096739f7ade356747fefe95768ae9ff60f4c2fa876a6d27eecbafc"
+    "fingerprint": "a7f2d7cf3c096739f7ade356747fefe95768ae9ff60f4c2fa876a6d27eecbafc",
+    "message_id": 421,
+    "published_at": "2026-12-05T18:17:03.706078+03:00"
   }
 ]
