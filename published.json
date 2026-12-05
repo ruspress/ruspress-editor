@@ -2117,5 +2117,20 @@
     "fingerprint": "f876aeffa345c2c68d9b47765ecb13d86ed61f37b8b3bbfced23b1e730f19101",
     "message_id": 420,
     "published_at": "2026-12-05T17:29:54.160788+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:9",
+    "category": "regional",
+    "headline": "РГГУ передаст исторический корпус Большому театру",
+    "source_ids": [
+      "837dd8a5d99693035f2ecd0ab6d11db37cc33bdd1e9b591ba16dc7d2951c3870"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-12-05T18:17:02.003252+03:00",
+    "fingerprint": "a7f2d7cf3c096739f7ade356747fefe95768ae9ff60f4c2fa876a6d27eecbafc"
   }
 ]
