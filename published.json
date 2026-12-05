@@ -1964,5 +1964,20 @@
     "fingerprint": "2f7a6b70a9744bc0ece24e492ee4cbfb3df0c8b9019afdc8fe477391d4ac2c83",
     "message_id": 411,
     "published_at": "2026-12-04T22:53:17.951015+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:0",
+    "category": "soloviev",
+    "headline": "США не препятствуют поставке ракет Patriot Украине, но отмечают нехватку перехватчиков",
+    "source_ids": [
+      "a629a34e4f5d99a6c19af0a6bd811fba2c4d6ae8484e4e6ad4bac68d9aef2bbc"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395314",
+    "photo_kind": "photo",
+    "created_at": "2026-12-05T08:55:28.662443+03:00",
+    "fingerprint": "ed80a9af8109b7c422a15535bb697e5b06f7e7511cc7bd628f688b608c4a0918"
   }
 ]
