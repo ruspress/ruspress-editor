@@ -49,55 +49,6 @@
     "date": "queue"
   },
   {
-    "category": "federal",
-    "headline": "Warren Buffett buried in Omaha in private ceremony",
-    "text": "American billionaire investor Warren Buffett was laid to rest in his hometown of Omaha, Nebraska, in a closed ceremony on 3 December. The burial took place at Forest‑Lawn Cemetery and was attended by three of his children and his sister. The ceremony also marked the final resting place of his first wife, Susan, who died in 2004.",
-    "message": "<b>Warren Buffett buried in Omaha in private ceremony</b>\n\nAmerican billionaire investor Warren Buffett was laid to rest in his hometown of Omaha, Nebraska, in a closed ceremony on 3 December. The burial took place at Forest‑Lawn Cemetery and was attended by three of his children and his sister. The ceremony also marked the final resting place of his first wife, Susan, who died in 2004.\n\n<a href=\"https://www.kommersant.ru/doc/9164306\">Источник: Коммерсантъ</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "e08f1545dcc1808b5040ff1e59ddd45ac084181d108f76406643a2299d235d1c"
-    ],
-    "sources": [
-      {
-        "id": "e08f1545dcc1808b5040ff1e59ddd45ac084181d108f76406643a2299d235d1c",
-        "source": "Коммерсантъ",
-        "title": "Уоррена Баффетта похоронили в его родном городе на закрытой церемонии",
-        "summary": "Американский инвестор-миллиардер Уоррен Баффетт был похоронен в своем родном городе Омаха, рассказала его семья агентству Associated Press. Церемония прошла 3 декабря на кладбище Форест-Лон в присутствии троих детей бизнесмена и его сестры; там же в 2004 году похоронили его первую жену Сьюзен.",
-        "link": "https://www.kommersant.ru/doc/9164306",
-        "age": 1208
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "Warren Buffett was buried in Omaha on 3 December at Forest‑Lawn Cemetery in a closed ceremony attended by three children and his sister.",
-        "fragments": [
-          {
-            "source": "Коммерсантъ",
-            "text": "Уоррена Баффетта похоронили в его родном городе на закрытой церемонии Американский инвестор-миллиардер Уоррен Баффетт был похоронен в своем родном городе Омаха, рассказала его семья агентству Associated Press. Церемония прошла 3 декабря на кладбище Форест-Лон в присутствии троих детей бизнесмена и его сестры; там же в 2004 году похоронили его первую жену Сьюзен. Церемония была закрытой.",
-            "id": 1
-          }
-        ]
-      },
-      {
-        "claim": "The burial also marked the final resting place of his first wife, Susan, who died in 2004.",
-        "fragments": [
-          {
-            "source": "Коммерсантъ",
-            "text": "Уоррена Баффетта похоронили в его родном городе на закрытой церемонии Американский инвестор-миллиардер Уоррен Баффетт был похоронен в своем родном городе Омаха, рассказала его семья агентству Associated Press. Церемония прошла 3 декабря на кладбище Форест-Лон в присутствии троих детей бизнесмена и его сестры; там же в 2004 году похоронили его первую жену Сьюзен. Церемония была закрытой.",
-            "id": 1
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1796444825.284691,
-    "queued_at": "2026-12-05T07:57:13.284696+03:00",
-    "date": "queue"
-  },
-  {
     "category": "soloviev",
     "headline": "Nvidia CEO Jensen Huang answered \"I don't know\" and \"I don't remember\" 260 times in US congressional hearing",
     "text": "During a closed hearing before the House Foreign Affairs Committee and the Special Committee on the Chinese Communist Party, Nvidia chief Jensen Huang was asked numerous questions about technology and national security. According to the transcript released by members of the House, he answered \"I don’t know\" 122 times and \"I don’t remember\" 138 times, a total of 260 responses. Lawmakers said the answers reflected a deep lack of understanding of national‑security issues.",
