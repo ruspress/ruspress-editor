@@ -2015,5 +2015,20 @@
     "fingerprint": "442cd6eec5bf1e97a78b59b177c12782948211e1eb8319b4d336a5c9bd71cdce",
     "message_id": 414,
     "published_at": "2026-12-05T11:19:47.084196+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05:queue:3",
+    "category": "soloviev",
+    "headline": "Песков: участники, желающие затянуть переговоры по Украине до 2029 года, не нужны за столом",
+    "source_ids": [
+      "ff128da044af45527e4e78f85911f4c470962ece251e477cc54faba8d83834e0"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395337",
+    "photo_kind": "photo",
+    "created_at": "2026-12-05T12:24:36.345579+03:00",
+    "fingerprint": "7066a90a5dcacc382658d10a6ff411419f1e7452d01115b9e3ce3b2a28822e35"
   }
 ]
