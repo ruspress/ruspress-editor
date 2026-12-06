@@ -2355,5 +2355,20 @@
     "fingerprint": "e9ba1aab05587d2da0ce193b2d5a0e4e00f2a5f5ad0fef98483ffeb6f05d571c",
     "message_id": 434,
     "published_at": "2026-12-06T17:28:16.744935+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:9",
+    "category": "regional",
+    "headline": "Аэропорт Внуково работает по согласованию с органами в связи с ограничениями воздушного пространства",
+    "source_ids": [
+      "f400271a30c02eb68b54083052a888d19fdd636525eb5d53e3671d4344953104"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-06T18:17:40.618348+03:00",
+    "fingerprint": "cdc22d3dd2eea021f1a81bb6c57eaf77f2415155256172b89d1f8591b7b18038"
   }
 ]
