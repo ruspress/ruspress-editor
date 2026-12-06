@@ -2381,11 +2381,13 @@
     "source_ids": [
       "cad2411ccc76d86f16e966ab4aba57faefcaa69bc894a6bc9fea96cc4f6284e9"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-06T19:18:13.205395+03:00",
-    "fingerprint": "dddcdbc424c3732760a4bc06c49e4d8e30a067471325547f579ea19c1a99802f"
+    "fingerprint": "dddcdbc424c3732760a4bc06c49e4d8e30a067471325547f579ea19c1a99802f",
+    "message_id": 436,
+    "published_at": "2026-12-06T19:18:15.541962+03:00"
   }
 ]
