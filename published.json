@@ -2219,5 +2219,20 @@
     "fingerprint": "45c5be64c13ec017f0aff9420c9e4ab52637b86a6790a741189929c542e57871",
     "message_id": 426,
     "published_at": "2026-12-06T08:54:06.809676+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:1",
+    "category": "regional",
+    "headline": "Шесть человек пострадали в ДТП с рейсовым автобусом и грузовиком в Свердловской области",
+    "source_ids": [
+      "ae1cf852f48eaac54750f8dccea8f14a8900cb2cad28ddb378c7eefb3852ed6e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-06T09:58:37.321925+03:00",
+    "fingerprint": "8ab600016c5b646bcf5dc82555d433993db9c6b46cd35148320f4bdc2dffd2fd"
   }
 ]
