@@ -2253,5 +2253,20 @@
     "fingerprint": "18e920150d012b9b2849f60255c76dd21c87c47532db2c522decc9ff91e87b25",
     "message_id": 428,
     "published_at": "2026-12-06T11:17:23.315572+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:3",
+    "category": "regional",
+    "headline": "Пожар в административно‑офисном здании в центре Москвы: площадь возгорания 560 кв. м",
+    "source_ids": [
+      "cd685f7c8975738a275eca97ad59b47a7f7764c89325d9a665de43c0b2389dad"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-12-06T12:21:31.993148+03:00",
+    "fingerprint": "d7ad6f0ebd32b7e7d1585f3cdd2db3b18472bd6014732ed3b366bae678403a6c"
   }
 ]
