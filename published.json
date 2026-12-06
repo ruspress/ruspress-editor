@@ -2287,5 +2287,20 @@
     "fingerprint": "bbeda20636076234312a486464f97c8e6d5ce17d09d48640bec7445ffcef2463",
     "message_id": 430,
     "published_at": "2026-12-06T13:23:44.389697+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:5",
+    "category": "own",
+    "headline": "Талибы запретили указывать имена женщин в медицинских документах",
+    "source_ids": [
+      "ae50a4dd975b6879d9e6b6e36da36866afe319469d9d31691f2d4e64efa77d6b"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-06T14:19:51.797545+03:00",
+    "fingerprint": "ddb855c57f96b47322b0ddb8c0846f0fe78eed77e98dc13f4de89d2e9f024f20"
   }
 ]
