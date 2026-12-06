@@ -2262,11 +2262,13 @@
     "source_ids": [
       "cd685f7c8975738a275eca97ad59b47a7f7764c89325d9a665de43c0b2389dad"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
     "photo_source": null,
     "photo_kind": null,
     "created_at": "2026-12-06T12:21:31.993148+03:00",
-    "fingerprint": "d7ad6f0ebd32b7e7d1585f3cdd2db3b18472bd6014732ed3b366bae678403a6c"
+    "fingerprint": "d7ad6f0ebd32b7e7d1585f3cdd2db3b18472bd6014732ed3b366bae678403a6c",
+    "message_id": 429,
+    "published_at": "2026-12-06T12:21:33.812858+03:00"
   }
 ]
