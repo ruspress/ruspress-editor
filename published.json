@@ -2423,5 +2423,20 @@
     "fingerprint": "355e8b44261c7e61fa970215e17b711ec7257024bddabac8434187985e4c8148",
     "message_id": 438,
     "published_at": "2026-12-06T21:13:58.735407+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:13",
+    "category": "soloviev",
+    "headline": "Минобороны Великобритании потеряло связь с почти половиной резервистов, планируемых к мобилизации",
+    "source_ids": [
+      "94ae499f82b733b53109af2cb3d82629bb7057ea6a53531067b440b2195f36f6"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395544",
+    "photo_kind": "photo",
+    "created_at": "2026-12-06T22:15:01.008026+03:00",
+    "fingerprint": "89819fe619a68f2577d7f5c3128d9592342121025598886bf2cf71ed4865b10d"
   }
 ]
