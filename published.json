@@ -2406,5 +2406,20 @@
     "fingerprint": "f9a1f34269c7940bc9969f53f17126a1c5c526c3a4441b36de1c8df96cead05e",
     "message_id": 437,
     "published_at": "2026-12-06T20:16:53.169029+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:12",
+    "category": "federal",
+    "headline": "OpenAI и Anthropic обнаружили уязвимости в криптографических алгоритмах",
+    "source_ids": [
+      "88e340c9ac4e52f86291a580ebccafdb61e81c29ab8aa3afef178d7e186ff4c2"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-06T21:13:56.231108+03:00",
+    "fingerprint": "355e8b44261c7e61fa970215e17b711ec7257024bddabac8434187985e4c8148"
   }
 ]
