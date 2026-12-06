@@ -2202,5 +2202,20 @@
     "fingerprint": "7bf9459f83d3a5e1342525bdced987e78ccbdd4ff5fe816afa09b0554904cf5f",
     "message_id": 425,
     "published_at": "2026-12-05T22:14:52.312044+03:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06:queue:0",
+    "category": "federal",
+    "headline": "Серебряную супницу эпохи Людовика XV продали на аукционе Christie’s за 12,125 млн фунтов",
+    "source_ids": [
+      "d8d9f58d6f40d76e01e9b8a134111cbbff923f164616f67044902a8bde1f0800"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-06T08:54:04.583793+03:00",
+    "fingerprint": "45c5be64c13ec017f0aff9420c9e4ab52637b86a6790a741189929c542e57871"
   }
 ]
