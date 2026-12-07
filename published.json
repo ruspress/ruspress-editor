@@ -2440,5 +2440,20 @@
     "fingerprint": "89819fe619a68f2577d7f5c3128d9592342121025598886bf2cf71ed4865b10d",
     "message_id": 439,
     "published_at": "2026-12-06T22:15:03.398663+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:0",
+    "category": "federal",
+    "headline": "В Южной Корее рекордные декабрьские ливни: 66,6 мм в Пхачжу",
+    "source_ids": [
+      "cf7ad245c31db6423719321a057e6e83290a21bf111ef6dfa13aba7c1ef7c0d8"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-07T08:13:52.260201+03:00",
+    "fingerprint": "4cbf3429fc3837d3b4cf474cc348748b271adac64ae0d6c7cb4fc5078a62f8fb"
   }
 ]
