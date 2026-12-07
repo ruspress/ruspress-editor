@@ -2610,5 +2610,20 @@
     "fingerprint": "951853ac7bde88f036b91465d781e92522eaf1b419f7f0383b6c670b8b8ff4c1",
     "message_id": 449,
     "published_at": "2026-12-07T19:57:30.452436+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:10",
+    "category": "federal",
+    "headline": "ЕС готов обсудить смягчение санкций против России при условии урегулирования конфликта в Украине",
+    "source_ids": [
+      "1c9d31c75e2ce48af523aed011f3f078c1dbb24a33435859beb5d36498e56130"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-07T21:00:11.739353+03:00",
+    "fingerprint": "7f1120a3e3c41b00db4f3aa2b64faf7fac860b3e7d42b836675ba381522341ab"
   }
 ]
