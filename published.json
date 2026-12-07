@@ -2457,5 +2457,20 @@
     "fingerprint": "4cbf3429fc3837d3b4cf474cc348748b271adac64ae0d6c7cb4fc5078a62f8fb",
     "message_id": 440,
     "published_at": "2026-12-07T08:13:55.022868+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:1",
+    "category": "regional",
+    "headline": "Тишковец прогнозирует оттепель в начале недели в Москве",
+    "source_ids": [
+      "101cd23681552f7e43a2e77b804bf28db8a0d343d2dd714750a3dadc125a2abc"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-07T09:04:09.592863+03:00",
+    "fingerprint": "20b79e542f78864518714c18f2d68afe80416bd08dd9e61783138b70df56ce35"
   }
 ]
