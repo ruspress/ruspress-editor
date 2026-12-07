@@ -2525,5 +2525,20 @@
     "fingerprint": "960804d6eea80abdae5fd9aaf1a26afb3bbf1b174f3d251e4de0b007f68160da",
     "message_id": 444,
     "published_at": "2026-12-07T13:45:42.839984+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:5",
+    "category": "regional",
+    "headline": "Жители Самары жалуются на соль на Московском шоссе",
+    "source_ids": [
+      "0e78b315f1d157e2c38771db361fb8862db61b6eec6c147877dc9602f21220da"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-07T14:52:03.876480+03:00",
+    "fingerprint": "dcd0e521cf169218565a6ca5ab3cf4754e5510a974d08d1cddec6aa846502172"
   }
 ]
