@@ -2542,5 +2542,20 @@
     "fingerprint": "dcd0e521cf169218565a6ca5ab3cf4754e5510a974d08d1cddec6aa846502172",
     "message_id": 445,
     "published_at": "2026-12-07T14:52:05.998162+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:6",
+    "category": "regional",
+    "headline": "В Самаре объявлено общественное обсуждение проекта крытого спортивного комплекса",
+    "source_ids": [
+      "abd68aa3fd5f14ef2ccd1e5ee5062a0445be28dbf22d8db83fe67a2df18a4265"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-12-07T16:02:15.925993+03:00",
+    "fingerprint": "310255a075c852f0a99409443a450fc2b7120896090cc3b652648ae8ff90c12d"
   }
 ]
