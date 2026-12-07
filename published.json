@@ -2508,5 +2508,20 @@
     "fingerprint": "ba373055612a370b520a982dcf69b7878d72189ac474b1fb1e507c373b69cdf5",
     "message_id": 443,
     "published_at": "2026-12-07T12:23:53.685239+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:4",
+    "category": "regional",
+    "headline": "В Башкирии из‑за метели ограничили движение транспорта на трассе М‑5",
+    "source_ids": [
+      "8a49585d53d63329f455f28f2288502d06507b78f9809eb5ba3bf9a35d708cb8"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-07T13:45:40.119173+03:00",
+    "fingerprint": "960804d6eea80abdae5fd9aaf1a26afb3bbf1b174f3d251e4de0b007f68160da"
   }
 ]
