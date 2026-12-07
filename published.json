@@ -2551,11 +2551,13 @@
     "source_ids": [
       "abd68aa3fd5f14ef2ccd1e5ee5062a0445be28dbf22d8db83fe67a2df18a4265"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
     "photo_source": null,
     "photo_kind": null,
     "created_at": "2026-12-07T16:02:15.925993+03:00",
-    "fingerprint": "310255a075c852f0a99409443a450fc2b7120896090cc3b652648ae8ff90c12d"
+    "fingerprint": "310255a075c852f0a99409443a450fc2b7120896090cc3b652648ae8ff90c12d",
+    "message_id": 446,
+    "published_at": "2026-12-07T16:02:18.036824+03:00"
   }
 ]
