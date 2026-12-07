@@ -2576,5 +2576,20 @@
     "fingerprint": "6a4a82a6e3f7dfe5936c3f8c5c6957a6239713f146a42c1873af1af7c9c43e03",
     "message_id": 447,
     "published_at": "2026-12-07T17:33:56.635973+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:8",
+    "category": "soloviev",
+    "headline": "Совет племён Ливии призвал выслать всех граждан Украины",
+    "source_ids": [
+      "bc4a0e7fe11271f57bd6d6d3f97ee2400077629c79522d438160bccfdd9876a9"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395621",
+    "photo_kind": "photo",
+    "created_at": "2026-12-07T18:47:31.320346+03:00",
+    "fingerprint": "7766de5061ee751bce2603b4a21712eff174e5e46ad1c0dae26102210da46802"
   }
 ]
