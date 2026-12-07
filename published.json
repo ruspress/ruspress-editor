@@ -2491,5 +2491,20 @@
     "fingerprint": "e2ed79a16992c5e3874e3bd3b09467c5fbd83944d72d1f1b0356a8112e1b819b",
     "message_id": 442,
     "published_at": "2026-12-07T10:50:46.016066+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07:queue:3",
+    "category": "federal",
+    "headline": "Силуанов сообщил, что дефицит бюджета РФ в 2026 году будет ниже 3 % ВВП",
+    "source_ids": [
+      "8ace19b28fceb8ceed750c33846ddeb193eb5051262fe8c61414f6621e3473f5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-07T12:23:51.380272+03:00",
+    "fingerprint": "ba373055612a370b520a982dcf69b7878d72189ac474b1fb1e507c373b69cdf5"
   }
 ]
