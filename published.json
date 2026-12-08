@@ -2814,5 +2814,20 @@
     "fingerprint": "00d71cf55184874821a0b11d343181a6acc2e82527d86a8f1b905dc585e6a9f1",
     "message_id": 461,
     "published_at": "2026-12-08T18:36:54.198362+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:10",
+    "category": "federal",
+    "headline": "Минобороны РФ сообщает об уничтожении 60 дронов за сутки",
+    "source_ids": [
+      "1d2e903392bdd15b1c70a9e6bfeb6b2b3b8bdba4ef39d20988b71e8c4dea5edf"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-08T19:44:56.807279+03:00",
+    "fingerprint": "8ff1014105c297e17f055372b5d48cc29bbd8952274094d115e3b568b3217c33"
   }
 ]
