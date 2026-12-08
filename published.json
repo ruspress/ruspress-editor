@@ -2644,5 +2644,20 @@
     "fingerprint": "0798834daa03a669f8980574571cd9b7d2bc16cec5705f28f60aff7d22768176",
     "message_id": 451,
     "published_at": "2026-12-07T22:09:16.756109+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:0",
+    "category": "federal",
+    "headline": "Азиатские страны проявляют интерес к российской авиационной технике и ПВО",
+    "source_ids": [
+      "869f6bd88f91c4f9c30af099953e39b1e8e4d28f4ad2adc41ac2ee6dcd84c494"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-08T08:00:17.585559+03:00",
+    "fingerprint": "5b6eb4ae80714d917436052d66f20fc2c0e923bdc510675b5fa5d4d06df7cda6"
   }
 ]
