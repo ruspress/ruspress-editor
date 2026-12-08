@@ -2831,5 +2831,20 @@
     "fingerprint": "8ff1014105c297e17f055372b5d48cc29bbd8952274094d115e3b568b3217c33",
     "message_id": 462,
     "published_at": "2026-12-08T19:44:59.985004+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:11",
+    "category": "soloviev",
+    "headline": "Медиахолдинг «МАЕР» запустил проект «Закулисье Большого» к 250‑летию Большого театра",
+    "source_ids": [
+      "605d7de3b0c6793d5fe9ea956114b961348140420c901eef2c21f94585bdfe8d"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395753",
+    "photo_kind": "video",
+    "created_at": "2026-12-08T20:41:13.028469+03:00",
+    "fingerprint": "5a68d7c8e565195661cb8adf1572e2fbcba94ffbc9e3d600201e36d9c97c3502"
   }
 ]
