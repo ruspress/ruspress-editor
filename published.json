@@ -2780,5 +2780,20 @@
     "fingerprint": "61ba329ccce4996295a837ee3b614ab56472a68463fc78a3bcfa636efbf312dd",
     "message_id": 459,
     "published_at": "2026-12-08T16:07:26.910155+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:8",
+    "category": "soloviev",
+    "headline": "Neiry создала биодроны‑голубей с нейроимплантатами",
+    "source_ids": [
+      "bcc03024d9c61bc87606003429817317252c9ba2c8097196e4c89d9c5fa4cb8b"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395738",
+    "photo_kind": "photo",
+    "created_at": "2026-12-08T17:29:09.856658+03:00",
+    "fingerprint": "0a1f9ff28df28dc373a8c42ef7d4524cb09a56f0c2c8d2b4b2e512c567d06689"
   }
 ]
