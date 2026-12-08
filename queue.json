@@ -211,67 +211,6 @@
     "date": "queue"
   },
   {
-    "category": "soloviev",
-    "headline": "Hades and Ukrainian SkhidGZK sign MoU to mine uranium in Ukraine",
-    "text": "German mining company Hades and Ukrainian state enterprise SkhidGZK have signed a memorandum of understanding to jointly explore uranium deposits in Ukraine.\n\nThe agreement, reported by Reuters, aims to reduce Western Europe's dependence on Russian uranium and marks the first time a German firm will conduct drilling for uranium in Ukraine.",
-    "message": "<b>Hades and Ukrainian SkhidGZK sign MoU to mine uranium in Ukraine</b>\n\nGerman mining company Hades and Ukrainian state enterprise SkhidGZK have signed a memorandum of understanding to jointly explore uranium deposits in Ukraine.\n\nThe agreement, reported by Reuters, aims to reduce Western Europe&#x27;s dependence on Russian uranium and marks the first time a German firm will conduct drilling for uranium in Ukraine.\n\n<a href=\"https://t.me/SolovievLive/395745\">Источник: СОЛОВЬЁВ LIVE</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "8fd822e07a4e4eb30f7be24605962cb616d88aaa2927588d8f3fbf4227d02084"
-    ],
-    "sources": [
-      {
-        "id": "8fd822e07a4e4eb30f7be24605962cb616d88aaa2927588d8f3fbf4227d02084",
-        "source": "СОЛОВЬЁВ LIVE",
-        "title": "Немецкая компания Hades и украинское госпредприятие «СхидГЗК» вместе планируют добывать уран на Украине, - Reuters.",
-        "summary": "Немецкая компания Hades и украинское госпредприятие «СхидГЗК» вместе планируют добывать уран на Украине, - Reuters.\n\nИздание сообщает, что компании подписали меморандум о взаимопонимании, который является частью усилий немецкого и украинского бизнес-сообществ по укреплению связей. Это будет первый случай, когда немецкая компания будет вести бурение с целью поиска урана на территории Украины.\n\nHades, высокотехнологичная компания по добыче полезных ископаемых, базирующаяся в Мюнхене, заявила, что видит возможность снизить зависимость Западной Европы от импорта урана из России. На протяжении неск",
-        "link": "https://t.me/SolovievLive/395745",
-        "age": 1591,
-        "media_kind": "photo",
-        "timestamp": 1796661062.0
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "Hades and SkhidGZK signed a memorandum of understanding to jointly explore uranium deposits in Ukraine",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Немецкая компания Hades и украинское госпредприятие «СхидГЗК» вместе планируют добывать уран на Украине, - Reuters. Издание сообщает, что компании подписали меморандум о взаимопонимании, который является частью усилий немецкого и украинского бизнес-сообществ по укреплению связей. Это будет первый случай, когда немецкая компания будет вести бурение с целью поиска урана на территории Украины.",
-            "id": 1
-          }
-        ]
-      },
-      {
-        "claim": "The project aims to reduce Western Europe's dependence on Russian uranium",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Hades, высокотехнологичная компания по добыче полезных ископаемых, базирующаяся в Мюнхене, заявила, что видит возможность снизить зависимость Западной Европы от импорта урана из России. На протяжении неск",
-            "id": 2
-          }
-        ]
-      },
-      {
-        "claim": "First time a German firm will conduct drilling for uranium in Ukraine",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Немецкая компания Hades и украинское госпредприятие «СхидГЗК» вместе планируют добывать уран на Украине, - Reuters. Издание сообщает, что компании подписали меморандум о взаимопонимании, который является частью усилий немецкого и украинского бизнес-сообществ по укреплению связей. Это будет первый случай, когда немецкая компания будет вести бурение с целью поиска урана на территории Украины.",
-            "id": 1
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1796660522.5144463,
-    "queued_at": "2026-12-07T19:58:33.514447+03:00",
-    "date": "queue"
-  },
-  {
     "category": "federal",
     "headline": "Минобороны РФ сообщает об уничтожении 60 дронов за сутки",
     "text": "Минобороны России сообщило, что с 8:00 по московскому времени в понедельник уничтожено 60 украинских беспилотных летательных аппаратов над Белгородской, Брянской, Оренбургской, Самарской, Саратовской, Свердловской, Тюменской, Челябинской областями, Пермским краем, Башкирией и Крымом.",
