@@ -2746,5 +2746,20 @@
     "fingerprint": "55feec9087d678f2ff33c3061ff64ef8a793e91d26188add2a285e8e37f62ba6",
     "message_id": 457,
     "published_at": "2026-12-08T13:54:08.001202+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:6",
+    "category": "regional",
+    "headline": "В ХМАО отменён режим беспилотной опасности",
+    "source_ids": [
+      "235013102dff61c7842112c3554d81a4a1d100ae0644259b424958441c4321bd"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-08T14:55:33.328583+03:00",
+    "fingerprint": "771dad05a36cc6f012092559105d73ad19145a5dd95f07e205c255b0a63c5db4"
   }
 ]
