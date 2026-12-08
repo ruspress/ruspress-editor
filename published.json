@@ -2797,5 +2797,20 @@
     "fingerprint": "0a1f9ff28df28dc373a8c42ef7d4524cb09a56f0c2c8d2b4b2e512c567d06689",
     "message_id": 460,
     "published_at": "2026-12-08T17:29:12.173570+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:9",
+    "category": "soloviev",
+    "headline": "Hades and Ukrainian SkhidGZK sign MoU to mine uranium in Ukraine",
+    "source_ids": [
+      "8fd822e07a4e4eb30f7be24605962cb616d88aaa2927588d8f3fbf4227d02084"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395745",
+    "photo_kind": "photo",
+    "created_at": "2026-12-08T18:36:51.299682+03:00",
+    "fingerprint": "00d71cf55184874821a0b11d343181a6acc2e82527d86a8f1b905dc585e6a9f1"
   }
 ]
