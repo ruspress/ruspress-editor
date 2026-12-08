@@ -2865,5 +2865,20 @@
     "fingerprint": "c9c3f5077305a9f3fe1033b96ba0b2ed2b8d7df1edb71e4b1e0de00de8e20274",
     "message_id": 464,
     "published_at": "2026-12-08T21:36:56.237092+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:13",
+    "category": "regional",
+    "headline": "Мэр Анапы призвала отказаться от фейерверков из‑за угроз БПЛА",
+    "source_ids": [
+      "3b0707c12482ab7b35d71eecb1ec86b6e4d9a70ba2d929ec56e8660bc92e10ef"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-08T22:49:16.034789+03:00",
+    "fingerprint": "597542ed838cac1e308c40e86f7abca72aeef5039ebbb1a65819e9a3717b0b81"
   }
 ]
