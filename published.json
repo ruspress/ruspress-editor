@@ -2661,5 +2661,20 @@
     "fingerprint": "5b6eb4ae80714d917436052d66f20fc2c0e923bdc510675b5fa5d4d06df7cda6",
     "message_id": 452,
     "published_at": "2026-12-08T08:00:20.086571+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:1",
+    "category": "soloviev",
+    "headline": "Украинские власти сообщают о ограничениях скорости Starlink",
+    "source_ids": [
+      "0333236f114368ea2e365af8cbd7c847620a046ad5dbcb532b909da9e51eabf8"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395689",
+    "photo_kind": "photo",
+    "created_at": "2026-12-08T08:56:05.387439+03:00",
+    "fingerprint": "15dfc520ba488f29f258fb7d7bf521aa484cb99f66e0e69c1ce85f0a7506fa5c"
   }
 ]
