@@ -2848,5 +2848,20 @@
     "fingerprint": "5a68d7c8e565195661cb8adf1572e2fbcba94ffbc9e3d600201e36d9c97c3502",
     "message_id": 463,
     "published_at": "2026-12-08T20:41:15.482910+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "2026-12-08:queue:12",
+    "category": "regional",
+    "headline": "Создатель отечественных ОС «РОСА» начал массовые увольнения разработчиков",
+    "source_ids": [
+      "3cbb55f14373112146091424771942d9e334b7e034bf12ba4c382e1cdd3fa938"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-08T21:36:53.722187+03:00",
+    "fingerprint": "c9c3f5077305a9f3fe1033b96ba0b2ed2b8d7df1edb71e4b1e0de00de8e20274"
   }
 ]
