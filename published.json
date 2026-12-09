@@ -2984,5 +2984,20 @@
     "fingerprint": "414339b5d40aa817510e76cb2a4085d086f8d8f3354bb349027e6fd6ef03798c",
     "message_id": 471,
     "published_at": "2026-12-09T17:20:57.735688+03:00"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "2026-12-09:queue:6",
+    "category": "federal",
+    "headline": "Рособрнадзор подтвердил, что объединение итогового сочинения с ЕГЭ по русскому языку возможно не ранее 2029 года",
+    "source_ids": [
+      "63597ab4a05d9ff39d304e6892b2fe01fd743272666034f74f39c6c34dc295f4"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-09T19:08:20.266812+03:00",
+    "fingerprint": "16418f952bb23fd46e0ed320e5a33cb235885ba605751f6c2657db6d809eb6c3"
   }
 ]
