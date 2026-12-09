@@ -3001,5 +3001,20 @@
     "fingerprint": "16418f952bb23fd46e0ed320e5a33cb235885ba605751f6c2657db6d809eb6c3",
     "message_id": 472,
     "published_at": "2026-12-09T19:08:22.933736+03:00"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "2026-12-09:queue:7",
+    "category": "soloviev",
+    "headline": "Секретарь комитета Рады по национальной безопасности Костенко: «Выжимаем деньги из всего, что только можно»",
+    "source_ids": [
+      "86ce6068f58d6eba20df60ff4e89221255efabafbf8ed96aa44631a5138060f6"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395909",
+    "photo_kind": "video",
+    "created_at": "2026-12-09T20:43:40.271916+03:00",
+    "fingerprint": "9ff62d97c1f9e600aea8dc532c457002425e654f1e882872bfdbdafe13533f27"
   }
 ]
