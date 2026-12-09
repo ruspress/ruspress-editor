@@ -2925,11 +2925,13 @@
     "source_ids": [
       "21ef1f57315836d592e155bac6768307b98199b5324c7d8b6b917c0eb90efef1"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-09T11:48:34.408227+03:00",
-    "fingerprint": "710c0f635901b008b15ea1856d8892703383a2222f1245ef8a333d3955c3566a"
+    "fingerprint": "710c0f635901b008b15ea1856d8892703383a2222f1245ef8a333d3955c3566a",
+    "message_id": 468,
+    "published_at": "2026-12-09T11:48:37.112071+03:00"
   }
 ]
