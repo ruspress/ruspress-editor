@@ -2891,11 +2891,13 @@
     "source_ids": [
       "afddccb62183e0452770ff68e19196340ec44e666aeed2138b606ce513786e6e"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-09T08:24:40.995639+03:00",
-    "fingerprint": "a04ad69cf35d23a0ac3807754cd5460dd0de663da32484fa4f7d17641d956bda"
+    "fingerprint": "a04ad69cf35d23a0ac3807754cd5460dd0de663da32484fa4f7d17641d956bda",
+    "message_id": 466,
+    "published_at": "2026-12-09T08:24:43.241113+03:00"
   }
 ]
