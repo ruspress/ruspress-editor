@@ -2967,5 +2967,20 @@
     "fingerprint": "8ee6f75ba010e0f43b08b4cbbe6b884b50472b6036d87ead63d5ca7ebab99669",
     "message_id": 470,
     "published_at": "2026-12-09T15:16:01.237451+03:00"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "2026-12-09:queue:5",
+    "category": "soloviev",
+    "headline": "«Нам необходимо действовать незамедлительно — причем сделать это следовало уже давно», — министр обороны Германии Писторийс",
+    "source_ids": [
+      "5535d0c2a9a8c369e343d32807791a1fceeb99da094e55622243bec3a89c76e9"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395889",
+    "photo_kind": "photo",
+    "created_at": "2026-12-09T17:20:55.433226+03:00",
+    "fingerprint": "414339b5d40aa817510e76cb2a4085d086f8d8f3354bb349027e6fd6ef03798c"
   }
 ]
