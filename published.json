@@ -2899,5 +2899,20 @@
     "fingerprint": "a04ad69cf35d23a0ac3807754cd5460dd0de663da32484fa4f7d17641d956bda",
     "message_id": 466,
     "published_at": "2026-12-09T08:24:43.241113+03:00"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "2026-12-09:queue:1",
+    "category": "soloviev",
+    "headline": "Боевые группы «Рубикон» демонстрируют перехваты с БпЛА «Молния‑ПВО»",
+    "source_ids": [
+      "5d8a20ffcd2a175a77068db1118894e9603eb6b6bb859b237bc53a0ce06773c8"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395800",
+    "photo_kind": "video",
+    "created_at": "2026-12-09T09:34:57.514424+03:00",
+    "fingerprint": "8debe337c4c7086b106c3e1ec69f247eef55ead12aea159859f3028eb11a628a"
   }
 ]
