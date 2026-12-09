@@ -2933,5 +2933,20 @@
     "fingerprint": "710c0f635901b008b15ea1856d8892703383a2222f1245ef8a333d3955c3566a",
     "message_id": 468,
     "published_at": "2026-12-09T11:48:37.112071+03:00"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "2026-12-09:queue:3",
+    "category": "own",
+    "headline": "Премьера спектакля «Потерянные» в Театре Олега Табакова",
+    "source_ids": [
+      "6bc8a0168b995f40e7d8ef1d9fb7bd5867c59b038c47d5e2e2c93b2b1ad43881"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-09T13:39:27.650940+03:00",
+    "fingerprint": "24cb8f6e919f79ae26c6a5422b75e928ea4da7fae6c02a9d77afe5c0a2b2b521"
   }
 ]
