@@ -3035,5 +3035,20 @@
     "fingerprint": "d997afe32d00c4eb613d546d4045fae97f3ffc1daefc4dcf887b970719f7d656",
     "message_id": 474,
     "published_at": "2026-12-09T21:45:28.968683+03:00"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "2026-12-10:queue:0",
+    "category": "federal",
+    "headline": "В Москве на аукцион выставят работы Юона, Левитана и Виктора Цоя на сумму 1,5 млрд рублей",
+    "source_ids": [
+      "37a22a47d4e315d6f86216858d0c814737f57ad876cb97053eb80af8129b91dd"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-10T08:37:40.288393+03:00",
+    "fingerprint": "edd507e189e8ec575f2458ed3d602ad7e83f764fc427d62aaad2ad96fad5e7a0"
   }
 ]
