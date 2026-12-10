@@ -3052,5 +3052,20 @@
     "fingerprint": "edd507e189e8ec575f2458ed3d602ad7e83f764fc427d62aaad2ad96fad5e7a0",
     "message_id": 475,
     "published_at": "2026-12-10T08:37:42.572646+03:00"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "2026-12-10:queue:1",
+    "category": "regional",
+    "headline": "В Тамбове восстановили теплоснабжение после аварии",
+    "source_ids": [
+      "4552345bf8fb183decb8753471ea5ce4b8f92b8bc723a0092092be7d43ee627d"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-10T09:42:38.052926+03:00",
+    "fingerprint": "c4229f5e7a5986e4f70b7c2e6604c6d4f792ebf4e3bb667c94b89e63de1dcc99"
   }
 ]
