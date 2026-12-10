@@ -3120,5 +3120,20 @@
     "fingerprint": "15f07ef91fb8f19903801ded49a0ec1d9182a9ec7b7f2e64622d6fdb396145d9",
     "message_id": 479,
     "published_at": "2026-12-10T15:29:13.900165+03:00"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "2026-12-10:queue:5",
+    "category": "soloviev",
+    "headline": "Сергей Нарышкин: Европа готовит «стену дронов», НАТО усиливает восточный фланг",
+    "source_ids": [
+      "1c2fe83ddd869f3bfd4e313c7fd8de7dfcbd1824af72e5e6e9b70f9ed004196a"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396035",
+    "photo_kind": "photo",
+    "created_at": "2026-12-10T17:30:49.556775+03:00",
+    "fingerprint": "65ec9ed4e6c470cca22b339ed3a679acafd234ab802648d152bb6f98e509b7cf"
   }
 ]
