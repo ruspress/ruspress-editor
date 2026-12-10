@@ -3069,5 +3069,20 @@
     "fingerprint": "c4229f5e7a5986e4f70b7c2e6604c6d4f792ebf4e3bb667c94b89e63de1dcc99",
     "message_id": 476,
     "published_at": "2026-12-10T09:42:40.258764+03:00"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "2026-12-10:queue:2",
+    "category": "soloviev",
+    "headline": "Генштаб РФ сообщил об освобождении 161 населённого пункта с 1 сентября",
+    "source_ids": [
+      "2fc7834a50245d4693f715c25621ccaca02074795912ff7e9e3338be5f361949"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/395980",
+    "photo_kind": "video",
+    "created_at": "2026-12-10T11:58:51.211709+03:00",
+    "fingerprint": "625169332fbbfa6fa0234ee7033afe4db5702474319c3ad598cf3c8d5ef51604"
   }
 ]
