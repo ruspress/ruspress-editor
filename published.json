@@ -3086,5 +3086,20 @@
     "fingerprint": "625169332fbbfa6fa0234ee7033afe4db5702474319c3ad598cf3c8d5ef51604",
     "message_id": 477,
     "published_at": "2026-12-10T11:58:53.709705+03:00"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "2026-12-10:queue:3",
+    "category": "regional",
+    "headline": "В Москве наградили победителей конкурса «ЛИЦА района»",
+    "source_ids": [
+      "f50164e4f71c826bc46a08839510e4fe154420dc5ee236d8c9d1b719ef3ae95b"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-10T13:47:07.111361+03:00",
+    "fingerprint": "7034629cc2dc002fa26060cdafd7a27fe430ea67daa46f1650f73932e230a692"
   }
 ]
