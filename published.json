@@ -3351,11 +3351,13 @@
     "source_ids": [
       "d332c22986b06d88d632f48e04d3738a9e23c424050cebf6a9e54c5c074db622"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-11T22:40:47.911294+03:00",
-    "fingerprint": "c4fffa8db2f7a216e71aa15c9c436745a7bfed0d438daf5702600259ed41ab11"
+    "fingerprint": "c4fffa8db2f7a216e71aa15c9c436745a7bfed0d438daf5702600259ed41ab11",
+    "message_id": 493,
+    "published_at": "2026-12-11T22:40:50.375655+03:00"
   }
 ]
