@@ -3239,5 +3239,20 @@
     "fingerprint": "59298e2474e5022f9f30fea2797fcdb7f03dea41991c356c2b52c695d62822ac",
     "message_id": 486,
     "published_at": "2026-12-11T11:40:52.687296+03:00"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "2026-12-11:queue:3",
+    "category": "federal",
+    "headline": "Президент Путин прогнозирует инфляцию в России в 2026 году в 7,7 %",
+    "source_ids": [
+      "48ff309e77a05261ed6072bb7814dab1be6529037fb1b3dd00f31f6d4b3df068"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": null,
+    "photo_kind": null,
+    "created_at": "2026-12-11T13:23:18.173956+03:00",
+    "fingerprint": "ada43e8eb2f937e502df8ca9f813dcca777e34c759c2629873a90c2d13ae06cd"
   }
 ]
