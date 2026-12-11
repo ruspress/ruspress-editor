@@ -3222,5 +3222,20 @@
     "fingerprint": "1b5329587303e64d69364534b3538b0f3e9ca04d8387d5852ec0be33a93ab788",
     "message_id": 485,
     "published_at": "2026-12-11T09:31:40.397983+03:00"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "2026-12-11:queue:2",
+    "category": "regional",
+    "headline": "В Сочи собирают первый урожай красных и голубых бананов",
+    "source_ids": [
+      "934e8e4092180dcaaef7debfc4f9042a971abf274f4a56f5d573800e4612d47d"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-11T11:40:50.062790+03:00",
+    "fingerprint": "59298e2474e5022f9f30fea2797fcdb7f03dea41991c356c2b52c695d62822ac"
   }
 ]
