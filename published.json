@@ -3325,5 +3325,20 @@
     "fingerprint": "248617424597e10254d74db470f9900a8fe54a5cf905e7e663b550a4bd5bf0bc",
     "message_id": 491,
     "published_at": "2026-12-11T19:43:53.797303+03:00"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "2026-12-11:queue:8",
+    "category": "regional",
+    "headline": "В Шебекине мужчина получил травму от удара FPV‑дрона по автомобилю",
+    "source_ids": [
+      "bdac0a2d5b19a4aa733713bceb71610574236b0bc2d1368513ba30db6189043c"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-11T21:11:08.894852+03:00",
+    "fingerprint": "b63a247ed371839206f7e3357155dd99afbe719316299d96ae4365407db5e097"
   }
 ]
