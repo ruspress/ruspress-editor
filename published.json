@@ -3273,5 +3273,21 @@
     "fingerprint": "72a060fc61730d51da879e76b19075b6b9d242d2c85f09998dcfbb8e415f9ab7",
     "message_id": 488,
     "published_at": "2026-12-11T14:56:50.450097+03:00"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "2026-12-11:queue:5",
+    "category": "soloviev",
+    "headline": "Ветеран СВО Виталий Назимов поблагодарил президента в прямой линии",
+    "source_ids": [
+      "dd7deb902ff61737e712b969ed3c6396fc40a1e87b9430127e02bc33f6818d1d",
+      "b977c996735c8f2d5b1d1d3b4cc83c456ad19b933c45f5d4475737f3eb9d95ca"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396216",
+    "photo_kind": "video",
+    "created_at": "2026-12-11T16:26:38.330822+03:00",
+    "fingerprint": "5e6644dacd54426188f89a6e9ae92b8e8058796b5fb3bef02c4dc450b20e8371"
   }
 ]
