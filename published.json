@@ -3248,11 +3248,13 @@
     "source_ids": [
       "48ff309e77a05261ed6072bb7814dab1be6529037fb1b3dd00f31f6d4b3df068"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
     "photo_source": null,
     "photo_kind": null,
     "created_at": "2026-12-11T13:23:18.173956+03:00",
-    "fingerprint": "ada43e8eb2f937e502df8ca9f813dcca777e34c759c2629873a90c2d13ae06cd"
+    "fingerprint": "ada43e8eb2f937e502df8ca9f813dcca777e34c759c2629873a90c2d13ae06cd",
+    "message_id": 487,
+    "published_at": "2026-12-11T13:23:20.216775+03:00"
   }
 ]
