@@ -3308,5 +3308,20 @@
     "fingerprint": "699ef86e3191ad7d1d1e8ab64fb06dcc6ef5178fdf81e6755b0684df03ffc0d2",
     "message_id": 490,
     "published_at": "2026-12-11T18:09:32.379709+03:00"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "2026-12-11:queue:7",
+    "category": "soloviev",
+    "headline": "Сара Вагенкнехт призывает к диалогу между Москвой и Берлином",
+    "source_ids": [
+      "0191ed07f032043d59832dac4f33a3b8be6d1b9b6ac2a9edec8765dfe874d484"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396242",
+    "photo_kind": "video",
+    "created_at": "2026-12-11T19:43:51.409932+03:00",
+    "fingerprint": "248617424597e10254d74db470f9900a8fe54a5cf905e7e663b550a4bd5bf0bc"
   }
 ]
