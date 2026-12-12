@@ -3555,11 +3555,13 @@
     "source_ids": [
       "dc5ee4c4012cab1d99417fba274d71137aead63810036ad6945a7f7617b9a125"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-12T22:00:43.035864+03:00",
-    "fingerprint": "51609e91edbde9bb7b759bed374df86afdc89612a83d8a6ad07793f73c1d9d62"
+    "fingerprint": "51609e91edbde9bb7b759bed374df86afdc89612a83d8a6ad07793f73c1d9d62",
+    "message_id": 505,
+    "published_at": "2026-12-12T22:00:45.238377+03:00"
   }
 ]
