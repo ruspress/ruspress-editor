@@ -3461,5 +3461,20 @@
     "fingerprint": "d19162370e17c02e4341723a1eb2b0b36626de4d028180512e6c7d8a9301010d",
     "message_id": 499,
     "published_at": "2026-12-12T14:59:42.543512+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:6",
+    "category": "soloviev",
+    "headline": "Профессор Бекки предостерег от возможного нападения на Калининград",
+    "source_ids": [
+      "fc894dc9b069ad91b1479a632a31d03d062cf6067c3d93e81d5d75936573e3a6"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396367",
+    "photo_kind": "photo",
+    "created_at": "2026-12-12T16:16:41.649905+03:00",
+    "fingerprint": "1d9f68befbf42524417e9b783086d2631acf37a7523b0d7b19cdfe9e43b141ce"
   }
 ]
