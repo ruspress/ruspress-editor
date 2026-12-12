@@ -3546,5 +3546,20 @@
     "fingerprint": "183480973686cb4fd1352f062d24cc59228b7e80225a48bba5893eb1ec855719",
     "message_id": 504,
     "published_at": "2026-12-12T20:57:13.327724+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:11",
+    "category": "own",
+    "headline": "В «Метрополе» стартует иммерсивное шоу «Новый Вавилон»",
+    "source_ids": [
+      "dc5ee4c4012cab1d99417fba274d71137aead63810036ad6945a7f7617b9a125"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T22:00:43.035864+03:00",
+    "fingerprint": "51609e91edbde9bb7b759bed374df86afdc89612a83d8a6ad07793f73c1d9d62"
   }
 ]
