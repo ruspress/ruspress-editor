@@ -3359,5 +3359,20 @@
     "fingerprint": "c4fffa8db2f7a216e71aa15c9c436745a7bfed0d438daf5702600259ed41ab11",
     "message_id": 493,
     "published_at": "2026-12-11T22:40:50.375655+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:0",
+    "category": "federal",
+    "headline": "Индекс Мосбиржи вырос, акции «Яндекса» поднялись, X5 упал из‑за дивидендного гэпа",
+    "source_ids": [
+      "3ce45ea4dc89618592ee9c806c65e1fd544022efba5d952ce8528f79beed56a1"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T08:16:06.971473+03:00",
+    "fingerprint": "0ac72bf23d7c8020ada04b346501c68d3229703a160256cd38bad4e5836a8992"
   }
 ]
