@@ -3512,5 +3512,20 @@
     "fingerprint": "a0f843158b3b58aa8f1be37ac6cd5fbc1b22560c48df293b6dfa4e7e12e3bd52",
     "message_id": 502,
     "published_at": "2026-12-12T18:45:14.579291+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:9",
+    "category": "federal",
+    "headline": "Путин заявил о готовности принять жесткие меры при угрозе Калининградской области БПЛА",
+    "source_ids": [
+      "de2ee9a6f15eb678045a3611f91096d3c9cfcb674fe25c881e8c32444ee9c240"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T19:48:07.929412+03:00",
+    "fingerprint": "f4cb275dd3e70507162a00c370238a7a7f131f524d1ddc363ad39e408e6a9efb"
   }
 ]
