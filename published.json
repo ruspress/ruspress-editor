@@ -3529,5 +3529,20 @@
     "fingerprint": "f4cb275dd3e70507162a00c370238a7a7f131f524d1ddc363ad39e408e6a9efb",
     "message_id": 503,
     "published_at": "2026-12-12T19:48:10.317774+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:10",
+    "category": "soloviev",
+    "headline": "Стив Уиткофф назвал обмен пленными и прекращение огня важным шагом к миру",
+    "source_ids": [
+      "8ea691806ec24e2951d8d2295064903ef9fc5fd72d221c8899175aa6085615e9"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396411",
+    "photo_kind": "photo",
+    "created_at": "2026-12-12T20:57:10.682740+03:00",
+    "fingerprint": "183480973686cb4fd1352f062d24cc59228b7e80225a48bba5893eb1ec855719"
   }
 ]
