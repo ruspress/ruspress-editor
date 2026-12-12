@@ -3478,5 +3478,20 @@
     "fingerprint": "1d9f68befbf42524417e9b783086d2631acf37a7523b0d7b19cdfe9e43b141ce",
     "message_id": 500,
     "published_at": "2026-12-12T16:16:43.933745+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:7",
+    "category": "federal",
+    "headline": "Индекс Мосбиржи упал ниже 2200 пунктов впервые с сентября",
+    "source_ids": [
+      "f9ce4dcb2c415d88547c2409db539e49d9849a32e036eb4bcf06c80f0f15e61a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T17:44:25.107082+03:00",
+    "fingerprint": "49f28fb73d3ab615f62ab31b0f7c1829efe2289ebe64019f79fed3d47f4f6483"
   }
 ]
