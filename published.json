@@ -3444,5 +3444,20 @@
     "fingerprint": "8bc00a7e234766d18502ef730f27202eed034c95676ea2ffe14ee7058c00fae8",
     "message_id": 498,
     "published_at": "2026-12-12T13:47:32.618040+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:5",
+    "category": "own",
+    "headline": "«РВК‑Архангельск» завершил ремонт более ста дворов в рамках сезона благоустройства",
+    "source_ids": [
+      "0eac232999ba2b10ff6bf8ea02d741944a2791d67f2efc62a36196bd4f489ae2"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T14:59:40.348294+03:00",
+    "fingerprint": "d19162370e17c02e4341723a1eb2b0b36626de4d028180512e6c7d8a9301010d"
   }
 ]
