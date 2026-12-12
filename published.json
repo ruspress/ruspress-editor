@@ -3427,5 +3427,20 @@
     "fingerprint": "3875913f0d0d37d0d8e25cc89b33a34a04e59d0b9f079fbdb05b2d3d3545fba2",
     "message_id": 497,
     "published_at": "2026-12-12T12:44:34.756395+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:4",
+    "category": "own",
+    "headline": "САФУ и «Севералмаз» создали технологию переработки отходов алмазодобычи в удобрения",
+    "source_ids": [
+      "9f190a583a94699a8d3f5ecbba636c35c51a86b73e2e80e9283d44f0acda2a02"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T13:47:30.288807+03:00",
+    "fingerprint": "8bc00a7e234766d18502ef730f27202eed034c95676ea2ffe14ee7058c00fae8"
   }
 ]
