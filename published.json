@@ -3402,11 +3402,13 @@
     "source_ids": [
       "4fdbb04df952fc8cd3be11f1cd226705912fb4fd1ab37e12e2a83a032ce40c6f"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-12T11:14:03.341857+03:00",
-    "fingerprint": "97bd3d674361517826791ac5c240fbec0b0f214931a46650df906be3b6f8f400"
+    "fingerprint": "97bd3d674361517826791ac5c240fbec0b0f214931a46650df906be3b6f8f400",
+    "message_id": 496,
+    "published_at": "2026-12-12T11:14:05.885947+03:00"
   }
 ]
