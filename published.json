@@ -3410,5 +3410,20 @@
     "fingerprint": "97bd3d674361517826791ac5c240fbec0b0f214931a46650df906be3b6f8f400",
     "message_id": 496,
     "published_at": "2026-12-12T11:14:05.885947+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:3",
+    "category": "soloviev",
+    "headline": "Билл Гейтс: у Китая есть возможности справиться с ростом безработицы из‑за ИИ",
+    "source_ids": [
+      "1a4474d2b6d9930445c3d870af9dd48db690f0a3e29cc45deb83895fcadc882e"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396345",
+    "photo_kind": "video",
+    "created_at": "2026-12-12T12:44:32.510413+03:00",
+    "fingerprint": "3875913f0d0d37d0d8e25cc89b33a34a04e59d0b9f079fbdb05b2d3d3545fba2"
   }
 ]
