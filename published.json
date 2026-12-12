@@ -3495,5 +3495,20 @@
     "fingerprint": "49f28fb73d3ab615f62ab31b0f7c1829efe2289ebe64019f79fed3d47f4f6483",
     "message_id": 501,
     "published_at": "2026-12-12T17:44:32.668103+03:00"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "2026-12-12:queue:8",
+    "category": "own",
+    "headline": "На судоремонтном заводе «Красная Кузница» ввели в эксплуатацию новый плавучий док",
+    "source_ids": [
+      "a780d21ac4cd15cd4f5de424c40182b2097c601f77a26791cd401a440869750a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-12T18:45:12.073378+03:00",
+    "fingerprint": "a0f843158b3b58aa8f1be37ac6cd5fbc1b22560c48df293b6dfa4e7e12e3bd52"
   }
 ]
