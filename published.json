@@ -3733,5 +3733,20 @@
     "fingerprint": "b5d4d1f3d75a4d452d333fff26f39549a6febe42ea0af049dabb255a4ba8a469",
     "message_id": 515,
     "published_at": "2026-12-13T20:45:34.834417+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:10",
+    "category": "regional",
+    "headline": "Аэропорт Домодедово вернулся к штатной работе",
+    "source_ids": [
+      "f1fe8720cbae5647c42529b1d2ce19528f7d8963590b6fd9f952b9cf6d781391"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-13T21:59:04.632788+03:00",
+    "fingerprint": "39cf097f7115c8deb737f9c2d0b8ec09adb2106d062515cb96c67b193b90beb6"
   }
 ]
