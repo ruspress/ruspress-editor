@@ -3631,5 +3631,20 @@
     "fingerprint": "6fc96a0531b3310f865d3b2affd63024c34d26016c7b84cdc0b2a5ad3dfdaa5f",
     "message_id": 509,
     "published_at": "2026-12-13T13:26:49.766618+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:4",
+    "category": "regional",
+    "headline": "В Подмосковье ожидают до 20 см снега, регион готовится к циклону",
+    "source_ids": [
+      "c4bab982acf16f0a5c170f881ff7e19c6d5fbb990b94621d0333606edab177ea"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-13T14:45:11.353437+03:00",
+    "fingerprint": "dfadf5c4bec56475e58fadb79fbd8d54d526f390b2c8cb36af118c5c6379446d"
   }
 ]
