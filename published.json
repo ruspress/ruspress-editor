@@ -3699,5 +3699,20 @@
     "fingerprint": "0a1798fd0bbe3fb2262ae8dc64683032a1c895c9980dc14e7bd6a52c41b35023",
     "message_id": 513,
     "published_at": "2026-12-13T18:40:28.708561+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:8",
+    "category": "federal",
+    "headline": "Минобороны РФ заявило о уничтожении 19 украинских беспилотников в течение дня",
+    "source_ids": [
+      "88a16eac8d004988ce5ab45619edcaae2efe6ba605875fe49889edd4df34a9e5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-13T19:44:43.128012+03:00",
+    "fingerprint": "2d1edddeef20c0b1143afd4948584ab49a21ea21223d46d9ab41b4e7e2f1cd2e"
   }
 ]
