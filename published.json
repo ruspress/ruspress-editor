@@ -3682,5 +3682,20 @@
     "fingerprint": "2ce3df6687fe6646423f8eeda965fe2a5adcd2faf26c6c965b0b997feeddd4f8",
     "message_id": 512,
     "published_at": "2026-12-13T17:24:02.480387+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:7",
+    "category": "soloviev",
+    "headline": "Сербия объявила трехдневный траур в связи с взрывами на оборонном предприятии в Бариче",
+    "source_ids": [
+      "4db6a5141752fd6e54fbaea48cc6eed5a029e056faca5c1e03c06e50f217b894"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396514",
+    "photo_kind": "video",
+    "created_at": "2026-12-13T18:40:26.821244+03:00",
+    "fingerprint": "0a1798fd0bbe3fb2262ae8dc64683032a1c895c9980dc14e7bd6a52c41b35023"
   }
 ]
