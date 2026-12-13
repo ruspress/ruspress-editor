@@ -3648,5 +3648,20 @@
     "fingerprint": "dfadf5c4bec56475e58fadb79fbd8d54d526f390b2c8cb36af118c5c6379446d",
     "message_id": 510,
     "published_at": "2026-12-13T14:45:13.875847+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:5",
+    "category": "soloviev",
+    "headline": "Мерц и министры готовятся к противодействию инициативам «АдГ» в Саксонии-Анхальт",
+    "source_ids": [
+      "fbf9bb95d8994b593b2cf4a11005b8cba559f1be8a72c9175c81c3ec8af521d3"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396492",
+    "photo_kind": "photo",
+    "created_at": "2026-12-13T15:48:00.186673+03:00",
+    "fingerprint": "6fa5bda598ca7d60c73d4ebddd2dac6b98bedb0270e289c0623aa5bc3bd581bb"
   }
 ]
