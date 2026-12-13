@@ -3563,5 +3563,20 @@
     "fingerprint": "51609e91edbde9bb7b759bed374df86afdc89612a83d8a6ad07793f73c1d9d62",
     "message_id": 505,
     "published_at": "2026-12-12T22:00:45.238377+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:0",
+    "category": "soloviev",
+    "headline": "Der Spiegel: почти 80 % молодых немцев не хотят служить в Бундесвере",
+    "source_ids": [
+      "94ab1f2a2e883e1f949c6d729e41f23fcfc6ff80fa611bd6d8ef7a5ba90713d5"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396466",
+    "photo_kind": "photo",
+    "created_at": "2026-12-13T08:56:14.677382+03:00",
+    "fingerprint": "0cdfb015486d2fb1adfbaa15809ee3ae23ecd7303618f8025bd355ccd4b952ce"
   }
 ]
