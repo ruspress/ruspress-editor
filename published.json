@@ -3614,5 +3614,20 @@
     "fingerprint": "d2efbf6b169329b24f1ca5acb844eb19690d852c1fabc70771ceccf0bcb7e25f",
     "message_id": 508,
     "published_at": "2026-12-13T11:58:16.612595+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:3",
+    "category": "federal",
+    "headline": "КСИР сообщил о подрыве супертанкера с нефтью в Ормузском проливе",
+    "source_ids": [
+      "4c5649874c125365118cedbc7cbc06cf6e7bef3ffaa4ad4ff2d7bd3de8ed3a34"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-13T13:26:47.365639+03:00",
+    "fingerprint": "6fc96a0531b3310f865d3b2affd63024c34d26016c7b84cdc0b2a5ad3dfdaa5f"
   }
 ]
