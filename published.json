@@ -3665,5 +3665,20 @@
     "fingerprint": "6fa5bda598ca7d60c73d4ebddd2dac6b98bedb0270e289c0623aa5bc3bd581bb",
     "message_id": 511,
     "published_at": "2026-12-13T15:48:02.578375+03:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13:queue:6",
+    "category": "soloviev",
+    "headline": "Марко Рубио: без поддержки США Украина не смогла бы существовать",
+    "source_ids": [
+      "d9ceca956836c961f6a5e9c277c3da27eb69e7db4cfe3199f39abcc82e2461c0"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396504",
+    "photo_kind": "video",
+    "created_at": "2026-12-13T17:23:59.855015+03:00",
+    "fingerprint": "2ce3df6687fe6646423f8eeda965fe2a5adcd2faf26c6c965b0b997feeddd4f8"
   }
 ]
