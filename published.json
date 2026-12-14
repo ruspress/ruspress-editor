@@ -3818,5 +3818,20 @@
     "fingerprint": "cc3057eae862716faaecfd4dbe25fb3218977a45e226e03bb7313f4c3b65fa38",
     "message_id": 520,
     "published_at": "2026-12-14T14:38:48.086228+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:4",
+    "category": "soloviev",
+    "headline": "Яир Лапид озвучил принципы нового правительства Израиля",
+    "source_ids": [
+      "0301ab8340798b760275cc5d325aa3dd71e0bf5c4c8f0203e1ac711d93db2c5c"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396604",
+    "photo_kind": "video",
+    "created_at": "2026-12-14T16:23:44.929199+03:00",
+    "fingerprint": "e2ed105cc64be78d5206b1a1321e8b3a5a028573626856f4baecc5a1075a4493"
   }
 ]
