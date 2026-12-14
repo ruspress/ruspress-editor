@@ -3801,5 +3801,20 @@
     "fingerprint": "cfa69e5177de01df0a0aacd9848c8f53057683f7d519f85481a18cb86e3583d2",
     "message_id": 519,
     "published_at": "2026-12-14T12:38:40.804267+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:3",
+    "category": "soloviev",
+    "headline": "101‑летний ветеран Великой Отечественной войны Евгений Знаменский скончался",
+    "source_ids": [
+      "3de24f6cdb48e27d98dc6847c9381e47faa3a802a46f61437ccfb9f99c3416f7"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396595",
+    "photo_kind": "photo",
+    "created_at": "2026-12-14T14:38:46.132034+03:00",
+    "fingerprint": "cc3057eae862716faaecfd4dbe25fb3218977a45e226e03bb7313f4c3b65fa38"
   }
 ]
