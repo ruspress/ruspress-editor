@@ -3835,5 +3835,20 @@
     "fingerprint": "e2ed105cc64be78d5206b1a1321e8b3a5a028573626856f4baecc5a1075a4493",
     "message_id": 521,
     "published_at": "2026-12-14T16:23:47.196599+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:5",
+    "category": "soloviev",
+    "headline": "Россия усиливает воздушную кампанию: новые беспилотники и ракеты, способные обойти защиту Киева",
+    "source_ids": [
+      "045f2e866a0a4b7f35b106bf8f6e76e6a79865b8525285f7c16b36a3a5c1584e"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396611",
+    "photo_kind": "photo",
+    "created_at": "2026-12-14T18:28:05.700483+03:00",
+    "fingerprint": "5d14896c31b0a27e4b6c39f16f57f2e0bc15e120a405736cc22f65f07b30661b"
   }
 ]
