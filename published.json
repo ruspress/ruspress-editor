@@ -3869,5 +3869,20 @@
     "fingerprint": "85a3a7c97df75f4940d93b581cfe1bf7baf85b2e48e302697e4d9f55c0c78f3e",
     "message_id": 523,
     "published_at": "2026-12-14T20:09:32.356918+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:7",
+    "category": "federal",
+    "headline": "В аэропорту Домодедово введены временные ограничения на приём и выпуск рейсов",
+    "source_ids": [
+      "9c8844525f59d54ff97b67bbed59c9f6093fe598f86405ee035dc93ae6f68d24"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-14T21:34:27.357268+03:00",
+    "fingerprint": "935a50c7bb98b4ac78feb7bdb47c05f449d77708d13c991809ace031874e57a9"
   }
 ]
