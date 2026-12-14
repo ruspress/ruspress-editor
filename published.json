@@ -3784,5 +3784,20 @@
     "fingerprint": "322332279bff93f91d523d0815904f46e20e36ed4c969f615e98741a6e1dc3fc",
     "message_id": 518,
     "published_at": "2026-12-14T10:00:17.917022+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:2",
+    "category": "federal",
+    "headline": "Умер Николай Лекарев, заслуженный артист России",
+    "source_ids": [
+      "5179dab70a35f22b65d448c4b14f636a0e607a017e916421ea25ac905928ae2c"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-14T12:38:38.612084+03:00",
+    "fingerprint": "cfa69e5177de01df0a0aacd9848c8f53057683f7d519f85481a18cb86e3583d2"
   }
 ]
