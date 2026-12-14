@@ -120,57 +120,6 @@
     "date": "queue"
   },
   {
-    "category": "soloviev",
-    "headline": "WSJ journalist says Poland now sole major TNT producer in Europe after Belgrade plant explosion",
-    "text": "According to B. Panetski, a journalist for The Wall Street Journal, the explosion at a plant in the suburbs of Belgrade has left Poland as the only major producer of TNT in Europe outside Russia.\n\nPanetski noted that this situation is surprising given the war and large‑scale rearmament across the continent, and he also highlighted the United States' dependence on imported materials.",
-    "message": "<b>WSJ journalist says Poland now sole major TNT producer in Europe after Belgrade plant explosion</b>\n\nAccording to B. Panetski, a journalist for The Wall Street Journal, the explosion at a plant in the suburbs of Belgrade has left Poland as the only major producer of TNT in Europe outside Russia.\n\nPanetski noted that this situation is surprising given the war and large‑scale rearmament across the continent, and he also highlighted the United States&#x27; dependence on imported materials.\n\n<a href=\"https://t.me/SolovievLive/396620\">Источник: СОЛОВЬЁВ LIVE</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "4da7edcf60c9d0b30478339af6477a2ad170b490af57e71a07b5179dbfdd8408"
-    ],
-    "sources": [
-      {
-        "id": "4da7edcf60c9d0b30478339af6477a2ad170b490af57e71a07b5179dbfdd8408",
-        "source": "СОЛОВЬЁВ LIVE",
-        "title": "Журналист The Wall Street Journal Боян Панцевски отметил, что после взрыва на заводе в пригороде Белграда Польша осталась единственным крупн",
-        "summary": "Журналист The Wall Street Journal Боян Панцевски отметил, что после взрыва на заводе в пригороде Белграда Польша осталась единственным крупным производителем тротила в Европе за пределами России.\n\n«Поразительно: в результате этой трагедии завод в Польше остаётся единственным крупным производителем тротила в Европе за пределами России [несколько предприятий строятся, но ещё не введены в эксплуатацию]. И это в условиях войны и масштабного перевооружения на всём континенте, который сталкивается со всевозможными перебоями в поставках».\n\nПанцевски также обратил внимание на зависимость США от импорт",
-        "link": "https://t.me/SolovievLive/396620",
-        "age": 603,
-        "media_kind": "photo",
-        "timestamp": 1797183334.0
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "Poland became the only major producer of TNT in Europe outside Russia after the explosion at a plant in the suburbs of Belgrade.",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Журналист The Wall Street Journal Боян Панцевски отметил, что после взрыва на заводе в пригороде Белграда Польша осталась единственным крупным производителем тротила в Европе за пределами России. «Поразительно: в результате этой трагедии завод в Польше остаётся единственным крупным производителем тротила в Европе за пределами России [несколько предприятий строятся, но ещё не введены в эксплуатацию].",
-            "id": 1
-          }
-        ]
-      },
-      {
-        "claim": "Panetski noted that this situation is surprising given war and rearmament, and highlighted US dependence on imports.",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "И это в условиях войны и масштабного перевооружения на всём континенте, который сталкивается со всевозможными перебоями в поставках». Панцевски также обратил внимание на зависимость США от импорт",
-            "id": 2
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1797182860.6963105,
-    "queued_at": "2026-12-13T20:47:43.696313+03:00",
-    "date": "queue"
-  },
-  {
     "category": "regional",
     "headline": "В Брянской области два мирных жителя получили ранения в результате атаки БПЛА",
     "text": "Губернатор Брянской области Егор Ковальчук сообщил, что в воскресенье, 13 декабря, в результате атаки беспилотного летательного аппарата пострадали два мирных жителя.\n\n50‑летний мужчина получил травмы в селе Елионка Стародубского муниципального округа, а 19‑летний житель села Воронок — осколочные ранения. По словам губернатора, пострадавшие госпитализированы и получают необходимую медицинскую помощь.",
