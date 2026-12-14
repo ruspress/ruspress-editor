@@ -3750,5 +3750,20 @@
     "fingerprint": "39cf097f7115c8deb737f9c2d0b8ec09adb2106d062515cb96c67b193b90beb6",
     "message_id": 516,
     "published_at": "2026-12-13T21:59:06.795341+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:0",
+    "category": "federal",
+    "headline": "Суд США вынес предварительный запрет на реконструкцию поля для гольфа в Вашингтоне",
+    "source_ids": [
+      "e2175190c12ff33131b08a922cc5757fa37ec4a25af7b6570a26f72c1bbae17e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-14T08:42:08.588866+03:00",
+    "fingerprint": "672febb2e5b345c2cd778bc2a1064736b07a2deee5b29c3d46ec024a5dcb44d0"
   }
 ]
