@@ -3852,5 +3852,20 @@
     "fingerprint": "5d14896c31b0a27e4b6c39f16f57f2e0bc15e120a405736cc22f65f07b30661b",
     "message_id": 522,
     "published_at": "2026-12-14T18:28:07.883834+03:00"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14:queue:6",
+    "category": "soloviev",
+    "headline": "WSJ journalist says Poland now sole major TNT producer in Europe after Belgrade plant explosion",
+    "source_ids": [
+      "4da7edcf60c9d0b30478339af6477a2ad170b490af57e71a07b5179dbfdd8408"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396620",
+    "photo_kind": "photo",
+    "created_at": "2026-12-14T20:09:29.926940+03:00",
+    "fingerprint": "85a3a7c97df75f4940d93b581cfe1bf7baf85b2e48e302697e4d9f55c0c78f3e"
   }
 ]
