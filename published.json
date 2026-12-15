@@ -3988,5 +3988,20 @@
     "fingerprint": "8281d9a3a65148adf68bbd03a67beeb42f4edf1702dc8b5b505685f465e1afb1",
     "message_id": 530,
     "published_at": "2026-12-15T15:09:17.727267+03:00"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15:queue:5",
+    "category": "federal",
+    "headline": "Госсекретарь США Марко Рубио не планирует уходить с поста, подтвердил помощник",
+    "source_ids": [
+      "06c47b1380ba29b1f597d4949231611f30f7eedf3849898de19b30c97ae059ad"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-15T16:54:41.049905+03:00",
+    "fingerprint": "ef1d7d0803ae99058f3568ce16ac9d5cc5c64be8b3488f54b5cc47fd1325ac5b"
   }
 ]
