@@ -4031,11 +4031,13 @@
     "source_ids": [
       "794d4dc98220ac7b240fb64d86a85d41c9ca75c238329b32b9e1361cd70a2176"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-15T20:05:10.831107+03:00",
-    "fingerprint": "8cbcd2bf7f27159526f9a7aa2fb93c5562645ccac785d01351e73afa16555fa4"
+    "fingerprint": "8cbcd2bf7f27159526f9a7aa2fb93c5562645ccac785d01351e73afa16555fa4",
+    "message_id": 533,
+    "published_at": "2026-12-15T20:05:13.234574+03:00"
   }
 ]
