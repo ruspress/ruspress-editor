@@ -4005,5 +4005,20 @@
     "fingerprint": "ef1d7d0803ae99058f3568ce16ac9d5cc5c64be8b3488f54b5cc47fd1325ac5b",
     "message_id": 531,
     "published_at": "2026-12-15T16:54:43.197164+03:00"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15:queue:6",
+    "category": "soloviev",
+    "headline": "СОЛОВЬЁВ LIVE: Санкции против России приводят к экономическим издержкам в Европе",
+    "source_ids": [
+      "7845278ce399e2347da8a849bb091021be0852d21973b4a87aac7f53ebe40254"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396740",
+    "photo_kind": "video",
+    "created_at": "2026-12-15T18:31:34.212334+03:00",
+    "fingerprint": "1661d5c5c2697b2604bb30b4b22bc011339298ec26384b60c86e34c376402a6f"
   }
 ]
