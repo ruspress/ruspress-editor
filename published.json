@@ -3971,5 +3971,20 @@
     "fingerprint": "48e67bcd095c8e2bf3e9c61d6f7c5f5a36b483ba52bdda0dcbf7eac8c83f675a",
     "message_id": 529,
     "published_at": "2026-12-15T13:37:44.103225+03:00"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15:queue:4",
+    "category": "soloviev",
+    "headline": "День рождения ЛДПР: более 200 молодых членов получили партийные билеты",
+    "source_ids": [
+      "07c2bc79a3733b3c13e817e14163a0323e9afa18ab4c860103b0c7b77ce476a8"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396714",
+    "photo_kind": "video",
+    "created_at": "2026-12-15T15:09:15.411141+03:00",
+    "fingerprint": "8281d9a3a65148adf68bbd03a67beeb42f4edf1702dc8b5b505685f465e1afb1"
   }
 ]
