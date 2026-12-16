@@ -4311,5 +4311,20 @@
     "fingerprint": "ab4e3b2eba6b0b81d30006564ef9319c529d96c0aa87ffcb007977fe18144f23",
     "message_id": 548,
     "published_at": "2026-12-16T21:00:56.970417+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:15",
+    "category": "regional",
+    "headline": "Назначен новый руководитель временного управляющего активами Japan Tobacco в России",
+    "source_ids": [
+      "5916865fa8cf916510012de112e4fb6aa690d549734ec3aba3f1ee55ba7af042"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T21:55:56.842633+03:00",
+    "fingerprint": "3f36a52788f60186616cc3616b18aec8c82e36acdf52cb5b1a82e8d848f3cd1d"
   }
 ]
