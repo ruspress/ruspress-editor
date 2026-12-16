@@ -4328,5 +4328,20 @@
     "fingerprint": "3f36a52788f60186616cc3616b18aec8c82e36acdf52cb5b1a82e8d848f3cd1d",
     "message_id": 549,
     "published_at": "2026-12-16T21:55:59.337341+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:16",
+    "category": "regional",
+    "headline": "Тело мужчины найдено на горе Эльбрус в Кабардино‑Балкарии",
+    "source_ids": [
+      "e1535a4fdb104fcbb986e281ec12318f761cb2cc239439a37c3733477b977e9e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T22:32:11.981120+03:00",
+    "fingerprint": "7f9763e774715ce0278519237054bc89cb31f1e61ee0d626e46272c126493afb"
   }
 ]
