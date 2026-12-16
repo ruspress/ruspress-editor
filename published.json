@@ -4158,5 +4158,20 @@
     "fingerprint": "076b7e46d5b982944af91e9784490db54262842720a64434cf8deceb148463ba",
     "message_id": 540,
     "published_at": "2026-12-16T13:32:00.390508+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:6",
+    "category": "federal",
+    "headline": "Гранд Сервис Экспресс назначил дополнительный поезд между Москвой и Крымом на новогодние праздники",
+    "source_ids": [
+      "4882c7aca8e6936c8ca93d19a2d3bd0247db2114f1a4517b8fd3ac9b7f9f46a4"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T14:28:14.582958+03:00",
+    "fingerprint": "1f0b252c040d650bb93e64c2d4a4ca870486519cf58e7d7f0807c84c174505ec"
   }
 ]
