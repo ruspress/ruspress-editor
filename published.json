@@ -4090,5 +4090,20 @@
     "fingerprint": "8614a23049cb02bc7d23aaa58b6aabf9edf5bf98673d62772f1a44cad0692b10",
     "message_id": 536,
     "published_at": "2026-12-16T09:23:32.363627+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:2",
+    "category": "soloviev",
+    "headline": "В аэропорту Ла‑Гуардия (NY) столкнулись два самолёта Delta Air Lines",
+    "source_ids": [
+      "247f8ae6e5897401eeb4380412888efbe5366faa916fb21a9bfec0c59a56ae7e"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396829",
+    "photo_kind": "video",
+    "created_at": "2026-12-16T10:33:11.809337+03:00",
+    "fingerprint": "bcc6fb56306f828962dd7df52e05dda33b5dcbe8c7eb19f69dc942a9b55d1b78"
   }
 ]
