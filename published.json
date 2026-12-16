@@ -4175,5 +4175,20 @@
     "fingerprint": "1f0b252c040d650bb93e64c2d4a4ca870486519cf58e7d7f0807c84c174505ec",
     "message_id": 541,
     "published_at": "2026-12-16T14:28:17.773898+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:7",
+    "category": "soloviev",
+    "headline": "Яна Лантратова встретилась с украинским омбудсменом в Беларуси",
+    "source_ids": [
+      "6d3b1d9e795f83326bce7130597f401b9aaa9540f4c45aa4c81532c4bdca319c"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396858",
+    "photo_kind": "video",
+    "created_at": "2026-12-16T15:15:31.236486+03:00",
+    "fingerprint": "0d4c92baa1e75abd5415ea42a8a19a85a539de9d776bfdfdc549d8c9823c7909"
   }
 ]
