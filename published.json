@@ -4116,11 +4116,13 @@
     "source_ids": [
       "0ed62a1aa595eddd775fe0f64f1ea904ab313161e3c8c835fc5529d067a97919"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-16T11:36:29.438440+03:00",
-    "fingerprint": "c74c51a9b10a43ada6c6d7b8488e4a5e87d9633b6b0c8bc4c7ea6308c3858b9b"
+    "fingerprint": "c74c51a9b10a43ada6c6d7b8488e4a5e87d9633b6b0c8bc4c7ea6308c3858b9b",
+    "message_id": 538,
+    "published_at": "2026-12-16T11:36:32.214719+03:00"
   }
 ]
