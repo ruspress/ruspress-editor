@@ -4073,5 +4073,20 @@
     "fingerprint": "45935fdf7bccb8ad39199a73576b2ceff99a5290644be8881043debadf35e917",
     "message_id": 535,
     "published_at": "2026-12-16T08:35:19.683056+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:1",
+    "category": "federal",
+    "headline": "Италия против полного запрета туристических виз россиянам",
+    "source_ids": [
+      "17b91a1b2495b112fa8435c30c4ef2fc68b9480e5ceba954f6943ea4b6b7e0a5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T09:23:30.159519+03:00",
+    "fingerprint": "8614a23049cb02bc7d23aaa58b6aabf9edf5bf98673d62772f1a44cad0692b10"
   }
 ]

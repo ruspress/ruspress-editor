@@ -1,56 +1,5 @@
 [
   {
-    "category": "soloviev",
-    "headline": "EU‑делегации на G20 в Майами «убегали» от российских журналистов, сообщает Politico",
-    "text": "According to Politico, members of EU delegations at the G20 summit in Miami reportedly moved away when Russian journalists approached. The article describes the atmosphere as \"the specter of Russian influence\" hovering over the Trump estate in Doral.\n\nOne EU delegate joked that connecting to free Wi‑Fi in the hotel could make one a target of Russian hackers.",
-    "message": "<b>EU‑делегации на G20 в Майами «убегали» от российских журналистов, сообщает Politico</b>\n\nAccording to Politico, members of EU delegations at the G20 summit in Miami reportedly moved away when Russian journalists approached. The article describes the atmosphere as &quot;the specter of Russian influence&quot; hovering over the Trump estate in Doral.\n\nOne EU delegate joked that connecting to free Wi‑Fi in the hotel could make one a target of Russian hackers.\n\n<a href=\"https://t.me/SolovievLive/396815\">Источник: СОЛОВЬЁВ LIVE</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "d9095fa7e8a79a1db847938001bc02784ecb91ebebda008b0963af0b00fd6517"
-    ],
-    "sources": [
-      {
-        "id": "d9095fa7e8a79a1db847938001bc02784ecb91ebebda008b0963af0b00fd6517",
-        "source": "СОЛОВЬЁВ LIVE",
-        "title": "«Призрак российского влияния». Члены делегаций стран ЕС на саммите G20 в Майами убегали при виде российских журналистов, пишет Politico.",
-        "summary": "«Призрак российского влияния». Члены делегаций стран ЕС на саммите G20 в Майами убегали при виде российских журналистов, пишет Politico.\n\n«Призрак российского влияния витал над делегациями, собравшимися в поместье Трампа в Дорале. Представители делегаций ЕС спешно ретировались каждый раз, когда российские журналисты приближались к их рабочей зоне или садились за соседние столики», — говорится в статье.\n\nОдин из еврочиновников пошутил, что подключиться к бесплатному Wi-Fi в гостинице — верный способ стать жертвой российских хакеров.\n\nИздание отмечает, что президенту Финляндии Стуббу повезло мен",
-        "link": "https://t.me/SolovievLive/396815",
-        "age": 1345,
-        "media_kind": "photo",
-        "timestamp": 1797314952.0
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "EU delegations retreated when Russian journalists approached",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "«Призрак российского влияния». Члены делегаций стран ЕС на саммите G20 в Майами убегали при виде российских журналистов, пишет Politico. «Призрак российского влияния витал над делегациями, собравшимися в поместье Трампа в Дорале. Представители делегаций ЕС спешно ретировались каждый раз, когда российские журналисты приближались к их рабочей зоне или садились за соседние столики», — говорится в статье.",
-            "id": 1
-          }
-        ]
-      },
-      {
-        "claim": "One EU delegate joked about free Wi‑Fi",
-        "fragments": [
-          {
-            "source": "СОЛОВЬЁВ LIVE",
-            "text": "Один из еврочиновников пошутил, что подключиться к бесплатному Wi-Fi в гостинице — верный способ стать жертвой российских хакеров. Издание отмечает, что президенту Финляндии Стуббу повезло мен",
-            "id": 2
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1797314393.2185278,
-    "queued_at": "2026-12-15T09:32:18.218533+03:00",
-    "date": "queue"
-  },
-  {
     "category": "federal",
     "headline": "Италия против полного запрета туристических виз россиянам",
     "text": "Министр иностранных дел Италии Антонио Таяни заявил, что полный запрет выдачи туристических виз россиянам невозможен. Он отметил, что ограничения возможны, но полный запрет проблематичен.\n\nЗаявление было сделано на заседании глав МИД стран ЕС в Брюсселе.",
