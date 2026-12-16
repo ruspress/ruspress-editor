@@ -4141,5 +4141,20 @@
     "fingerprint": "3b3b2e06120cf16818ff2722a9a4481076519a5060aa9b0f210a28d0d3b564a0",
     "message_id": 539,
     "published_at": "2026-12-16T12:35:50.868298+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:5",
+    "category": "soloviev",
+    "headline": "Тукер Карлсон сообщил о возобновлении общения с Трампом после разногласий по Ирану",
+    "source_ids": [
+      "6bb1a0fdbc6b9f1d6b1dedba4ebf4ebb792c80e79d05784e70137c068e4fc437"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396853",
+    "photo_kind": "photo",
+    "created_at": "2026-12-16T13:31:57.894758+03:00",
+    "fingerprint": "076b7e46d5b982944af91e9784490db54262842720a64434cf8deceb148463ba"
   }
 ]
