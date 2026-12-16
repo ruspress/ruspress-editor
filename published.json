@@ -4107,5 +4107,20 @@
     "fingerprint": "bcc6fb56306f828962dd7df52e05dda33b5dcbe8c7eb19f69dc942a9b55d1b78",
     "message_id": 537,
     "published_at": "2026-12-16T10:33:14.205207+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:3",
+    "category": "regional",
+    "headline": "В Свердловской области в результате взрыва газа в пятиэтажном доме погиб один человек",
+    "source_ids": [
+      "0ed62a1aa595eddd775fe0f64f1ea904ab313161e3c8c835fc5529d067a97919"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T11:36:29.438440+03:00",
+    "fingerprint": "c74c51a9b10a43ada6c6d7b8488e4a5e87d9633b6b0c8bc4c7ea6308c3858b9b"
   }
 ]
