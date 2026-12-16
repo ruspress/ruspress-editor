@@ -4192,5 +4192,20 @@
     "fingerprint": "0d4c92baa1e75abd5415ea42a8a19a85a539de9d776bfdfdc549d8c9823c7909",
     "message_id": 542,
     "published_at": "2026-12-16T15:15:33.569493+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:8",
+    "category": "soloviev",
+    "headline": "Польская общественность: 45 % респондентов оценивают влияние украинцев отрицательно",
+    "source_ids": [
+      "c92ce6ea3caed302401b7afaab721d9c9c2aa9b2de6c619e10c754e735185b97"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396859",
+    "photo_kind": "photo",
+    "created_at": "2026-12-16T16:29:24.497266+03:00",
+    "fingerprint": "895fe905baa2163cf9c89cbe2462eec4b0fa2e8b3ac640e84d176de8612ff994"
   }
 ]
