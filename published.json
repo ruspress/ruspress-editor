@@ -4124,5 +4124,20 @@
     "fingerprint": "c74c51a9b10a43ada6c6d7b8488e4a5e87d9633b6b0c8bc4c7ea6308c3858b9b",
     "message_id": 538,
     "published_at": "2026-12-16T11:36:32.214719+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:4",
+    "category": "federal",
+    "headline": "Центральный банк Австралии впервые за 30 лет продал почти половину золотых резервов",
+    "source_ids": [
+      "794c10f2268e8dccb6442a3426c07599667bfbf7ff29f3ec89e15f312d07a83e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T12:35:48.304712+03:00",
+    "fingerprint": "3b3b2e06120cf16818ff2722a9a4481076519a5060aa9b0f210a28d0d3b564a0"
   }
 ]
