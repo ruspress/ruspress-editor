@@ -4252,11 +4252,13 @@
     "source_ids": [
       "73c874313a5403581eb99c2710be16ec2f3f7afa7af577a12f0c235a557a8fc6"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-16T18:56:28.744153+03:00",
-    "fingerprint": "212fc48537abf66364a4fef529d7ac01455f9971d2bbdee0d4a1d3a0a6b37285"
+    "fingerprint": "212fc48537abf66364a4fef529d7ac01455f9971d2bbdee0d4a1d3a0a6b37285",
+    "message_id": 546,
+    "published_at": "2026-12-16T18:56:31.219142+03:00"
   }
 ]
