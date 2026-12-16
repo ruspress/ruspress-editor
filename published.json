@@ -4260,5 +4260,20 @@
     "fingerprint": "212fc48537abf66364a4fef529d7ac01455f9971d2bbdee0d4a1d3a0a6b37285",
     "message_id": 546,
     "published_at": "2026-12-16T18:56:31.219142+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:12",
+    "category": "soloviev",
+    "headline": "Мишустин: экономика России становится менее сырьевой и более технологичной",
+    "source_ids": [
+      "6e4ad85dbb86b7f9b9ad14c50e65744cc16b66b287ed2186a85e74305b38aff0"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396894",
+    "photo_kind": "video",
+    "created_at": "2026-12-16T19:31:59.877123+03:00",
+    "fingerprint": "7d68c9da352279394adf8fed077f9e46471c1d2c0563f858aa3a850430303f3d"
   }
 ]
