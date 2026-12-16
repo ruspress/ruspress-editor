@@ -4209,5 +4209,20 @@
     "fingerprint": "895fe905baa2163cf9c89cbe2462eec4b0fa2e8b3ac640e84d176de8612ff994",
     "message_id": 543,
     "published_at": "2026-12-16T16:29:26.932553+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:9",
+    "category": "own",
+    "headline": "Мексика и Перу: реформы психиатрической помощи",
+    "source_ids": [
+      "8cc80a154e4fcc7e7f762ba692418def87174a5d856dc3e3c2c60c8bc263270c"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-16T17:23:27.967751+03:00",
+    "fingerprint": "0784e7b6c5c21f1474e8dfa022c8a89349fb4704a048ac871fb7f7e2f1ced76f"
   }
 ]
