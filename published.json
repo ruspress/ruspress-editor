@@ -4294,5 +4294,20 @@
     "fingerprint": "d449e98cf01d5c0d1fb82564ff732e443b81919c0ac75bdd9f98d18a1d076bce",
     "recovery_note": "Interrupted sending; verify in Telegram. No automatic resend.",
     "recovered_at": "2026-12-16T20:18:20.383782+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16:queue:14",
+    "category": "soloviev",
+    "headline": "США отказались включить «украинизированные» тезисы в декларацию G20, сообщил Лавров",
+    "source_ids": [
+      "fe667d983ba56247d4b24055b5277524004f2e2f305d446a7e4d15ab0df5d79c"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396895",
+    "photo_kind": "photo",
+    "created_at": "2026-12-16T21:00:53.547473+03:00",
+    "fingerprint": "ab4e3b2eba6b0b81d30006564ef9319c529d96c0aa87ffcb007977fe18144f23"
   }
 ]
