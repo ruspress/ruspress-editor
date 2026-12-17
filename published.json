@@ -4515,5 +4515,20 @@
     "fingerprint": "9b9c7362692219991706941c4c2052a6959a84844d9a621364355991337253c1",
     "message_id": 560,
     "published_at": "2026-12-17T16:42:11.354755+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:10",
+    "category": "regional",
+    "headline": "В Подмосковье арестовали сооснователя «Империи гусей» Виктора Постнова",
+    "source_ids": [
+      "04e79ef606ca9ddb0af641cd208ddb7af7ce4e120390e494aa9940f50c11d97b"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T17:30:08.586107+03:00",
+    "fingerprint": "4302417c0b28b4a1b470d3632d9692484c70ba0464f77b79b9d788b437823f76"
   }
 ]
