@@ -4345,5 +4345,20 @@
     "fingerprint": "7f9763e774715ce0278519237054bc89cb31f1e61ee0d626e46272c126493afb",
     "message_id": 550,
     "published_at": "2026-12-16T22:32:14.674482+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:0",
+    "category": "federal",
+    "headline": "Российские фондовые индексы МосБиржи и РТС выросли на 0,5 % в начале основной сессии",
+    "source_ids": [
+      "26b3fa5581fd2dea406291eda05b0013ac5d7b1865c45fdb105c72c23304194a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T08:37:29.025043+03:00",
+    "fingerprint": "2da54d8cf48e10dd95e30873dc958729b5bd711f027949de3fb2159cf99ec06a"
   }
 ]
