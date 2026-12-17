@@ -4396,5 +4396,20 @@
     "fingerprint": "78602baab4ac36f9ac04bc346ce6ca447c667d922fe396db716106b86cde0241",
     "message_id": 553,
     "published_at": "2026-12-17T10:34:55.091910+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:3",
+    "category": "federal",
+    "headline": "ВС РФ признал недействительной продажу акций Kevelt",
+    "source_ids": [
+      "b0efbd63f99add12e0dca7d2f7de54cef6583d3d0e0fdf0d116b4259ac2f7039"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T11:30:51.179273+03:00",
+    "fingerprint": "9b44194610742564cff5b9c8dd598b9c96351437d5ce89b96c24087a152a0047"
   }
 ]
