@@ -4566,5 +4566,20 @@
     "fingerprint": "587c1de2f7fa6fb99a680f8b06287931dbb858475448ee20f3a586faa2464486",
     "message_id": 562,
     "published_at": "2026-12-17T19:08:09.476672+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:13",
+    "category": "federal",
+    "headline": "Samsung объявила о расширении инвестиций в Техас до $133 млрд",
+    "source_ids": [
+      "df9f144783c9ed9238607ff5ae0d83aee699c3c5320551eddb9cba98737ec12f"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T19:53:33.005306+03:00",
+    "fingerprint": "a7bfd1e55b1cd224c3b6268b19217dbd5082831db90fa3cd4596b853b3861958"
   }
 ]
