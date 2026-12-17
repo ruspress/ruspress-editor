@@ -4430,5 +4430,20 @@
     "fingerprint": "aa4bfc13843841e25f699cb7aad5070f5a5fd45ddb16173a6e7c1f7953b5de78",
     "message_id": 555,
     "published_at": "2026-12-17T12:29:10.432123+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:5",
+    "category": "federal",
+    "headline": "Золото резко подешевело: цена упала ниже $3700 за унцию",
+    "source_ids": [
+      "5fcd9066150a278ef3772800c183b73088515a93a0a14ae53b6007cfe24ce8d4"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T13:17:19.270421+03:00",
+    "fingerprint": "986764aca746425a5b3928dfa28ec8c3fdec84df230e3737ad170ca589efb943"
   }
 ]
