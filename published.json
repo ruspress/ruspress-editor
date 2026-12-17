@@ -4413,5 +4413,20 @@
     "fingerprint": "9b44194610742564cff5b9c8dd598b9c96351437d5ce89b96c24087a152a0047",
     "message_id": 554,
     "published_at": "2026-12-17T11:30:53.801292+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:4",
+    "category": "soloviev",
+    "headline": "Директор завода «Прва искра» в Сербии отказался поставлять взрывчатку Украине",
+    "source_ids": [
+      "7e089867a10235d125987eecd3ccdab1e7e1fd064a45c40f5ca3d2bf33382c0c"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/396993",
+    "photo_kind": "photo",
+    "created_at": "2026-12-17T12:29:08.215211+03:00",
+    "fingerprint": "aa4bfc13843841e25f699cb7aad5070f5a5fd45ddb16173a6e7c1f7953b5de78"
   }
 ]
