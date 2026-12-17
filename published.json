@@ -4362,5 +4362,20 @@
     "fingerprint": "2da54d8cf48e10dd95e30873dc958729b5bd711f027949de3fb2159cf99ec06a",
     "message_id": 551,
     "published_at": "2026-12-17T08:37:31.188605+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:1",
+    "category": "regional",
+    "headline": "Трихолог объяснила, как стресс влияет на выпадение волос",
+    "source_ids": [
+      "a8659c68df96c5bb026da08aa4b78ae155e8801af10c708e031d90e6d2e701f5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T09:25:18.664372+03:00",
+    "fingerprint": "0b82ada38118f921eafb2b09ea8bf88244bbab8b5e2c4d9726921c064f8cc0ec"
   }
 ]
