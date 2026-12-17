@@ -4600,5 +4600,20 @@
     "fingerprint": "4d2441832b6b1e3924c02916b142f5f1095bc26dd1b5fae067ac13da60fa996d",
     "message_id": 564,
     "published_at": "2026-12-17T20:28:16.102641+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:15",
+    "category": "soloviev",
+    "headline": "Иран готов к переговорам с США, но не к капитуляции, заявил президент Пезешкиан",
+    "source_ids": [
+      "04d17566e8bf7eb707aab7810a6f781faf433a27eeb30a664110205fc664222e"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397069",
+    "photo_kind": "photo",
+    "created_at": "2026-12-17T21:03:22.731967+03:00",
+    "fingerprint": "f36677f6ffcfae6cf5974ecd8c2618c10090873fa351f0eba18a270d5c84b076"
   }
 ]
