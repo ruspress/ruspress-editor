@@ -4634,5 +4634,20 @@
     "fingerprint": "e84866472279688af5c71e817a9b584e232d95282c80e4b7e5eec4702cf7b7b0",
     "message_id": 566,
     "published_at": "2026-12-17T21:55:53.578581+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:17",
+    "category": "regional",
+    "headline": "В Москве открыты 34 круглогодичные спортивные площадки нового формата",
+    "source_ids": [
+      "fc49d29c6ff2c8818d58af99f44f1923a1998bd111a404d61fdb1cfa6f2ac66a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-17T22:37:14.701101+03:00",
+    "fingerprint": "a9eefabce9162f72954573a79c78ec3de33c9fc052e928713cb132c0a10aa0cd"
   }
 ]
