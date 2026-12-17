@@ -4464,5 +4464,20 @@
     "fingerprint": "474016b6b20593400cb23f31e09be3cb363bb4a280ea52ca02e2bf5ab7b4eadb",
     "message_id": 557,
     "published_at": "2026-12-17T14:09:50.363733+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:7",
+    "category": "soloviev",
+    "headline": "«Я вернусь»: Нетаньяху в образе Терминатора анонсировал возвращение в политику",
+    "source_ids": [
+      "083dcfaa2db5d84a7afc132cc9b534d95c4f94174e1c357b61b3913fcc9ee884"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397031",
+    "photo_kind": "video",
+    "created_at": "2026-12-17T14:50:25.062507+03:00",
+    "fingerprint": "765e0f8f85bc6eb4c61327daa1f32055cd9f3fbb5e99dcee11fe98dc990c3e7d"
   }
 ]
