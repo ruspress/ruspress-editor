@@ -4583,5 +4583,20 @@
     "fingerprint": "a7bfd1e55b1cd224c3b6268b19217dbd5082831db90fa3cd4596b853b3861958",
     "message_id": 563,
     "published_at": "2026-12-17T19:53:35.658174+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17:queue:14",
+    "category": "soloviev",
+    "headline": "Зеленский сообщил о задержке поставок зенитных ракет, включая Patriot и NASAMS",
+    "source_ids": [
+      "ef73ee1b07b0ac5cf036bc5986c8239b90cd6aa8b992997cdad47fe8bc7c0fdd"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397064",
+    "photo_kind": "video",
+    "created_at": "2026-12-17T20:28:13.560988+03:00",
+    "fingerprint": "4d2441832b6b1e3924c02916b142f5f1095bc26dd1b5fae067ac13da60fa996d"
   }
 ]
