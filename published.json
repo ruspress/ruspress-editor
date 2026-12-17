@@ -4524,11 +4524,13 @@
     "source_ids": [
       "04e79ef606ca9ddb0af641cd208ddb7af7ce4e120390e494aa9940f50c11d97b"
     ],
-    "status": "pending",
+    "status": "delivery_unknown",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-17T17:30:08.586107+03:00",
-    "fingerprint": "4302417c0b28b4a1b470d3632d9692484c70ba0464f77b79b9d788b437823f76"
+    "fingerprint": "4302417c0b28b4a1b470d3632d9692484c70ba0464f77b79b9d788b437823f76",
+    "recovery_note": "Interrupted sending; verify in Telegram. No automatic resend.",
+    "recovered_at": "2026-12-17T17:30:10.378955+03:00"
   }
 ]
