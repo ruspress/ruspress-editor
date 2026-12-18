@@ -4702,5 +4702,20 @@
     "fingerprint": "b62aa5313c2183384980816a2bf379adf4cb4eda177e579646f9e0d374559a10",
     "message_id": 570,
     "published_at": "2026-12-18T10:39:03.702844+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:3",
+    "category": "soloviev",
+    "headline": "МИД ЕС одобрил 22-й пакет санкций против России",
+    "source_ids": [
+      "45f4991748eab6b43c871187c60aea98f110b4bd4ed117fb4d9654efea6def1e"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397158",
+    "photo_kind": "photo",
+    "created_at": "2026-12-18T11:30:24.524278+03:00",
+    "fingerprint": "66dbe21383af1d4d1a3a4070ba0caacef41f54824556ff8e5c9cf9ebacde2063"
   }
 ]
