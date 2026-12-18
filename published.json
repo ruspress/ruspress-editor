@@ -4668,5 +4668,20 @@
     "fingerprint": "fa33b477588fc566bd8b4b5761d415b2772e835e4572a42178998c93e4c7cb03",
     "message_id": 568,
     "published_at": "2026-12-18T08:35:08.256282+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:1",
+    "category": "regional",
+    "headline": "Минсельхоз рекомендует увеличить производство мяса птицы в 2027 году",
+    "source_ids": [
+      "d77b73f32e2502f457ff4715747c5afaf63144a6e799bca29a44deee8e65d0c8"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-18T09:20:22.256554+03:00",
+    "fingerprint": "56a48e80e8b599c350178baed12ecd09800939439fcdf3e1cce58b849b3a88df"
   }
 ]
