@@ -4779,11 +4779,13 @@
     "source_ids": [
       "3dab69963047a17e8deaa10b2f05ab5edcce9d2288beb104307d7bc16634591e"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-18T14:36:14.440112+03:00",
-    "fingerprint": "cb82a7956b93e0f7c6518a91738108258e7ab819eefd05555e99b03eccecc9af"
+    "fingerprint": "cb82a7956b93e0f7c6518a91738108258e7ab819eefd05555e99b03eccecc9af",
+    "message_id": 575,
+    "published_at": "2026-12-18T14:36:16.888394+03:00"
   }
 ]
