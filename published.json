@@ -4872,5 +4872,20 @@
     "fingerprint": "f14c7850192f06ed0dd55a68a84200d7efe2942cbee1b23a87922c8535b58867",
     "message_id": 580,
     "published_at": "2026-12-18T18:50:52.686589+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:13",
+    "category": "soloviev",
+    "headline": "Трамп обещает продолжать вето на законопроект о раскрытии материалов по делу Эпштейна",
+    "source_ids": [
+      "f3e9b8f3aa2f266185a290c39893c4ada8ba6f0a6b2d9b8da8b6979889d8f455"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397204",
+    "photo_kind": "photo",
+    "created_at": "2026-12-18T19:29:42.474767+03:00",
+    "fingerprint": "76da60f2eabe189bb84424672c4071fedc3ab9e7e5c8d09407d42ddc74156e20"
   }
 ]
