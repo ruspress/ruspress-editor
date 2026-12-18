@@ -4736,5 +4736,20 @@
     "fingerprint": "011349313189e560d7b697d266a1c1e62550a8052d9dd82b2c6cd8b06404d8fe",
     "message_id": 572,
     "published_at": "2026-12-18T12:21:23.047752+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:5",
+    "category": "soloviev",
+    "headline": "Большинство немцев против помощи Украине, заявила сопредседатель АдГ",
+    "source_ids": [
+      "b9dce286941d2f4af1bc48f3cc82b18628849b46472472ad8dd06e540e5e4931"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397163",
+    "photo_kind": "video",
+    "created_at": "2026-12-18T13:14:14.144302+03:00",
+    "fingerprint": "ccd60337e47292d9e5d2b52f1fbe1627d5b1e33c00b87b2134ece102fe3a9459"
   }
 ]
