@@ -4940,5 +4940,20 @@
     "fingerprint": "05dfccca7023cd5f4c474f2d5008280ed7c5cfd4205103d35221d416900a3d32",
     "message_id": 584,
     "published_at": "2026-12-18T21:17:48.410710+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:17",
+    "category": "regional",
+    "headline": "Глава Калмыкии рассказал о решении проблемы подачи воды в Элисте",
+    "source_ids": [
+      "6abcfe11fb0a4df0968350eb71117614fdc39625fb0f802b156eff23a272588a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-18T22:18:15.873610+03:00",
+    "fingerprint": "5c9b1589876e32f4c139e0eb00aace0f97afdceb9247d90acf1d59f2ba4e4127"
   }
 ]
