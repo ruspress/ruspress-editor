@@ -4804,5 +4804,20 @@
     "fingerprint": "2698eafeea1a5a49ba28ef2301bb7ed6cb9dbbc774e43a7c43cc61daa5ab0ccc",
     "message_id": 576,
     "published_at": "2026-12-18T15:18:29.780777+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:9",
+    "category": "soloviev",
+    "headline": "НАТО разработало «теорию победы» над Россией",
+    "source_ids": [
+      "3ce45e8acef763b122cb30dd528c643a95940c91319ea342f5aab6b1e2937016"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397194",
+    "photo_kind": "video",
+    "created_at": "2026-12-18T16:27:59.821134+03:00",
+    "fingerprint": "a074a253ff07d3e35f05a49ff2cfb7441eda09e74126a9ccb0bb03607ddd25cb"
   }
 ]
