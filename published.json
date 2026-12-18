@@ -4889,5 +4889,20 @@
     "fingerprint": "76da60f2eabe189bb84424672c4071fedc3ab9e7e5c8d09407d42ddc74156e20",
     "message_id": 581,
     "published_at": "2026-12-18T19:29:44.880408+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:14",
+    "category": "regional",
+    "headline": "В Башкирии из бюджета выделяют средства на программу «Жилстройсбережения»",
+    "source_ids": [
+      "9f9c80523e5a30c6eb0b8654431c504a65165da4a6203b0f424a3b4b74f1dad6"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-18T20:09:18.657337+03:00",
+    "fingerprint": "dc269856df7629051444afab0a8de1f3d7935139d3658a2da29b662306dd5cfb"
   }
 ]
