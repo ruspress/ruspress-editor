@@ -4787,5 +4787,20 @@
     "fingerprint": "cb82a7956b93e0f7c6518a91738108258e7ab819eefd05555e99b03eccecc9af",
     "message_id": 575,
     "published_at": "2026-12-18T14:36:16.888394+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:8",
+    "category": "regional",
+    "headline": "В термальном комплексе «Термоленда» в Краснодаре планируют повышение цен на новогодние праздники",
+    "source_ids": [
+      "8a737e50f38311a5bbc41d13d5bf251aa5fda903d4a0a0d0b3f981abe33839c2"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-18T15:18:25.812824+03:00",
+    "fingerprint": "2698eafeea1a5a49ba28ef2301bb7ed6cb9dbbc774e43a7c43cc61daa5ab0ccc"
   }
 ]
