@@ -4906,5 +4906,20 @@
     "fingerprint": "dc269856df7629051444afab0a8de1f3d7935139d3658a2da29b662306dd5cfb",
     "message_id": 582,
     "published_at": "2026-12-18T20:09:20.864890+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:15",
+    "category": "soloviev",
+    "headline": "Генерал‑полковник Юрий Яшин принял участие в расширенном заседании коллегии Минобороны России",
+    "source_ids": [
+      "bf1ef80660422d08ae4f214956b4339ce9d6faaa2ee7c2a0307e5f061262f59b"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397212",
+    "photo_kind": "photo",
+    "created_at": "2026-12-18T20:44:33.987223+03:00",
+    "fingerprint": "40182a12fb474a3119a03cd224b4ce4d3a21c4d1f087b5def29c77fb27132f6c"
   }
 ]
