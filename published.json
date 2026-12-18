@@ -4838,5 +4838,20 @@
     "fingerprint": "3f2aa5246c7a917792241873f8f81d82df21063b4bfdf3020f5adb936affc5f6",
     "message_id": 578,
     "published_at": "2026-12-18T17:20:12.202561+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:11",
+    "category": "federal",
+    "headline": "К 2027 году планируется оснастить все центральные госпитали лазерными установками",
+    "source_ids": [
+      "800a67c108d7f70315768412332b23c6e4bb496718a0f8fac589fc9b1380db38"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-18T18:12:39.168627+03:00",
+    "fingerprint": "b021d0d48b7a2a75efc15a935da5ad0478899380bc83c20fd07d89c673e67da9"
   }
 ]
