@@ -4770,5 +4770,20 @@
     "fingerprint": "c0ce19ad91aa0f1916d80e840ab041793a8cb58ac8f8cb56271f9731de8a409e",
     "message_id": 574,
     "published_at": "2026-12-18T13:57:45.154255+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:7",
+    "category": "federal",
+    "headline": "Европейский центральный банк повысил ключевые процентные ставки на 25 базисных пунктов",
+    "source_ids": [
+      "3dab69963047a17e8deaa10b2f05ab5edcce9d2288beb104307d7bc16634591e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-18T14:36:14.440112+03:00",
+    "fingerprint": "cb82a7956b93e0f7c6518a91738108258e7ab819eefd05555e99b03eccecc9af"
   }
 ]
