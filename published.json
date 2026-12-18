@@ -4821,5 +4821,20 @@
     "fingerprint": "a074a253ff07d3e35f05a49ff2cfb7441eda09e74126a9ccb0bb03607ddd25cb",
     "message_id": 577,
     "published_at": "2026-12-18T16:28:01.951361+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18:queue:10",
+    "category": "soloviev",
+    "headline": "Владимир Соловьёв: запад заигрался в войну — монолог от 17 декабря 2026",
+    "source_ids": [
+      "a83f2a9ef15a2c4fd277cc9ce3fcd691d029dc6df9531ad9222dad008774abd1"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397197",
+    "photo_kind": "photo",
+    "created_at": "2026-12-18T17:20:09.825529+03:00",
+    "fingerprint": "3f2aa5246c7a917792241873f8f81d82df21063b4bfdf3020f5adb936affc5f6"
   }
 ]
