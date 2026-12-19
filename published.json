@@ -5280,5 +5280,20 @@
     "fingerprint": "bebb00b38e2b608667b70fd0a80ab96ae12d0a44878e0c5157e17bfd1cb6be28",
     "message_id": 604,
     "published_at": "2026-12-19T20:39:49.355226+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:19",
+    "category": "regional",
+    "headline": "В Севастополе введён новый лимит разовой заправки топлива",
+    "source_ids": [
+      "a5fcf99fd826e75407380d00b04fa17e07198e6a64714c0b9a5aea34e3d7f420"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T21:07:47.035158+03:00",
+    "fingerprint": "1dd3cd57f85f9014cbc6ec72b9ce0a1bd9c383d8646058068271337cfc62a23e"
   }
 ]
