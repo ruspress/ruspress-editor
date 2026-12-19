@@ -5161,5 +5161,20 @@
     "fingerprint": "79f16028693ff92413beb0992caa14f4fcaed4d2ff5520e66b6885c6d73910d6",
     "message_id": 597,
     "published_at": "2026-12-19T16:24:27.130267+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:12",
+    "category": "federal",
+    "headline": "Премьер Израиля Айзенкот исключил скорый вывод войск из сектора Газа",
+    "source_ids": [
+      "77140361ab23f483614b83beb67af8487ce4d3644c4b75727b0c9a450d9926d4"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T16:59:45.774833+03:00",
+    "fingerprint": "dc8855bd4e32a47a8ffe654b20b0434aa71727068b3535f57e890459763246f5"
   }
 ]
