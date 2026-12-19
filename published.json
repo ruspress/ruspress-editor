@@ -5212,5 +5212,20 @@
     "fingerprint": "55429e6f402bf177c899cfaeef24427f1d4dd436472d7a85e2d5bd17291fc4a6",
     "message_id": 600,
     "published_at": "2026-12-19T18:12:55.418676+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:15",
+    "category": "soloviev",
+    "headline": "Президент России наградил коллектив Большого театра орденом Александра Невского",
+    "source_ids": [
+      "4d18ea6a9316033a7d943e71f6d5d4c97608c6b2bac22f523699c0c6b16d5121"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397330",
+    "photo_kind": "video",
+    "created_at": "2026-12-19T18:45:46.659847+03:00",
+    "fingerprint": "c57e9328736ed21af9bd32d114c42ec3791e9bea1f3fbbe305f0c5f334267b04"
   }
 ]
