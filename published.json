@@ -5246,5 +5246,20 @@
     "fingerprint": "6fa83a33f47bb9926eda2504173d7d37bb04b213e42c8b2deebb28e2bf0118fc",
     "message_id": 602,
     "published_at": "2026-12-19T19:27:55.256928+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:17",
+    "category": "soloviev",
+    "headline": "Медведев: Россия не угрожала Европе, а «зараза» приходила оттуда",
+    "source_ids": [
+      "788da85ed5ebfd0bc100612ef6ad47e8a4ee51f7fec3b7c8b5a369d2987b3762"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397335",
+    "photo_kind": "photo",
+    "created_at": "2026-12-19T20:03:18.090878+03:00",
+    "fingerprint": "886d9ea02e865e861dfa72dd5ccd34780e55ba7b59854dcb7dc9dd1fc3a5315d"
   }
 ]
