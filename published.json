@@ -5178,5 +5178,20 @@
     "fingerprint": "dc8855bd4e32a47a8ffe654b20b0434aa71727068b3535f57e890459763246f5",
     "message_id": 598,
     "published_at": "2026-12-19T16:59:47.836009+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:13",
+    "category": "soloviev",
+    "headline": "Герасимов: НАТО может собрать до 300 тыс. солдат у границ России",
+    "source_ids": [
+      "e97ef10e75b8be2575119990d3a7e734476aa31de9e1154f717f68205ed38477"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397327",
+    "photo_kind": "video",
+    "created_at": "2026-12-19T17:31:56.837299+03:00",
+    "fingerprint": "a732571948e338d4fd057bd22f54ec2db82ee9d5f960ee2c7a760fb0e689cc03"
   }
 ]
