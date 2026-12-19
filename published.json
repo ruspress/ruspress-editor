@@ -5314,5 +5314,20 @@
     "fingerprint": "79e2db2a61773d6e793ad447f81d9c45002358a34166dc894f1c6beef3ea87b2",
     "message_id": 606,
     "published_at": "2026-12-19T21:51:04.146765+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:21",
+    "category": "federal",
+    "headline": "Экспорт дизеля из России возможен только при профиците внутреннего рынка",
+    "source_ids": [
+      "4988c8862209a5f5c08ccbc2fa7433e3b579a28594cad2e407d08144bb165bea"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T22:28:48.351300+03:00",
+    "fingerprint": "fb250d49cdb621c51a66401f1e8aa6dc672ed7be66b377c26d6b0e31597d3cf5"
   }
 ]
