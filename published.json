@@ -5229,5 +5229,20 @@
     "fingerprint": "c57e9328736ed21af9bd32d114c42ec3791e9bea1f3fbbe305f0c5f334267b04",
     "message_id": 601,
     "published_at": "2026-12-19T18:45:48.579175+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:16",
+    "category": "soloviev",
+    "headline": "Более тысячи ударов по Запорожской АЭС за 8 месяцев, заявили в Росатоме",
+    "source_ids": [
+      "2fc05928403dc40b58591817468005daa1e4ab59b77e2acfa8db67975aa43ff6"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397331",
+    "photo_kind": "photo",
+    "created_at": "2026-12-19T19:27:52.990894+03:00",
+    "fingerprint": "6fa83a33f47bb9926eda2504173d7d37bb04b213e42c8b2deebb28e2bf0118fc"
   }
 ]
