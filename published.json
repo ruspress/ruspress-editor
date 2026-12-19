@@ -4957,5 +4957,20 @@
     "fingerprint": "5c9b1589876e32f4c139e0eb00aace0f97afdceb9247d90acf1d59f2ba4e4127",
     "message_id": 585,
     "published_at": "2026-12-18T22:18:22.418772+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:0",
+    "category": "federal",
+    "headline": "Производители мяса птицы снизили цены по требованию ФАС",
+    "source_ids": [
+      "d16b4e21176a040a3ea31527ff83b9c1a8e2390c119efeee187153c9f88181d5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T08:28:44.026690+03:00",
+    "fingerprint": "f6e64e0e83b1d0a0eb16f264da1ec9162d8b7657afee0caef72c46b1d9f8d63f"
   }
 ]
