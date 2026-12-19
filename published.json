@@ -5042,5 +5042,20 @@
     "fingerprint": "4c6d8dc6a0c32bc05f27c169ddbe934e3afc048c19c0f8f159ccde7718db48b7",
     "message_id": 590,
     "published_at": "2026-12-19T11:31:56.913923+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:5",
+    "category": "federal",
+    "headline": "Захарова призвала Великобританию отказаться от антироссийских мер",
+    "source_ids": [
+      "574f333e0887b8a583dabc873af8ed77ad164e24043dbdf16daa702589395fa1"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T12:15:55.610414+03:00",
+    "fingerprint": "b8881a21d2ea57c6b32c9b9ac919cd67908390d8f132bfeae9b4ae4a562a54f1"
   }
 ]
