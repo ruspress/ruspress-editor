@@ -5025,5 +5025,20 @@
     "fingerprint": "6967a0660292819e4ee92aa16b40b6789451e1c345c3b236b4de80328b7bca60",
     "message_id": 589,
     "published_at": "2026-12-19T10:46:12.762433+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:4",
+    "category": "regional",
+    "headline": "В жилом доме на 3-й Нововатутинской улице нашли тело мужчины",
+    "source_ids": [
+      "a059883aa832eb7c25b6663ed0d5452f287498060159b6388775ebab24e71fd1"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T11:31:54.804584+03:00",
+    "fingerprint": "4c6d8dc6a0c32bc05f27c169ddbe934e3afc048c19c0f8f159ccde7718db48b7"
   }
 ]
