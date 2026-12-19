@@ -5195,5 +5195,20 @@
     "fingerprint": "a732571948e338d4fd057bd22f54ec2db82ee9d5f960ee2c7a760fb0e689cc03",
     "message_id": 599,
     "published_at": "2026-12-19T17:31:58.989688+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:14",
+    "category": "federal",
+    "headline": "Денежная масса в России в ноябре 2026 года выросла на 1,1 %",
+    "source_ids": [
+      "fe869281ed554ff3c71e50d55e7a05ed33670f6887d08519e9848890d4291ad0"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T18:12:52.932275+03:00",
+    "fingerprint": "55429e6f402bf177c899cfaeef24427f1d4dd436472d7a85e2d5bd17291fc4a6"
   }
 ]
