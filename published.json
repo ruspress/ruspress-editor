@@ -4974,5 +4974,20 @@
     "fingerprint": "f6e64e0e83b1d0a0eb16f264da1ec9162d8b7657afee0caef72c46b1d9f8d63f",
     "message_id": 586,
     "published_at": "2026-12-19T08:28:45.967070+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:1",
+    "category": "regional",
+    "headline": "Владельцы сети кафе Lemon Tree начали продажу оборудования и мебели",
+    "source_ids": [
+      "d73619b8f10304ad81108af3485c16125e75cf386834adaf2784bf67a4e0ece2"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T09:03:54.395102+03:00",
+    "fingerprint": "68e7b0e667d580a6a4876cf049dad829e9e1da850b2fc92a50e3bb7d6cd2f3f2"
   }
 ]
