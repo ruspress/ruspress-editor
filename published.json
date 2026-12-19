@@ -5093,5 +5093,20 @@
     "fingerprint": "b64e581288c0df7d433b2b53ff17a141c302f4d322096a8966eb3d797d2f370d",
     "message_id": 593,
     "published_at": "2026-12-19T13:42:58.579079+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:8",
+    "category": "federal",
+    "headline": "JPMorgan и Bank of America участвуют в финансировании проекта GlobalFoundries на $21 млрд",
+    "source_ids": [
+      "ffaa7285f717d994c57fb740776b60d55e8ce2b2dbe5cd21b778a206410130fb"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T14:13:18.107499+03:00",
+    "fingerprint": "9cbf44fe402bfb49cd72c21648633d206e18e2d8477e68284366e7bbf82c22e5"
   }
 ]
