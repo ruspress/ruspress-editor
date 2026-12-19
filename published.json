@@ -5076,5 +5076,20 @@
     "fingerprint": "87986ec417e175f8bc7941c6cef7c79b2f02fd0b619d85a8e7a7a0863419f888",
     "message_id": 592,
     "published_at": "2026-12-19T13:00:27.063892+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:7",
+    "category": "soloviev",
+    "headline": "Гитару с автографом Соловьёва подарили бойцу из Калмыкии",
+    "source_ids": [
+      "3888151ec50f80e93c94230715905e9e52ccb16534338dacabba711a717d61bb"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397307",
+    "photo_kind": "video",
+    "created_at": "2026-12-19T13:42:56.584009+03:00",
+    "fingerprint": "b64e581288c0df7d433b2b53ff17a141c302f4d322096a8966eb3d797d2f370d"
   }
 ]
