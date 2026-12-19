@@ -5110,5 +5110,20 @@
     "fingerprint": "9cbf44fe402bfb49cd72c21648633d206e18e2d8477e68284366e7bbf82c22e5",
     "message_id": 594,
     "published_at": "2026-12-19T14:13:20.229231+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:9",
+    "category": "regional",
+    "headline": "В Челябинской области произошёл пожар в двух резервуарах с мазутом, ведётся расследование",
+    "source_ids": [
+      "4f5bdda51c926e6f8a8f8b0d9c5c2391302ee8718348e574bc92edc09a7169b5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T14:46:43.957032+03:00",
+    "fingerprint": "cd3e5d01390525192c9496b682ccffbb4370383bb5dbc2a6ae7dc2f8fc81fdd9"
   }
 ]
