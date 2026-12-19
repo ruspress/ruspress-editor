@@ -5144,5 +5144,20 @@
     "fingerprint": "1dec19763542c231e186fa4a94a56844887c2bd656b1b8e17a6ce9b861e6b76f",
     "message_id": 596,
     "published_at": "2026-12-19T15:34:00.776318+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:11",
+    "category": "regional",
+    "headline": "Водитель из Тульской области ожидает суда за ДТП, в результате которого погибли три человека",
+    "source_ids": [
+      "ba25ad4dcb97df508a1ef22e70a6b8f77c46f5f93c1ae6bd707867b4e31f6b1a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-19T16:24:24.942969+03:00",
+    "fingerprint": "79f16028693ff92413beb0992caa14f4fcaed4d2ff5520e66b6885c6d73910d6"
   }
 ]
