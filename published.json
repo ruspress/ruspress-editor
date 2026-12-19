@@ -5263,5 +5263,20 @@
     "fingerprint": "886d9ea02e865e861dfa72dd5ccd34780e55ba7b59854dcb7dc9dd1fc3a5315d",
     "message_id": 603,
     "published_at": "2026-12-19T20:03:20.506605+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19:queue:18",
+    "category": "soloviev",
+    "headline": "Захарова заявила, что материалы о неонацизме в Украине будут опубликованы с 21 декабря",
+    "source_ids": [
+      "7dd6bae959c497fb5bc9d1de2d7678894bc48f5a3076897d45dd878c43c802f3"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397338",
+    "photo_kind": "video",
+    "created_at": "2026-12-19T20:39:46.945357+03:00",
+    "fingerprint": "bebb00b38e2b608667b70fd0a80ab96ae12d0a44878e0c5157e17bfd1cb6be28"
   }
 ]
