@@ -5569,5 +5569,20 @@
     "fingerprint": "3d099291e802f5d5aeddd90ffc1fef23e47182f259d6e0146040fcecd49b8ac1",
     "message_id": 621,
     "published_at": "2026-12-20T17:23:04.282174+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:13",
+    "category": "soloviev",
+    "headline": "«Укрзализныця» скорректировала расписание: реактивные «Герани» завершили рейсы трёх локомотивов",
+    "source_ids": [
+      "469d18e6d3aa5ae3d3a25446835f90d596924b09707b3d8dc1a060a19323beb8"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397435",
+    "photo_kind": "video",
+    "created_at": "2026-12-20T18:10:46.723248+03:00",
+    "fingerprint": "5da752ad59a390b913319eb2e8e6c92c0d8128901adc545fefd58076d3dc619f"
   }
 ]
