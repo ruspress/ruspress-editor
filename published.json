@@ -5510,11 +5510,13 @@
     "source_ids": [
       "d6473ed3a3cc1ee04dcbce43840c3c74fab306e4112ebb5e3b5df617029325b8"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-20T14:44:56.269428+03:00",
-    "fingerprint": "caaba187b932506250cc12994cf40df5ea00626d7e51322b2b55bcb43086ce8b"
+    "fingerprint": "caaba187b932506250cc12994cf40df5ea00626d7e51322b2b55bcb43086ce8b",
+    "message_id": 618,
+    "published_at": "2026-12-20T14:44:58.667736+03:00"
   }
 ]
