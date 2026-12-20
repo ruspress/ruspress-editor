@@ -5603,5 +5603,20 @@
     "fingerprint": "9d3536380e4f640de454c0038a4d6945f35483d14ddcf9d7be5261d464b2c874",
     "message_id": 623,
     "published_at": "2026-12-20T18:47:25.089730+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:15",
+    "category": "regional",
+    "headline": "В Брянской области погибли два гражданина, пять ранены в результате атак БПЛА",
+    "source_ids": [
+      "1af18d095a9ee794a2ca1ec7c4c8ea983353802e6433f2ff0ee85d29523f03c8"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-20T19:47:38.657462+03:00",
+    "fingerprint": "8245f3b101ad4d30c3449be780e8d8ba4b865730f8bcc1341c11b8b3df09fdef"
   }
 ]
