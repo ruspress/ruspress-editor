@@ -5535,5 +5535,20 @@
     "fingerprint": "b9c80f6b5dd451d2edde3b7df6f703e3aca0dc1b6f0b4d505cc12525a55b05be",
     "message_id": 619,
     "published_at": "2026-12-20T15:16:00.052351+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:11",
+    "category": "federal",
+    "headline": "Сидней станет местом вручения Earthshot Prize в 2027 году",
+    "source_ids": [
+      "93cb5ce2f8b818c6285151b93b91df80537d9ef11c0d0461569e9429ea8071d6"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-20T16:20:59.464930+03:00",
+    "fingerprint": "617cba89ad7ba2765dbcf45640d564223cd1b0cbfb2386507c6118208c1856e7"
   }
 ]
