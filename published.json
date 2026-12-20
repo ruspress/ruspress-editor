@@ -5654,5 +5654,20 @@
     "fingerprint": "e23811abfbac40c061ad118314c4972af902f9c72a3a37ced6086daf2417ff11",
     "message_id": 626,
     "published_at": "2026-12-20T21:30:27.452325+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:18",
+    "category": "soloviev",
+    "headline": "Бывший руководитель отдела Google Нил Нанда призвал замедлить развитие ИИ из‑за риска «ИИ‑Чернобыль»",
+    "source_ids": [
+      "f8c2fea9565565121efeb6076d004d86337fae8f98607a0730b633f3bce77084"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397470",
+    "photo_kind": "photo",
+    "created_at": "2026-12-20T22:18:59.813609+03:00",
+    "fingerprint": "8ac8ba3e7e4359081ab2a06e7bef26b31adac60978b2c539410b8f4fbe4c6a59"
   }
 ]
