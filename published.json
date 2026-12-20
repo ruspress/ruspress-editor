@@ -5348,5 +5348,20 @@
     "fingerprint": "ca60ccf5d10627a9d7eced49b1c76dc84b65dc0c6596305c6d5e003bda2013b2",
     "message_id": 608,
     "published_at": "2026-12-19T22:59:32.728507+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:0",
+    "category": "federal",
+    "headline": "Сенат США готов к работе в выходные, если не будет компромисса",
+    "source_ids": [
+      "603a534c78d8a81c8a9026fc4ce2357c11c383de568c71715b1ca73c35e9a7a6"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-20T08:28:13.867239+03:00",
+    "fingerprint": "565fd92707c85a7542d39db4dbc2c6f5725444dda86ca6d3c06f8705627bfabf"
   }
 ]
