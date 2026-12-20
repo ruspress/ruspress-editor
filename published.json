@@ -5450,5 +5450,20 @@
     "fingerprint": "d7e257791724006e62deba2783296c8765dfe4bc57e3cab0222abe132e69fb8f",
     "message_id": 614,
     "published_at": "2026-12-20T12:16:31.235468+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:6",
+    "category": "soloviev",
+    "headline": "Пожар в флигеле особняка Шехтеля в центре Москвы: три ранга, один погибший",
+    "source_ids": [
+      "bee56bae0e30205ea20317207822ac334516f894949ec1c95baf2a6c913048e3"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397408",
+    "photo_kind": "video",
+    "created_at": "2026-12-20T12:59:44.192104+03:00",
+    "fingerprint": "e124bfbd2e8095aa2bba0d9691872bfd4b689866b48fa804037615555c0e8534"
   }
 ]
