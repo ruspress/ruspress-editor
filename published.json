@@ -5484,5 +5484,20 @@
     "fingerprint": "22ec9bebbd6148d1a3b7b7a1567a30fbf0469f895ddd14b57a4f8e36defb65d4",
     "message_id": 616,
     "published_at": "2026-12-20T13:32:42.169126+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:8",
+    "category": "soloviev",
+    "headline": "Документальный фильм Ольги Курлаевой «Энергия Крыма» выйдет на «Россия 24»",
+    "source_ids": [
+      "b88a33d7d7406662be1789e1e5a96dbc2da021a527c8264a80b67db5b06b6e9d"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397411",
+    "photo_kind": "video",
+    "created_at": "2026-12-20T14:11:29.488323+03:00",
+    "fingerprint": "848f7ec9d9b1edd5c7c58f17107d7dd14d05ea7d4fb585de4874fd6f8d44bae5"
   }
 ]
