@@ -5527,11 +5527,13 @@
     "source_ids": [
       "2559ff2739e4385cc294c74effb1105a1393ce0966dc957b74f2c3ed2fb673db"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-20T15:15:57.963059+03:00",
-    "fingerprint": "b9c80f6b5dd451d2edde3b7df6f703e3aca0dc1b6f0b4d505cc12525a55b05be"
+    "fingerprint": "b9c80f6b5dd451d2edde3b7df6f703e3aca0dc1b6f0b4d505cc12525a55b05be",
+    "message_id": 619,
+    "published_at": "2026-12-20T15:16:00.052351+03:00"
   }
 ]
