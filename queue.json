@@ -1,54 +1,5 @@
 [
   {
-    "category": "regional",
-    "headline": "В Запорожской области два человека погибли, шесть получили ранения в результате украинских ударов",
-    "text": "According to Interfax, the administration of the Kamensk‑Donetsky district in Zaporizhzhia region reported that two civilians died and six were injured in Ukrainian strikes.\nThe victims are hospitalized.",
-    "message": "<b>В Запорожской области два человека погибли, шесть получили ранения в результате украинских ударов</b>\n\nAccording to Interfax, the administration of the Kamensk‑Donetsky district in Zaporizhzhia region reported that two civilians died and six were injured in Ukrainian strikes.\nThe victims are hospitalized.\n\n<a href=\"https://www.interfax.ru/russia/1137717\">Источник: Интерфакс</a>\n\n<a href=\"https://t.me/russianpressnews\">Подписаться на «Российскую прессу»</a>",
-    "parse_mode": "HTML",
-    "source_ids": [
-      "0be31f97a48432ea281f6124a27b753bd17350d31b36f1045a9e5341a5c0e789"
-    ],
-    "sources": [
-      {
-        "id": "0be31f97a48432ea281f6124a27b753bd17350d31b36f1045a9e5341a5c0e789",
-        "source": "Интерфакс",
-        "title": "Два человека погибли, шестеро пострадали в Запорожской области после украинских ударов",
-        "summary": "Два человека погибли, еще шесть получили ранения в Каменско-Днепровском округе (Запорожская область) в результате украинских ударов, сообщили в администрации муниципалитета в субботу.\"В результате атак погибли два человека.",
-        "link": "https://www.interfax.ru/russia/1137717",
-        "age": 547
-      }
-    ],
-    "photo": null,
-    "fact_check": "ai_source_review",
-    "status": "reviewed",
-    "review_model": "openai/gpt-oss-20b",
-    "evidence": [
-      {
-        "claim": "Two civilians died and six were injured",
-        "fragments": [
-          {
-            "source": "Интерфакс",
-            "text": "Два человека погибли, шестеро пострадали в Запорожской области после украинских ударов Москва. 19 декабря. INTERFAX.RU - Два человека погибли, еще шесть получили ранения в Каменско-Днепровском округе (Запорожская область) в результате украинских ударов, сообщили в администрации муниципалитета в субботу. \"В результате атак погибли два человека. Еще шесть мирных жителей получили ранения\", - говорится в канале округа в Max.",
-            "id": 1
-          }
-        ]
-      },
-      {
-        "claim": "Administration of the district reported the incident",
-        "fragments": [
-          {
-            "source": "Интерфакс",
-            "text": "Два человека погибли, шестеро пострадали в Запорожской области после украинских ударов Москва. 19 декабря. INTERFAX.RU - Два человека погибли, еще шесть получили ранения в Каменско-Днепровском округе (Запорожская область) в результате украинских ударов, сообщили в администрации муниципалитета в субботу. \"В результате атак погибли два человека. Еще шесть мирных жителей получили ранения\", - говорится в канале округа в Max.",
-            "id": 1
-          }
-        ]
-      }
-    ],
-    "source_timestamp": 1797705159.6270561,
-    "queued_at": "2026-12-19T21:51:46.627065+03:00",
-    "date": "queue"
-  },
-  {
     "category": "federal",
     "headline": "Росавиация приостановила обслуживание рейсов в аэропортах Пензы и Саратова‑Гагарина",
     "text": "Росавиация объявила о временной приостановке обслуживания рейсов в аэропортах Пензы и Саратова (Гагарин).\n\nОграничения введены для обеспечения безопасности полетов.\n\nДанное решение может повлиять на пассажирские потоки в регионах.",
