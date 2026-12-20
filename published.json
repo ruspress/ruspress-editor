@@ -5433,5 +5433,20 @@
     "fingerprint": "3023d1531261e6670395286dc0dc74d5543fd324b195aa7d0e6a5e287a130f48",
     "message_id": 613,
     "published_at": "2026-12-20T11:37:27.611495+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:5",
+    "category": "federal",
+    "headline": "Christie's объявит аукцион архива Ива Сен-Лорана 28 января 2027 г.",
+    "source_ids": [
+      "0be0b4fe4dbc9565259d4e46a222ff140aa890567f6d2fd5e4d1070b654dc0b1"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-20T12:16:28.981040+03:00",
+    "fingerprint": "d7e257791724006e62deba2783296c8765dfe4bc57e3cab0222abe132e69fb8f"
   }
 ]
