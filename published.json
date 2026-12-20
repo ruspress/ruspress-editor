@@ -5586,5 +5586,20 @@
     "fingerprint": "5da752ad59a390b913319eb2e8e6c92c0d8128901adc545fefd58076d3dc619f",
     "message_id": 622,
     "published_at": "2026-12-20T18:10:48.860358+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:14",
+    "category": "soloviev",
+    "headline": "Эрих Вад: для мирного урегулирования конфликта в Украине следует исключить президента из переговоров",
+    "source_ids": [
+      "db0edbc5af609a9cad444f527d62b7385277c602d769faf1fee01a7c675ec426"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397440",
+    "photo_kind": "video",
+    "created_at": "2026-12-20T18:47:22.501535+03:00",
+    "fingerprint": "9d3536380e4f640de454c0038a4d6945f35483d14ddcf9d7be5261d464b2c874"
   }
 ]
