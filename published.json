@@ -5680,11 +5680,13 @@
     "source_ids": [
       "ea2e366ec7f363a0537f1d13b066b87eb5f714c1e9d11b7c0020a7e45583d5da"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
-    "photo_source": "https://t.me/SolovievLive/397476",
-    "photo_kind": "photo",
+    "photo_source": null,
+    "photo_kind": null,
     "created_at": "2026-12-20T22:59:38.630536+03:00",
-    "fingerprint": "26a1ab17f948f5a69b24bf760f439a7d942f9a448741e4c6bd54f8107bc05706"
+    "fingerprint": "26a1ab17f948f5a69b24bf760f439a7d942f9a448741e4c6bd54f8107bc05706",
+    "message_id": 628,
+    "published_at": "2026-12-20T22:59:40.982703+03:00"
   }
 ]
