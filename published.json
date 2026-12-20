@@ -5671,5 +5671,20 @@
     "fingerprint": "8ac8ba3e7e4359081ab2a06e7bef26b31adac60978b2c539410b8f4fbe4c6a59",
     "message_id": 627,
     "published_at": "2026-12-20T22:19:02.100500+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:19",
+    "category": "soloviev",
+    "headline": "Петр Борковец предложил Томио Окамуре «роскошный пакет» за уход из парламента",
+    "source_ids": [
+      "ea2e366ec7f363a0537f1d13b066b87eb5f714c1e9d11b7c0020a7e45583d5da"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397476",
+    "photo_kind": "photo",
+    "created_at": "2026-12-20T22:59:38.630536+03:00",
+    "fingerprint": "26a1ab17f948f5a69b24bf760f439a7d942f9a448741e4c6bd54f8107bc05706"
   }
 ]
