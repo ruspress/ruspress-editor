@@ -5467,5 +5467,20 @@
     "fingerprint": "e124bfbd2e8095aa2bba0d9691872bfd4b689866b48fa804037615555c0e8534",
     "message_id": 615,
     "published_at": "2026-12-20T12:59:46.250907+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20:queue:7",
+    "category": "regional",
+    "headline": "В центре Москвы возгорелся трехэтажный ресторан Butler",
+    "source_ids": [
+      "6348bb34466f17f11eeaa78a9003b3b799bc17cda9e9dd1bdf011107ea9690a9"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-20T13:32:40.112036+03:00",
+    "fingerprint": "22ec9bebbd6148d1a3b7b7a1567a30fbf0469f895ddd14b57a4f8e36defb65d4"
   }
 ]
