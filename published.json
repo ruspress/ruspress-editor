@@ -5875,5 +5875,20 @@
     "fingerprint": "bd10e23e97ee670f9e1fa58e646c4cf82ee72fb93f8f432ee868f46581f3dfbb",
     "message_id": 639,
     "published_at": "2026-12-21T19:15:45.884337+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:11",
+    "category": "regional",
+    "headline": "Движение поездов по Крымскому мосту приостановлено до завершения обследования",
+    "source_ids": [
+      "e09861c92144c298a9b9d418d90caaea364a901167b5b2f9f32ec3ec83d61094"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T20:13:49.791531+03:00",
+    "fingerprint": "88715b16f828f02fa71cd3cb408dfaf25cd248c1fee69ba1906108b87f1820bd"
   }
 ]
