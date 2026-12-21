@@ -5841,5 +5841,20 @@
     "fingerprint": "c59f02a90ef8c8a7d7649bffa8c5f5fdcd5e9286023b2e312585bcea7a120aae",
     "message_id": 637,
     "published_at": "2026-12-21T17:30:09.555605+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:9",
+    "category": "soloviev",
+    "headline": "Путин отметил присутствие единственного генпрокурора на заседании коллегии Минобороны",
+    "source_ids": [
+      "e505e8fbed6f7288043b10cb6257470a1303078a76dfbc16c905686baa45fc46"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397527",
+    "photo_kind": "video",
+    "created_at": "2026-12-21T18:21:08.371042+03:00",
+    "fingerprint": "06c173379c6b8f3d00726d89e3e21228da55d95031e24884f76d5c4e7d553bef"
   }
 ]
