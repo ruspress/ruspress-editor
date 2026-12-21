@@ -5773,5 +5773,20 @@
     "fingerprint": "b891c45a79e9b9682ee05994ffc98dfedd75a4bdf74c0cbf7a1ec5d40b576e04",
     "message_id": 633,
     "published_at": "2026-12-21T13:33:10.308037+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:5",
+    "category": "own",
+    "headline": "API‑агрегаторы в России: единый ключ к нейросетям",
+    "source_ids": [
+      "02c311aa7d510c61b60ee6682a7a7baba3cf57813b5ccf0f4a51b59e1bdfaf9a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T14:29:13.979757+03:00",
+    "fingerprint": "2cea1549de3cbb6455233a2a4e4e800f226bb149bf16ae9b5e91a3c48903fa20"
   }
 ]
