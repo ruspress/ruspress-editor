@@ -5807,5 +5807,20 @@
     "fingerprint": "358962aba1c29f35797a8017bf518bdbfa142b10b0c52925719e13a7e50122d6",
     "message_id": 635,
     "published_at": "2026-12-21T15:17:53.831866+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:7",
+    "category": "federal",
+    "headline": "Китай в ноябре сократил экспорт мяса птицы в РФ в 3,6 раза",
+    "source_ids": [
+      "35c06732c940a087827f2a2880f1c27f975e5df52ceadf1242e12f870768ab09"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T16:35:32.097329+03:00",
+    "fingerprint": "25f7a8b6570d20c16859110aed95ccf1c208ba7295dd4971b75d85f5b7d7f6f8"
   }
 ]
