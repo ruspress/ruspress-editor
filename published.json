@@ -5824,5 +5824,20 @@
     "fingerprint": "25f7a8b6570d20c16859110aed95ccf1c208ba7295dd4971b75d85f5b7d7f6f8",
     "message_id": 636,
     "published_at": "2026-12-21T16:35:34.263213+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:8",
+    "category": "federal",
+    "headline": "США сообщили об атаке катера в Карибском море, погибли четыре человека",
+    "source_ids": [
+      "c2907aaaff693296f1542b9199efbea210b044e2063534a169e9daf74b887104"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T17:30:07.065078+03:00",
+    "fingerprint": "c59f02a90ef8c8a7d7649bffa8c5f5fdcd5e9286023b2e312585bcea7a120aae"
   }
 ]
