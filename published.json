@@ -5739,5 +5739,20 @@
     "fingerprint": "6bbe4110ec3dddd549db192654dd550dc3bf709cc47cc243315b9333f7175bfc",
     "message_id": 631,
     "published_at": "2026-12-21T11:30:29.187888+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:3",
+    "category": "soloviev",
+    "headline": "Эксперт Ярослав Качиньский: для спасения Европы возможно потребуется выход из ЕС",
+    "source_ids": [
+      "3366ce494b4e7271a02c407ccf89502e686791e4b220994fd4a336dd068a1930"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397498",
+    "photo_kind": "photo",
+    "created_at": "2026-12-21T12:33:46.249069+03:00",
+    "fingerprint": "e7cb907346396a75e65d80ed2d14ebe7ef99b71f27fa5b89e588fce2819ecd05"
   }
 ]
