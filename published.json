@@ -5756,5 +5756,20 @@
     "fingerprint": "e7cb907346396a75e65d80ed2d14ebe7ef99b71f27fa5b89e588fce2819ecd05",
     "message_id": 632,
     "published_at": "2026-12-21T12:33:48.337121+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:4",
+    "category": "federal",
+    "headline": "Цены трубопроводного газа в Китай проиндексированы в октябре",
+    "source_ids": [
+      "6f8e83c5d324a01631a261b01a2287230db4e6972187eef8988806a5551addbd"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T13:33:08.035806+03:00",
+    "fingerprint": "b891c45a79e9b9682ee05994ffc98dfedd75a4bdf74c0cbf7a1ec5d40b576e04"
   }
 ]
