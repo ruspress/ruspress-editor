@@ -5705,5 +5705,20 @@
     "fingerprint": "defa30741901063d54f6e794d7f99217ac6780fc3a8cb8a70c230d13d048fc41",
     "message_id": 629,
     "published_at": "2026-12-21T08:53:30.773417+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:1",
+    "category": "federal",
+    "headline": "МВД предупредило о мошенниках, обещающих быстрый заработок на ИИ",
+    "source_ids": [
+      "b9aa4fc49fc8a9ceddd267fbe299976abb04051fba1f95777ec33ba6be018bea"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T10:05:36.002205+03:00",
+    "fingerprint": "e6d8bc6772a34c40cbb6f0063fd87bfa4a6c7c3b9c5a640a3a8a5867dc4459e0"
   }
 ]
