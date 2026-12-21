@@ -5790,5 +5790,20 @@
     "fingerprint": "2cea1549de3cbb6455233a2a4e4e800f226bb149bf16ae9b5e91a3c48903fa20",
     "message_id": 634,
     "published_at": "2026-12-21T14:29:15.973160+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:6",
+    "category": "federal",
+    "headline": "Ле Пен: Франция на грани дефолта",
+    "source_ids": [
+      "0dd3b0579e2b76c25cabeb440dd3f50e40861aeb350e5c8fe9e82746888784ae"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T15:17:51.520825+03:00",
+    "fingerprint": "358962aba1c29f35797a8017bf518bdbfa142b10b0c52925719e13a7e50122d6"
   }
 ]
