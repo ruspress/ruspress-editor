@@ -5892,5 +5892,20 @@
     "fingerprint": "88715b16f828f02fa71cd3cb408dfaf25cd248c1fee69ba1906108b87f1820bd",
     "message_id": 640,
     "published_at": "2026-12-21T20:13:52.859711+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:12",
+    "category": "soloviev",
+    "headline": "CNN сообщает о планах Пентагона по возможной операции на Кубе",
+    "source_ids": [
+      "83867c3aa8091f12f0e5090047b49d173d10055d6cd785e392c2dc2c7f28f0aa"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397556",
+    "photo_kind": "video",
+    "created_at": "2026-12-21T20:55:15.024958+03:00",
+    "fingerprint": "05ea8349f83484f79a112d56f7a7a134c8c95eebb69b6c6c6608a4478ee28ac3"
   }
 ]
