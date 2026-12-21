@@ -5688,5 +5688,20 @@
     "fingerprint": "26a1ab17f948f5a69b24bf760f439a7d942f9a448741e4c6bd54f8107bc05706",
     "message_id": 628,
     "published_at": "2026-12-20T22:59:40.982703+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:0",
+    "category": "soloviev",
+    "headline": "Премьер Словакии Роберт Фицо обвинил Киев в принудительной мобилизации журналистов",
+    "source_ids": [
+      "8be512ece06697d9eaf90162fcbf80624f9443deee1f340922f35ea9efe7d4d6"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397487",
+    "photo_kind": "photo",
+    "created_at": "2026-12-21T08:53:28.889245+03:00",
+    "fingerprint": "defa30741901063d54f6e794d7f99217ac6780fc3a8cb8a70c230d13d048fc41"
   }
 ]
