@@ -5722,5 +5722,20 @@
     "fingerprint": "e6d8bc6772a34c40cbb6f0063fd87bfa4a6c7c3b9c5a640a3a8a5867dc4459e0",
     "message_id": 630,
     "published_at": "2026-12-21T10:05:38.463750+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21:queue:2",
+    "category": "own",
+    "headline": "В Москве прошла премьера иммерсивного гастро‑шоу «Новый Вавилон»",
+    "source_ids": [
+      "e631316a46e1a1b9018ddaae5ea1438737469164cf1bbe51a59d45be677dd13e"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-21T11:30:26.300691+03:00",
+    "fingerprint": "6bbe4110ec3dddd549db192654dd550dc3bf709cc47cc243315b9333f7175bfc"
   }
 ]
