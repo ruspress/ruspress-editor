@@ -5765,11 +5765,13 @@
     "source_ids": [
       "6f8e83c5d324a01631a261b01a2287230db4e6972187eef8988806a5551addbd"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-21T13:33:08.035806+03:00",
-    "fingerprint": "b891c45a79e9b9682ee05994ffc98dfedd75a4bdf74c0cbf7a1ec5d40b576e04"
+    "fingerprint": "b891c45a79e9b9682ee05994ffc98dfedd75a4bdf74c0cbf7a1ec5d40b576e04",
+    "message_id": 633,
+    "published_at": "2026-12-21T13:33:10.308037+03:00"
   }
 ]
