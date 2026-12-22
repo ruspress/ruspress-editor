@@ -6164,5 +6164,20 @@
     "fingerprint": "a4627ccc2759507292976bcebb6732cc65d5926ad45bed03a0a8b542d19646f2",
     "message_id": 656,
     "published_at": "2026-12-22T19:41:19.773588+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:13",
+    "category": "soloviev",
+    "headline": "Украина больше не может добиваться изменения промежуточных критериев европейской интеграции, согласованных с Евросоюзом, заявила еврокомисса",
+    "source_ids": [
+      "475edaf7115043ec41fde6649c48a6b4402aa42bdab19d25ed68f18095bdbe1a"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397679",
+    "photo_kind": "photo",
+    "created_at": "2026-12-22T20:27:33.877058+03:00",
+    "fingerprint": "2de590b79aacf9f0b68544c5cb355a315e4a6873e16c760d90a6d0a8f0b9d8de"
   }
 ]
