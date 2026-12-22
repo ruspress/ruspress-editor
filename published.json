@@ -6130,5 +6130,20 @@
     "fingerprint": "34c0ffc3ad2badad43083f7886eef8f5450c6e7c7a10c073929557f49a63a9be",
     "message_id": 654,
     "published_at": "2026-12-22T18:00:00.831376+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:11",
+    "category": "federal",
+    "headline": "Путин заявил, что товарооборот России со странами СНГ превысит 120 млрд долларов",
+    "source_ids": [
+      "ca7d70e234af02b47383cab60c02cee2f052c0cb90d281f9ee6bbbbf112daabc"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-22T18:47:45.643009+03:00",
+    "fingerprint": "c657b8e1a560e709fbf70ecf5cb1fc15d838ba35b5c3cb591a3b2c736a6f8b11"
   }
 ]
