@@ -5977,5 +5977,20 @@
     "fingerprint": "b2c13ef93710df60d4da2fb98ca3f0f7d0a4106c8eac50dda50b3f3806128e19",
     "message_id": 645,
     "published_at": "2026-12-22T09:31:45.483049+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:2",
+    "category": "soloviev",
+    "headline": "В Сербии задержан бывший премьер‑министр Милош Вучевич",
+    "source_ids": [
+      "abfc7f2b294c33029b43b70c9febd066c24dc7505e65714b50de3bbf65d9c119"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397607",
+    "photo_kind": "photo",
+    "created_at": "2026-12-22T10:50:23.171477+03:00",
+    "fingerprint": "74fdaf89db1581cc0bd2cec280909cdbb8b5986f150ffddbbe096cc1ea32879a"
   }
 ]
