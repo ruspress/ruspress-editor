@@ -6113,5 +6113,20 @@
     "fingerprint": "c2e4d65bd20ed8f88fed3a71473c6d489c4edec2090c37c4424aee595c66d97c",
     "message_id": 653,
     "published_at": "2026-12-22T17:11:49.132914+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:10",
+    "category": "soloviev",
+    "headline": "Путин объявил планы развития транспортной инфраструктуры России",
+    "source_ids": [
+      "be9c3f79a96e478c09d6e01f5f9bdd9e2c504e6c46bcd13dc0df9adc3ee3f604"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397661",
+    "photo_kind": "video",
+    "created_at": "2026-12-22T17:59:58.486919+03:00",
+    "fingerprint": "34c0ffc3ad2badad43083f7886eef8f5450c6e7c7a10c073929557f49a63a9be"
   }
 ]
