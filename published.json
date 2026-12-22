@@ -6207,11 +6207,13 @@
     "source_ids": [
       "4e29b8568252a9000e525705f27e0f6bc4aa88d37ddb5571cc3547b11c700ebd"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": false,
-    "photo_source": "https://t.me/SolovievLive/397690",
-    "photo_kind": "photo",
+    "photo_source": null,
+    "photo_kind": null,
     "created_at": "2026-12-22T22:04:55.626036+03:00",
-    "fingerprint": "377e35ec12f5235478d5d67b78633ae8ac6c8c07ef1e355dc2eaa8724e54698f"
+    "fingerprint": "377e35ec12f5235478d5d67b78633ae8ac6c8c07ef1e355dc2eaa8724e54698f",
+    "message_id": 659,
+    "published_at": "2026-12-22T22:04:58.048180+03:00"
   }
 ]
