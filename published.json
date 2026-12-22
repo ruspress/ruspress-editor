@@ -6045,5 +6045,20 @@
     "fingerprint": "e1dfcd37bf8d1b6f1bc817e83a65722c6425867f8aa1ee1537186bc96461bee3",
     "message_id": 649,
     "published_at": "2026-12-22T13:30:44.736382+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:6",
+    "category": "regional",
+    "headline": "Имущество экс‑замгубернатора ЯНАО Мискевича передано в доход государства на сумму 9,7 млрд руб",
+    "source_ids": [
+      "4b81b8b9c4931826181ecd969c41588712266cd7ac60a6521fd39b0bd4a2f45a"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-22T14:23:47.615152+03:00",
+    "fingerprint": "29d620795107364b84e2a2c1109c55a2595b50e67287974e169a5c0179176536"
   }
 ]
