@@ -5943,5 +5943,20 @@
     "fingerprint": "616abf274d101a3c32876923204927e04c41a90270bf1f82df84127a0518ea99",
     "message_id": 643,
     "published_at": "2026-12-21T22:28:29.208800+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:0",
+    "category": "soloviev",
+    "headline": "Болгарский социолог Иво Христов заявил о возможном военном конфликте между Европой и Россией",
+    "source_ids": [
+      "1406f0a71faa83374253a1c5797cce29090505029851ea641e6d377ade707db1"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397597",
+    "photo_kind": "video",
+    "created_at": "2026-12-22T08:42:24.924716+03:00",
+    "fingerprint": "1c35def1f4671c2dd4b5011aa0343075b45b2ceaffd6b6fce259459579169768"
   }
 ]
