@@ -6215,5 +6215,20 @@
     "fingerprint": "377e35ec12f5235478d5d67b78633ae8ac6c8c07ef1e355dc2eaa8724e54698f",
     "message_id": 659,
     "published_at": "2026-12-22T22:04:58.048180+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:16",
+    "category": "soloviev",
+    "headline": "Сделка Grupo Carso с «Лукойлом» на 600 млн долларов закрыта после одобрения Минфина США",
+    "source_ids": [
+      "3a21af8d4f5fe257048595e62ebc446e9f7ee2fb8ced2a74f52c310948f4a8fa"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397715",
+    "photo_kind": "photo",
+    "created_at": "2026-12-22T22:57:08.078782+03:00",
+    "fingerprint": "935d9aa6842b2eae42d2641a7cd304fb5fc222714a066c9e2e66b4dbd5cefeb1"
   }
 ]
