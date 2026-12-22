@@ -5994,5 +5994,20 @@
     "fingerprint": "74fdaf89db1581cc0bd2cec280909cdbb8b5986f150ffddbbe096cc1ea32879a",
     "message_id": 646,
     "published_at": "2026-12-22T10:50:25.221481+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22:queue:3",
+    "category": "regional",
+    "headline": "В Хабаровском крае с 2027 года соцвыплаты будут проиндексированы",
+    "source_ids": [
+      "d7bd16b7908bd7bfa7ca83c4ab31de2ce0f1f4ce429bcfd6861ea3cb41dfe545"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-22T11:46:56.024408+03:00",
+    "fingerprint": "a77966860a8695bcf0f5c34d8c67be4672e148fb64b4e8e957e5c0333683ac6f"
   }
 ]
