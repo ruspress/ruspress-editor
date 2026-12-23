@@ -6436,5 +6436,20 @@
     "fingerprint": "0964e063348e398d041c40210abbc0a45c62ef918bf739ab66f53325a69187ca",
     "message_id": 672,
     "published_at": "2026-12-23T18:57:34.420079+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:12",
+    "category": "soloviev",
+    "headline": "Сара Вагенкнехт призвала к отставке министра иностранных дел Германии",
+    "source_ids": [
+      "271c7c584fc5c8d48cd91281bb8eee602953d83977499edce2c83029b6636fe8"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397815",
+    "photo_kind": "photo",
+    "created_at": "2026-12-23T19:44:10.398839+03:00",
+    "fingerprint": "3523e8e8d4489436ed3302d530293161f7cb3e672abcdee482f620f51de1333f"
   }
 ]
