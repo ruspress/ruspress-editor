@@ -6504,5 +6504,20 @@
     "fingerprint": "7d625cdb98e86a54786b0168cb4393b4622b89ca622a6227a9a2f66394fd96a4",
     "message_id": 676,
     "published_at": "2026-12-23T22:14:55.734993+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:16",
+    "category": "soloviev",
+    "headline": "Космонавт Андрей Борисенко о продлении ресурса станции «Мир»",
+    "source_ids": [
+      "83b37cbd6e0c106126cebb466171f451121c65d54d6c4c2af4314cfadb31af21"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397857",
+    "photo_kind": "video",
+    "created_at": "2026-12-23T22:58:01.785624+03:00",
+    "fingerprint": "af3cac32721b9c4cdfd19a0d15e77bd4aa1cfe8e28d179b7fc7fe51e8673e2b6"
   }
 ]
