@@ -6351,5 +6351,20 @@
     "fingerprint": "a80c3ab4b76e97b8e1003d3025837359ae7f3a5872e549caaa2967301bf162d7",
     "message_id": 667,
     "published_at": "2026-12-23T14:25:06.018334+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:7",
+    "category": "regional",
+    "headline": "МВД России упрощает регистрацию автомобилей в ДНР, ЛНР, Запорожье и Херсон",
+    "source_ids": [
+      "7a9b39e9ef9293dcde8093565b73222b1a85ce5a997f18a9145252d4437c88ea"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-23T15:07:43.106164+03:00",
+    "fingerprint": "5851f62dcf42574fc4d26b44137d450c03cb0f07f99c523f505cf71ef5f12673"
   }
 ]
