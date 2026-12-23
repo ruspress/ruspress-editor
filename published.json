@@ -6309,11 +6309,13 @@
     "source_ids": [
       "50bf15ff1581b5ff0e108fde81d28fe0e65d4230cf4b73c4dc3aac6216da0d37"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-23T12:44:20.372465+03:00",
-    "fingerprint": "b95338361f1a567cebedd1f91d101e8f37ff60f3a8097d57ac65f1e0373d07fc"
+    "fingerprint": "b95338361f1a567cebedd1f91d101e8f37ff60f3a8097d57ac65f1e0373d07fc",
+    "message_id": 665,
+    "published_at": "2026-12-23T12:44:22.637675+03:00"
   }
 ]
