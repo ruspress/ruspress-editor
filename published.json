@@ -6368,5 +6368,20 @@
     "fingerprint": "5851f62dcf42574fc4d26b44137d450c03cb0f07f99c523f505cf71ef5f12673",
     "message_id": 668,
     "published_at": "2026-12-23T15:07:45.672495+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:8",
+    "category": "soloviev",
+    "headline": "Украинская «Суспільне» откажется транслировать новогодний концерт Венского филармонического оркестра из‑за российского дирижёра",
+    "source_ids": [
+      "300431cbe83996ab6004244106dc16e22a0f6d72288546a45f6c39a90661f3b0"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397787",
+    "photo_kind": "photo",
+    "created_at": "2026-12-23T16:11:19.519470+03:00",
+    "fingerprint": "77bec113906eee3636bcc41551c25e31818eaf83d48d59b0ee495aa3d3c21600"
   }
 ]
