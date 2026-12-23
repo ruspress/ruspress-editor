@@ -6249,5 +6249,20 @@
     "fingerprint": "c94baae1bf4aa98410048c2e1650daa303970c82dc4cb413e26924bd34ba5d59",
     "message_id": 661,
     "published_at": "2026-12-23T08:42:21.260558+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:1",
+    "category": "own",
+    "headline": "Цифровой помощник LotPets: сервис объединяет историю прививок и онлайн‑консультации",
+    "source_ids": [
+      "4dc643a898f2785535880a054033f2ad461d9d0c6b95457e5640862d7353f19f"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-23T09:33:04.538143+03:00",
+    "fingerprint": "4dfa0f188362c33f05c3a1c5f96726e1178f8696d998e8066042e59bb36bd155"
   }
 ]
