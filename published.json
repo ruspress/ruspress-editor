@@ -6419,5 +6419,20 @@
     "fingerprint": "db9e24e882a842e754479ee5ee0e14de41e28a71528e74f9cf1b27641938150a",
     "message_id": 671,
     "published_at": "2026-12-23T18:04:11.974245+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:11",
+    "category": "federal",
+    "headline": "В Москве сбили ещё два беспилотника, сообщает мэр Сергей Собянин",
+    "source_ids": [
+      "75763b96cf79d06c1cd585a304d23ec3e2017e8539e32974ad36482fba840b74"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-23T18:57:32.063207+03:00",
+    "fingerprint": "0964e063348e398d041c40210abbc0a45c62ef918bf739ab66f53325a69187ca"
   }
 ]
