@@ -6402,5 +6402,20 @@
     "fingerprint": "ca14f3395e42da14f6664e46468b2058358a45b1fa6e574a241ee5b53d913597",
     "message_id": 670,
     "published_at": "2026-12-23T17:11:34.746424+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23:queue:10",
+    "category": "federal",
+    "headline": "Мэр Москвы сообщил о сбитии двух беспилотников над столицей",
+    "source_ids": [
+      "f00a9aa9eab04670ffd7dbae2e4cdc59f130da2fa497f19234d011689369f341"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-23T18:03:49.626809+03:00",
+    "fingerprint": "db9e24e882a842e754479ee5ee0e14de41e28a71528e74f9cf1b27641938150a"
   }
 ]
