@@ -6589,5 +6589,20 @@
     "fingerprint": "d87dce5de01513abbb15ce0f2bbfcce4ddd1a05bc4d7a82824fc2831ec59ed53",
     "message_id": 681,
     "published_at": "2026-12-24T11:49:40.808860+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:4",
+    "category": "regional",
+    "headline": "Часть Закамска осталась без электроэнергии",
+    "source_ids": [
+      "de1207867d23668ca6d46ff33a2fe43ef24cf0a2c9c734dbe91493d7e8565096"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T12:44:58.897883+03:00",
+    "fingerprint": "eb87e66a7cd1755299199553dfee1f16871632ae2efd606abde0c0fad5e4bce8"
   }
 ]
