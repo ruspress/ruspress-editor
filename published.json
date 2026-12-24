@@ -6657,5 +6657,20 @@
     "fingerprint": "fc6c9852101cd4a134955fb00bd9399dff5a4d89fac2aa8356f828bcb66f436d",
     "message_id": 685,
     "published_at": "2026-12-24T15:13:33.679030+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:8",
+    "category": "own",
+    "headline": "Застройщик представил планы третьей очереди ЖК «Новая Щербинка»",
+    "source_ids": [
+      "2757e9958ce1da3ad2c2a280567229651056d87443085ee83b09e5e8c6618bd3"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T16:18:41.179727+03:00",
+    "fingerprint": "8cd44521560e2efada0cdf8a20089c398be606a1ecc66be8151abf65e70970dc"
   }
 ]
