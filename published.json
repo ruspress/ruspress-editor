@@ -6691,5 +6691,20 @@
     "fingerprint": "343a07e817a8ddfa45d236273c79b949cdb73bba3df5fd1b3b9e48176f58fa3d",
     "message_id": 687,
     "published_at": "2026-12-24T17:19:28.525133+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:10",
+    "category": "federal",
+    "headline": "Лавров и сирийский министр Шибани обсудили поддержку суверенитета Сирии и развитие двусторонних отношений",
+    "source_ids": [
+      "b8b763d4c588a51cf325d64f43305f87f2c9c924d651c2fdb822802c47247bcc"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T18:16:37.759593+03:00",
+    "fingerprint": "a154e51f4fbb2e140fc195ffc9c843332f54e1e1cc846909dce9878c5e3aeb41"
   }
 ]
