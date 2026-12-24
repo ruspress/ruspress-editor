@@ -6708,5 +6708,20 @@
     "fingerprint": "a154e51f4fbb2e140fc195ffc9c843332f54e1e1cc846909dce9878c5e3aeb41",
     "message_id": 688,
     "published_at": "2026-12-24T18:16:40.392111+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:11",
+    "category": "soloviev",
+    "headline": "Путин вручил медаль Героя Труда Александру Гинцбургу",
+    "source_ids": [
+      "a8d28c5a5626d8219839276274f03ea57a69b54fb5a318fed4657d8e0f02d22b"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397957",
+    "photo_kind": "video",
+    "created_at": "2026-12-24T19:15:45.491175+03:00",
+    "fingerprint": "7ad586cbd01f8a251a3dbbc8fec72a8f7f9a5ba6d78bf559985961baf38d3baa"
   }
 ]
