@@ -6555,5 +6555,20 @@
     "fingerprint": "794e34620ad3a0cb1307d9a3a81751abcefc00e2d4f12457cc2ad12f77772105",
     "message_id": 679,
     "published_at": "2026-12-24T09:35:16.039166+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:2",
+    "category": "soloviev",
+    "headline": "Министр обороны Франции заявила, что войска не размещаются на Украине",
+    "source_ids": [
+      "face0c64c3c3eb7d4ebf41177054066ebd89c883378948688807f7232a5ca7ba"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/397904",
+    "photo_kind": "video",
+    "created_at": "2026-12-24T10:50:21.248245+03:00",
+    "fingerprint": "41fcff54992525a3079143afef463932088d81439cffce8e5f252a724e30767a"
   }
 ]
