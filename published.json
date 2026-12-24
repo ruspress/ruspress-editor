@@ -6581,11 +6581,13 @@
     "source_ids": [
       "0811c2d1d9da7588137e63253160c04938fc6a7ef4cbd383a6ec6f7f37920e95"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-24T11:49:38.434663+03:00",
-    "fingerprint": "d87dce5de01513abbb15ce0f2bbfcce4ddd1a05bc4d7a82824fc2831ec59ed53"
+    "fingerprint": "d87dce5de01513abbb15ce0f2bbfcce4ddd1a05bc4d7a82824fc2831ec59ed53",
+    "message_id": 681,
+    "published_at": "2026-12-24T11:49:40.808860+03:00"
   }
 ]
