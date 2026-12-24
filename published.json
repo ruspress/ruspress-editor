@@ -6606,5 +6606,20 @@
     "fingerprint": "eb87e66a7cd1755299199553dfee1f16871632ae2efd606abde0c0fad5e4bce8",
     "message_id": 682,
     "published_at": "2026-12-24T12:45:01.300250+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:5",
+    "category": "federal",
+    "headline": "«Русагротранс» прогнозирует экспорт российской пшеницы в декабре в 3,45 млн тонн",
+    "source_ids": [
+      "a322f278206ec8ddcc55d7dde9a720ddce11bf52fb565bc8893532d31869dd06"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T13:38:22.352921+03:00",
+    "fingerprint": "5a3467893f3248e9732c90c595c318581d39ee951fb6826aa938fb3789e30571"
   }
 ]
