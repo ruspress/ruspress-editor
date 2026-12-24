@@ -6725,5 +6725,20 @@
     "fingerprint": "7ad586cbd01f8a251a3dbbc8fec72a8f7f9a5ba6d78bf559985961baf38d3baa",
     "message_id": 689,
     "published_at": "2026-12-24T19:15:47.939199+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:12",
+    "category": "regional",
+    "headline": "В пригороде Майкопа ПВО сбила летящую ракету, сообщил глава Адыгеи",
+    "source_ids": [
+      "4b31b0139975c5c8894158ece3c1078f82e6d6ff8ead5c097900c06cd0750a08"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T20:13:18.207023+03:00",
+    "fingerprint": "eec58c8c30c8ba80999406a33f281ce1ec12b2c3422965c67454078650ae8f48"
   }
 ]
