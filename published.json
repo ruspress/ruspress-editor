@@ -6623,5 +6623,20 @@
     "fingerprint": "5a3467893f3248e9732c90c595c318581d39ee951fb6826aa938fb3789e30571",
     "message_id": 683,
     "published_at": "2026-12-24T13:38:24.901416+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:6",
+    "category": "federal",
+    "headline": "Центральный банк РФ обеспокоен ростом корпоративного кредитования в 2026 году",
+    "source_ids": [
+      "4900bdd9ef340021cecb1e8f7f9ad7f23c97c79706a7c60cffc4e96632dc5f45"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T14:28:32.846073+03:00",
+    "fingerprint": "3778e7bf0e6a02b484fe7048a26d60d945ff53e91c79131d4b0f83f3163a3d2a"
   }
 ]
