@@ -6674,5 +6674,20 @@
     "fingerprint": "8cd44521560e2efada0cdf8a20089c398be606a1ecc66be8151abf65e70970dc",
     "message_id": 686,
     "published_at": "2026-12-24T16:18:43.664699+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24:queue:9",
+    "category": "federal",
+    "headline": "Польша выделит 200 млн злотых на систему обнаружения дронов вдоль всей восточной границы",
+    "source_ids": [
+      "0b6fcff2916a125b9632569325f9f349dab9614508ad955874e7a8809ea655fe"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-24T17:19:26.031219+03:00",
+    "fingerprint": "343a07e817a8ddfa45d236273c79b949cdb73bba3df5fd1b3b9e48176f58fa3d"
   }
 ]
