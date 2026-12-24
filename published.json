@@ -6632,11 +6632,13 @@
     "source_ids": [
       "4900bdd9ef340021cecb1e8f7f9ad7f23c97c79706a7c60cffc4e96632dc5f45"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-24T14:28:32.846073+03:00",
-    "fingerprint": "3778e7bf0e6a02b484fe7048a26d60d945ff53e91c79131d4b0f83f3163a3d2a"
+    "fingerprint": "3778e7bf0e6a02b484fe7048a26d60d945ff53e91c79131d4b0f83f3163a3d2a",
+    "message_id": 684,
+    "published_at": "2026-12-24T14:28:34.922047+03:00"
   }
 ]
