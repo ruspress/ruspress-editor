@@ -6793,5 +6793,20 @@
     "fingerprint": "18e451ea930d5ad157f9aa511bb372314db3997e2bd5dad59a5d929d152e56ca",
     "message_id": 693,
     "published_at": "2026-12-25T14:57:58.787303+03:00"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "2026-12-25:queue:1",
+    "category": "regional",
+    "headline": "В Тульской области возбуждено уголовное дело после обрушения части стены в школе Новомосковска",
+    "source_ids": [
+      "33fa8cfd141f73cef095025c06330ae45ecbebe83eaa0fa552a3b1a01ae0a5c8"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-25T21:37:22.268689+03:00",
+    "fingerprint": "4ddd19b30c9c28b6b9cb4b2132fa0e3132a032b825ebbe0873a60a94b482028f"
   }
 ]
