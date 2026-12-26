@@ -6827,5 +6827,20 @@
     "fingerprint": "ec2f890f2513b4628805931e6c2b9551e4500c40d3f640a9504a33ade35d9397",
     "message_id": 695,
     "published_at": "2026-12-26T13:51:03.236494+03:00"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "2026-12-26:queue:1",
+    "category": "federal",
+    "headline": "Совет Федерации принял поправки к закону о рекламе для популяризации многодетных семей",
+    "source_ids": [
+      "7993245a9aa4c5cdfb6b153db8f2fd5c32ff181b64a3664fdff0e02118d55483"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-26T14:28:24.294954+03:00",
+    "fingerprint": "0b0dd96ddd3d39d810d28d1bf0c6a63bdee587773b4b5d94aa1dea6090b41091"
   }
 ]
