@@ -6853,11 +6853,13 @@
     "source_ids": [
       "9c90cc4152bcc7b439b7f5f60f5b60ec9202f726e181ef5b3385be3907c696f9"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-26T19:57:36.245340+03:00",
-    "fingerprint": "db0da9c9bc6a5f0309bedab113f3c53a2ab9b66fe692ad34f937cc7a6e92352f"
+    "fingerprint": "db0da9c9bc6a5f0309bedab113f3c53a2ab9b66fe692ad34f937cc7a6e92352f",
+    "message_id": 697,
+    "published_at": "2026-12-26T19:57:38.649552+03:00"
   }
 ]
