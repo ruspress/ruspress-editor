@@ -6861,5 +6861,20 @@
     "fingerprint": "db0da9c9bc6a5f0309bedab113f3c53a2ab9b66fe692ad34f937cc7a6e92352f",
     "message_id": 697,
     "published_at": "2026-12-26T19:57:38.649552+03:00"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "2026-12-27:queue:0",
+    "category": "regional",
+    "headline": "В Дагестане 39 населённых пунктов остались без электроэнергии",
+    "source_ids": [
+      "82dd3d78c55be2fb6601563c7039904c508ec9cd90fdb94a87642955e04b7c7f"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-27T13:59:19.519106+03:00",
+    "fingerprint": "f87679da2ed523297d71b6ae678932fbac27dcd20103303ce505e0e5f857ada7"
   }
 ]
