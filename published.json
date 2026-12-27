@@ -6878,5 +6878,20 @@
     "fingerprint": "f87679da2ed523297d71b6ae678932fbac27dcd20103303ce505e0e5f857ada7",
     "message_id": 698,
     "published_at": "2026-12-27T13:59:22.067787+03:00"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "2026-12-27:queue:1",
+    "category": "regional",
+    "headline": "В Дудинке после коммунальной аварии восстановили тепло в детском саду, гимназии и больнице",
+    "source_ids": [
+      "b7c1e938a8201a9b5d82a385a51bc7f4ee6c74c13e0119ffe65be7fdbe710499"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2026-12-27T14:37:18.389752+03:00",
+    "fingerprint": "ef580423e0618adffcc9b2dc5288ee64dbcf4e987f16ed323cb7e2a2ab182a90"
   }
 ]
