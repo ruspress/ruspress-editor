@@ -6929,5 +6929,20 @@
     "fingerprint": "cccdf9ca740632614c7bc1a168f617854cf5d1e0148ff1695d3dee31cbe5bced",
     "message_id": 701,
     "published_at": "2026-12-28T15:51:47.726723+03:00"
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "2026-12-28:queue:1",
+    "category": "soloviev",
+    "headline": "СОЛОВЬЁВ LIVE: Премьер‑министр Саксонии призвал возобновить закупки российской нефти и газа",
+    "source_ids": [
+      "13b8cd058646c3cf91067dbb7e5e340de48b83da97593f6265fb9ec0169c8562"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/398438",
+    "photo_kind": "photo",
+    "created_at": "2026-12-28T16:56:45.695194+03:00",
+    "fingerprint": "b7710816e9cc890b9e0d01c940f55bfd7066df7c3300df8745ef50ec4e2a1b35"
   }
 ]
