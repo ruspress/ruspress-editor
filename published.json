@@ -6946,5 +6946,20 @@
     "fingerprint": "b7710816e9cc890b9e0d01c940f55bfd7066df7c3300df8745ef50ec4e2a1b35",
     "message_id": 702,
     "published_at": "2026-12-28T16:56:48.128391+03:00"
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "2026-12-29:queue:0",
+    "category": "soloviev",
+    "headline": "На границе Алтайского края и Новосибирской области зафиксировано землетрясение магнитудой 3,7",
+    "source_ids": [
+      "396e6a6270433898581b3013f97d3a8c5cdcdf9774faea9cef0631b91030aef0"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/398566",
+    "photo_kind": "photo",
+    "created_at": "2026-12-29T15:04:45.773970+03:00",
+    "fingerprint": "c4d04907010b0bc3cd31978d4e9f25faf8d904de68f5487020456ef7e36b3918"
   }
 ]
