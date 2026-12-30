@@ -7023,11 +7023,13 @@
     "source_ids": [
       "4f1c9f076e293a655b6bdae564da93d25527e7ccfdc8d472926c96a9318adff2"
     ],
-    "status": "pending",
+    "status": "published",
     "has_photo": true,
     "photo_source": null,
     "photo_kind": "card",
     "created_at": "2026-12-30T22:55:35.696242+03:00",
-    "fingerprint": "7bd3406bc13a168e64039838be7a3510a0a741b536137f844efb3b672b56b768"
+    "fingerprint": "7bd3406bc13a168e64039838be7a3510a0a741b536137f844efb3b672b56b768",
+    "message_id": 707,
+    "published_at": "2026-12-30T22:55:37.900878+03:00"
   }
 ]
