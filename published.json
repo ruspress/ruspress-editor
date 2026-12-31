@@ -7031,5 +7031,20 @@
     "fingerprint": "7bd3406bc13a168e64039838be7a3510a0a741b536137f844efb3b672b56b768",
     "message_id": 707,
     "published_at": "2026-12-30T22:55:37.900878+03:00"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "2026-12-31:queue:0",
+    "category": "soloviev",
+    "headline": "Financial Times: переговоры по Украине между Россией и Европой зашли в тупик",
+    "source_ids": [
+      "32e2a79c2bb03a01eaae28da1cb5ae0e09e774b08918b5a6d897ff93c3c6a07b"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/398863",
+    "photo_kind": "photo",
+    "created_at": "2026-12-31T14:58:46.307852+03:00",
+    "fingerprint": "f6b86f005ecb6c489c74e39ca206a24fa5fd999747a5fd3b6676c0c6e1079ec8"
   }
 ]
