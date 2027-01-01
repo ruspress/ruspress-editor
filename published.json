@@ -7082,5 +7082,20 @@
     "fingerprint": "c668ea2e4e1ad942df0b1f271a7c0d5272fa3900d4e22c8d2061d13a7a7420f8",
     "message_id": 710,
     "published_at": "2027-01-01T15:16:25.587362+03:00"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "2027-01-01:queue:1",
+    "category": "regional",
+    "headline": "Патриарх Кирилл провёл молебен и поздравил верующих с наступающим Новым годом",
+    "source_ids": [
+      "3d4b44e94de08468853ceb977ff5ef550e88f1a8106c9f4afaca9164c84bb9e5"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2027-01-01T16:26:32.691914+03:00",
+    "fingerprint": "5d8a0f82919f50495e8a9e2f8bf1bdaed584bbefc2616891d67d8b9ffb520f7c"
   }
 ]
