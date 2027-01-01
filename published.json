@@ -7065,5 +7065,20 @@
     "fingerprint": "7f29067a869f9ac79601476e7a7aa3b76d12223fbbc01bb431d5a4e76a3922ea",
     "message_id": 709,
     "published_at": "2026-12-31T15:53:39.319710+03:00"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "2027-01-01:queue:0",
+    "category": "soloviev",
+    "headline": "Посол РФ Родион Мирошник заявил о повторных пленениях украинских военнослужащих",
+    "source_ids": [
+      "6f8757c10b3ff143bf3f9e6e80405e2ad2405dd0b1004b80b3416e4df46dafaa"
+    ],
+    "status": "pending",
+    "has_photo": false,
+    "photo_source": "https://t.me/SolovievLive/398989",
+    "photo_kind": "video",
+    "created_at": "2027-01-01T15:16:23.047693+03:00",
+    "fingerprint": "c668ea2e4e1ad942df0b1f271a7c0d5272fa3900d4e22c8d2061d13a7a7420f8"
   }
 ]
