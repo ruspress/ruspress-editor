@@ -7116,5 +7116,20 @@
     "fingerprint": "81345389632e12c7ae880a9b52cc66ac073fb9f2956d000e57dd7e00e373ee3c",
     "message_id": 712,
     "published_at": "2027-01-02T14:09:48.184313+03:00"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "2027-01-02:queue:1",
+    "category": "regional",
+    "headline": "Майя Дальквист победила в спринте «Тур де Ски», россиянки не прошли в полуфинал",
+    "source_ids": [
+      "840b5a9f93629aa75ac04ed783a43051b83e2a2a7533b397ba58cdac71613c84"
+    ],
+    "status": "pending",
+    "has_photo": true,
+    "photo_source": null,
+    "photo_kind": "card",
+    "created_at": "2027-01-02T14:58:19.517270+03:00",
+    "fingerprint": "28a65bb8de339fc7c616ca5d7ba15855e3004d1d20ae810bf1584b36dad8f616"
   }
 ]
